@@ -1,6 +1,257 @@
 [
     {
         "game": {
+            "id": 50199,
+            "slug": "metro-last-light-redux",
+            "name": "Metro: Last Light Redux",
+            "game_type": 9,
+            "game_status": null,
+            "cover": {
+                "id": 501588,
+                "alpha_channel": false,
+                "animated": false,
+                "height": 800,
+                "image_id": "coar10",
+                "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coar10.jpg",
+                "width": 600
+            },
+            "artworks": [
+                {
+                    "id": 13853,
+                    "alpha_channel": false,
+                    "animated": false,
+                    "height": 1080,
+                    "image_id": "araot",
+                    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/araot.jpg",
+                    "width": 1920
+                },
+                {
+                    "id": 45544,
+                    "alpha_channel": false,
+                    "animated": false,
+                    "height": 1080,
+                    "image_id": "arz54",
+                    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/arz54.jpg",
+                    "width": 1920
+                }
+            ],
+            "platforms": [
+                {
+                    "id": 170,
+                    "abbreviation": "Stadia",
+                    "name": "Google Stadia",
+                    "logo": {
+                        "id": 328,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1000,
+                        "image_id": "pl94",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pl94.jpg",
+                        "width": 1000
+                    }
+                },
+                {
+                    "id": 169,
+                    "abbreviation": "Series X|S",
+                    "name": "Xbox Series X|S",
+                    "logo": {
+                        "id": 561,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1200,
+                        "image_id": "plfl",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plfl.jpg",
+                        "width": 1200
+                    }
+                },
+                {
+                    "id": 48,
+                    "abbreviation": "PS4",
+                    "name": "PlayStation 4",
+                    "logo": {
+                        "id": 231,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1000,
+                        "image_id": "pl6f",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pl6f.jpg",
+                        "width": 1000
+                    }
+                },
+                {
+                    "id": 3,
+                    "abbreviation": "Linux",
+                    "name": "Linux",
+                    "logo": {
+                        "id": 380,
+                        "alpha_channel": false,
+                        "animated": false,
+                        "height": 512,
+                        "image_id": "plak",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plak.jpg",
+                        "width": 512
+                    }
+                },
+                {
+                    "id": 6,
+                    "abbreviation": "PC",
+                    "name": "PC (Microsoft Windows)",
+                    "logo": {
+                        "id": 670,
+                        "alpha_channel": false,
+                        "animated": false,
+                        "height": 69,
+                        "image_id": "plim",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plim.jpg",
+                        "width": 375
+                    }
+                },
+                {
+                    "id": 167,
+                    "abbreviation": "PS5",
+                    "name": "PlayStation 5",
+                    "logo": {
+                        "id": 892,
+                        "alpha_channel": false,
+                        "animated": false,
+                        "height": 563,
+                        "image_id": "plos",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plos.jpg",
+                        "width": 1000
+                    }
+                },
+                {
+                    "id": 14,
+                    "abbreviation": "Mac",
+                    "name": "Mac",
+                    "logo": {
+                        "id": 867,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 512,
+                        "image_id": "plo3",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plo3.jpg",
+                        "width": 512
+                    }
+                },
+                {
+                    "id": 49,
+                    "abbreviation": "XONE",
+                    "name": "Xbox One",
+                    "logo": {
+                        "id": 329,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1000,
+                        "image_id": "pl95",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pl95.jpg",
+                        "width": 1000
+                    }
+                },
+                {
+                    "id": 130,
+                    "abbreviation": "Switch",
+                    "name": "Nintendo Switch",
+                    "logo": {
+                        "id": 606,
+                        "alpha_channel": false,
+                        "animated": false,
+                        "height": 194,
+                        "image_id": "plgu",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plgu.jpg",
+                        "width": 602
+                    }
+                }
+            ],
+            "releases": [],
+            "genres": [
+                {
+                    "id": 5,
+                    "name": "Shooter",
+                    "slug": "shooter",
+                    "url": "https://www.igdb.com/genres/shooter",
+                    "updated_at": 1323289215,
+                    "created_at": 1297639288
+                },
+                {
+                    "id": 12,
+                    "name": "Role-playing (RPG)",
+                    "slug": "role-playing-rpg",
+                    "url": "https://www.igdb.com/genres/role-playing-rpg",
+                    "updated_at": 1323289215,
+                    "created_at": 1297639288
+                },
+                {
+                    "id": 31,
+                    "name": "Adventure",
+                    "slug": "adventure",
+                    "url": "https://www.igdb.com/genres/adventure",
+                    "updated_at": 1323568041,
+                    "created_at": 1323568041
+                }
+            ],
+            "game_modes": [
+                {
+                    "id": 1,
+                    "name": "Single player",
+                    "slug": "single-player",
+                    "url": "https://www.igdb.com/game_modes/single-player",
+                    "updated_at": 1323289216,
+                    "created_at": 1298968834
+                }
+            ],
+            "alternative_names": [],
+            "parent_game": {
+                "id": 539,
+                "name": "Metro: Last Light"
+            },
+            "version_parent": null,
+            "rating": null,
+            "rating_count": null,
+            "summary": "Metro: Last Light Redux is the definitive version of the critically acclaimed \u2018Metro: Last Light\u2019, rebuilt in the latest and greatest iteration of the 4A Engine for Next Gen. Newcomers will get the chance to experience one of the finest story-driven shooters of all time; an epic adventure combining gripping survival horror, exploration and tactical combat and stealth.\n\nThis definitive version also includes all previously released DLC, adding 10 hours of bonus single-player content to the huge solo campaign. Fans of the original game will notice new features and gameplay improvements, including new melee animations, the ability to check your watch and ammo supplies on the fly, and new full-body player animations.\n\nAnd those who favoured the more survival-horror oriented gameplay of the cult prequel \u2018Metro 2033\u2019 will find a new way to experience the campaign thanks to the introduction of two unique Play Styles \u2013 Survival and Spartan. The former transforms Last light from a more action-oriented stealth combat experience to a fraught, slow burn fight for survival. With the legendary Ranger Mode included to offer an extra layer of challenge and immersion, Metro: Last Light Redux offers hours of AAA gameplay for an incredible price.",
+            "dlcs": [],
+            "keywords": [
+                {
+                    "id": 49309,
+                    "name": "previously on - pc gamepass"
+                },
+                {
+                    "id": 49437,
+                    "name": "previously on - stadia pro"
+                },
+                {
+                    "id": 50913,
+                    "name": "available on - luna gog"
+                }
+            ],
+            "created_at": 1500037837,
+            "updated_at": 1796637900,
+            "url": "https://www.igdb.com/games/metro-last-light-redux",
+            "total_rating": 80.22435307693951,
+            "total_rating_count": 288,
+            "first_release_date": 1409011200
+        },
+        "completion": {
+            "completed_at": "2026-12-10T00:00:00",
+            "hours_played": 10.6,
+            "played_platforms": [
+                {
+                    "id": 6,
+                    "name": "PC (Microsoft Windows)"
+                }
+            ],
+            "played_dlcs": [],
+            "is_favorite": false,
+            "all_achievements_unlocked": false,
+            "backseat_gaming": false,
+            "comments": "A half life homage that falls short. The environment is great, but gameplay gets repetitive with sequences of room that you need to clear and wait for slow animations.",
+            "blurb": "The end game is great, the problem is that you need to play the entire game to get there.",
+            "blurb_author": "N. Moya",
+            "rating": 6.0
+        }
+    },
+    {
+        "game": {
             "id": 152071,
             "slug": "planet-of-lana",
             "name": "Planet of Lana",
