@@ -3,8 +3,8 @@
     {#- The Popover API does not maintain ARIA state on its own, so the button
         points at the popover via aria-controls and starts collapsed; static/js/
         auto-close-popover-on-resize.js keeps aria-expanded in sync on toggle. -#}
-    <button class="main-menu-dropdown-button" popovertarget="nav-menu" aria-controls="nav-menu" aria-expanded="false">Menu</button>
-    <ul id="nav-menu" class="main-menu-items" aria-label="Site Navigation" popover>
+    <button class="main-menu-dropdown-button mako-button mako-button--sm" popovertarget="nav-menu" aria-controls="nav-menu" aria-expanded="false">Menu</button>
+    <ul id="nav-menu" class="main-menu-items mako-list mako-list--horizontal mako-window mako-window--compact mako-navmenu-panel" aria-label="Site Navigation" popover>
         {%- for item in config.extra.main_menu -%}
         {%- if item.url is starting_with("http") -%}
             {%- set url = item.url -%}

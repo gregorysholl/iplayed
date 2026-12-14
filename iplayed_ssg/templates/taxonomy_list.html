@@ -24,7 +24,7 @@
     <div class="taxonomy-grid" data-taxonomy-list>
         {%- for term in terms %}
         {%- set page_count = [term.page_count ~ " game", term.page_count | pluralize] | join %}
-        <article class="taxonomy-card" data-taxonomy-card data-search-text="{{ term.name | lower | escape }}">
+        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="{{ term.name | lower | escape }}">
             <a class="taxonomy-card__link" href="{{ term.permalink | safe }}">
                 <span class="taxonomy-card__name">{{ term.name }}</span>
                 <span class="taxonomy-card__count">{{ page_count }}</span>

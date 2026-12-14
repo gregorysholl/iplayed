@@ -40,9 +40,9 @@
 
     <div class="stats-dashboard">
 
-        <article class="stats-card stats-card--highlight">
+        <article class="stats-card stats-card--highlight mako-window">
             <header>
-                <h2>Time played <span id="hoursPlayedRange" class="stats-card__range"></span></h2>
+                <h2 class="mako-label">Time played <span id="hoursPlayedRange" class="stats-card__range"></span></h2>
             </header>
             <div id="hoursPlayedDisplay" class="stats-total-grid" aria-live="polite" role="group"
                 aria-label="Hours played and derived stats">
@@ -68,21 +68,21 @@
                     from the same base total.</p>
             </div>
         </article>
-        <article class="stats-card">
+        <article class="stats-card mako-window">
             <header>
-                <h2>Recent Completions</h2>
+                <h2 class="mako-label">Recent Completions</h2>
             </header>
-            <div id="recentCompletions" class="stats-list" aria-live="polite"></div>
+            <div id="recentCompletions" class="stats-list mako-list" aria-live="polite"></div>
         </article>
 
 
-        <article class="stats-card">
+        <article class="stats-card mako-window">
             <header class="stats-card__header">
                 <div>
-                    <h2>Completions per Month</h2>
+                    <h2 class="mako-label">Completions per Month</h2>
                     <p class="stats-card__subtitle">Select a month to see the games you wrapped up.</p>
                 </div>
-                <div id="year-tabs" class="stats-tabs" role="tablist" aria-label="Years"></div>
+                <div id="year-tabs" class="stats-tabs mako-tabs-list" role="tablist" aria-label="Years"></div>
             </header>
             <div id="monthly-heatmap" class="stats-heatmap" role="grid" aria-live="polite"></div>
             <div id="month-detail" class="stats-heatmap__detail" aria-live="polite">
@@ -90,34 +90,34 @@
             </div>
         </article>
 
-        <article class="stats-card">
+        <article class="stats-card mako-window">
             <header>
-                <h2>Completions per Platform</h2>
+                <h2 class="mako-label">Completions per Platform</h2>
             </header>
-            <canvas id="platformHistogram" width="420" height="320" aria-label="Completions per platform"></canvas>
+            <canvas id="platformHistogram" class="mako-chart" width="420" height="320" aria-label="Completions per platform"></canvas>
             <a href="{{ get_url(path='platforms', trailing_slash=true) }}" class="stats-link">Browse platforms</a>
         </article>
 
-        <article class="stats-card">
+        <article class="stats-card mako-window">
             <header>
-                <h2>Distribution of ratings across games</h2>
+                <h2 class="mako-label">Distribution of ratings across games</h2>
                 <p class="stats-card__subtitle">Ratings skew high — I buy games I already expect to enjoy.</p>
             </header>
-            <canvas id="ratingHistogram" width="420" height="320" aria-label="Ratings histogram"></canvas>
+            <canvas id="ratingHistogram" class="mako-chart" width="420" height="320" aria-label="Ratings histogram"></canvas>
         </article>
 
-        <article class="stats-card">
+        <article class="stats-card mako-window">
             <header>
-                <h2>Hours and completions per genre</h2>
+                <h2 class="mako-label">Hours and completions per genre</h2>
             </header>
-            <canvas id="genreComparison" width="420" height="320" aria-label="Genre completion comparison"></canvas>
+            <canvas id="genreComparison" class="mako-chart" width="420" height="320" aria-label="Genre completion comparison"></canvas>
         </article>
 
-        <article class="stats-card">
+        <article class="stats-card mako-window">
             <header>
-                <h2>Top Played Game by Genre</h2>
+                <h2 class="mako-label">Top Played Game by Genre</h2>
             </header>
-            <div id="topGamesByGenre" class="stats-list" aria-live="polite"></div>
+            <div id="topGamesByGenre" class="stats-list mako-list" aria-live="polite"></div>
             <a href="{{ get_url(path='genres', trailing_slash=true) }}" class="stats-link">Explore genres</a>
         </article>
     </div>

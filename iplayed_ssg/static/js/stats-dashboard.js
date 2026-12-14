@@ -352,13 +352,20 @@
             years.forEach((year) => {
                 const button = document.createElement('button');
                 button.type = 'button';
-                button.className = 'stats-tab';
+                button.className = 'stats-tab mako-tabs-tab';
                 button.textContent = year;
                 button.setAttribute('role', 'tab');
                 button.setAttribute('aria-selected', year === latestYear ? 'true' : 'false');
+                if (year === latestYear) {
+                    button.setAttribute('data-selected', '');
+                }
                 button.addEventListener('click', () => {
-                    [...els.tabs.children].forEach((tab) => tab.setAttribute('aria-selected', 'false'));
+                    [...els.tabs.children].forEach((tab) => {
+                        tab.setAttribute('aria-selected', 'false');
+                        tab.removeAttribute('data-selected');
+                    });
                     button.setAttribute('aria-selected', 'true');
+                    button.setAttribute('data-selected', '');
                     renderHeatmap(year, gamesByYearMonth[year]);
                 });
                 els.tabs.appendChild(button);

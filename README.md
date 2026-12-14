@@ -91,6 +91,28 @@ zola --root iplayed_ssg build
 
 The generated game Markdown, the published completion data, and Zola output are ignored by Git. The GitHub Actions workflow runs the same generation and build steps on pushes to `main`.
 
+## UI theme (materia-ui)
+
+The site is skinned with the framework-free [`@bruceblay/materia-ui-css`](https://github.com/bruceblay/materia-ui) package (default blue FF7 window theme, no runtime theme switcher and no sound effects). Zola still builds the HTML from the Tera templates; the package only supplies CSS tokens/components.
+
+The built stylesheet, fonts and sprites are vendored into `iplayed_ssg/static/css/mako/` and committed, so the Zola build does not need Node. To update the upstream package:
+
+```sh
+cd iplayed_ssg
+nix-shell -p nodejs_22 --run 'npm install && npm run vendor:materia'
+```
+
+The vendoring script rewrites the package's base64 sprites to self-hosted files under `static/css/mako/sprites/`, keeping the site's CSP at `style-src 'self'` / no `data:` images. `static/css/mako/VERSION` records the pinned version and a checksum of the generated stylesheet.
+
+JavaScript tests (jsdom + Vitest) live in `iplayed_ssg/tests-js/`:
+
+```sh
+cd iplayed_ssg
+nix-shell -p nodejs_22 --run 'npm test'
+```
+
+Python contract tests run from the repository root: `.venv/bin/python -m pytest` (or `uv run pytest`).
+
 ## Canonical host
 
 The site has exactly one canonical host: **`https://iplayed.nikolasmoya.com`** — the

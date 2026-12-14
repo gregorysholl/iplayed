@@ -7,18 +7,15 @@
 
 
 .stats-card {
-    border: 1px solid color-mix(in srgb, var(--accent-color) 45%, transparent);
-    border-radius: 6px;
+    border-radius: var(--radius);
     padding: 24px;
     background: color-mix(in srgb, var(--background-color) 75%, #050505);
-    box-shadow: none;
 }
 
 
 .stats-card--highlight {
     background: color-mix(in srgb, var(--accent-color) 10%, var(--background-color));
     color: var(--text-color);
-    box-shadow: none;
 }
 
 

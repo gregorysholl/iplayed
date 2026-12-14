@@ -93,12 +93,16 @@
                 return;
             }
             var ul = document.createElement('ul');
+            ul.className = 'mako-pagination-list';
             var addButton = function (label, targetPage, options) {
                 options = options || {};
                 var li = document.createElement('li');
                 var button = document.createElement('button');
                 button.type = 'button';
-                button.className = 'games-pagination__page' + (options.active ? ' is-active' : '');
+                button.className = 'games-pagination__page mako-pagination-btn' + (options.active ? ' is-active' : '');
+                if (options.active) {
+                    button.setAttribute('data-current', '');
+                }
                 button.textContent = label;
                 button.setAttribute('aria-label', options.ariaLabel);
                 if (options.active) {

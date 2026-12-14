@@ -7,23 +7,17 @@
  * (`color-mix(in srgb, var(--background-color) 75%, #050505)`).
  * The script picks a foreground per cell (`data-heat-fg`: "text", "bg",
  * "white" or "black", mapped to colors by the `.stats-heatmap__cell`
- * rules in sass) so the text always reaches >= 4.5:1 in every selectable
- * theme (the eight palettes of sass/colors/_palettes.scss, mirrored below).
+ * rules in sass) so the text always reaches >= 4.5:1 against the site's
+ * single default (materia-ui blue window) palette.
  */
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
 import { runScript, setBody, click, parseCssColor } from './helpers.js';
 
-// Mirrors sass/colors/_palettes.scss (the themes selectable via the theme
-// switcher). `current` uses `whitesmoke` there, i.e. #f5f5f5.
+// Mirrors sass/colors/_palettes.scss. The site ships a single, always-dark
+// theme (materia-ui's default blue window palette), so this mirrors `current`
+// only. `current` uses `whitesmoke` there, i.e. #f5f5f5.
 const PALETTES = {
-  current: { background: '#211f1a', text: '#f5f5f5', accent: 'rgb(255, 168, 106)' },
-  'tokyo-night': { background: '#1a1b26', text: '#c0caf5', accent: '#7aa2f7' },
-  'solarized-dark': { background: '#002b36', text: '#839496', accent: '#268bd2' },
-  nord: { background: '#2e3440', text: '#d8dee9', accent: '#5e81ac' },
-  'one-dark': { background: '#282c34', text: '#abb2bf', accent: '#61afef' },
-  'gruvbox-dark': { background: '#282828', text: '#ebdbb2', accent: '#fe8019' },
-  'oled-abyss': { background: '#000000', text: '#ffffff', accent: '#00d4ff' },
-  'solar-flare': { background: '#ffffff', text: '#1a1a1a', accent: '#ff4500' },
+  current: { background: '#000000', text: '#f5f5f5', accent: '#38c8e8' },
 };
 
 const WCAG_AA = 4.5;
@@ -180,26 +174,7 @@ describe('heatmap cell contrast (WCAG AA >= 4.5:1) per theme', () => {
     });
   }
 
-  it('re-picks the cell foregrounds when the theme changes at runtime', async () => {
-    const { heatmap } = await setup(PALETTES.current);
-    expectAaCells(heatmap, PALETTES.current);
-
-    // simulate the theme switcher flipping [data-theme] to solar-flare
-    applyPalette(PALETTES['solar-flare']);
-    document.documentElement.setAttribute('data-theme', 'solar-flare');
-    await new Promise((resolve) => setTimeout(resolve, 0));
-
-    expectAaCells(heatmap, PALETTES['solar-flare']);
-
-    // and back to a dark theme
-    applyPalette(PALETTES.nord);
-    document.documentElement.setAttribute('data-theme', 'nord');
-    await new Promise((resolve) => setTimeout(resolve, 0));
-
-    expectAaCells(heatmap, PALETTES.nord);
-  });
-
-  it('covers every alpha level 8%..100% with a >= 4.5:1 candidate in every theme', () => {
+  it('covers every alpha level 8%..100% with a >= 4.5:1 candidate', () => {
     // The script's picker prefers a theme color and otherwise falls back to
     // pure white/black, so verify the guarantee holds for the whole alpha
     // range the heatmap can produce, not just the rendered cells.

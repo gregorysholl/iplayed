@@ -12,9 +12,9 @@
 {%- set windowed = show_search and games_list | length > page_size -%}
 
 {% if show_search %}
-<section class="games-search" aria-label="Filter games">
-    <label class="games-search__label" for="games-search-input">Search the archive</label>
-    <input id="games-search-input" class="games-search__input" type="search" name="query"
+<section class="games-search mako-window" aria-label="Filter games">
+    <label class="games-search__label mako-field-label" for="games-search-input">Search the archive</label>
+    <input id="games-search-input" class="games-search__input mako-input" type="search" name="query"
         placeholder="Type a title, platform, or genre&hellip;" autocomplete="off" data-games-search-input>
 
     <div class="games-search__filters">
@@ -69,7 +69,7 @@
     {%- set backseat_mode = page.extra.backseat_mode | default(value=page.extra.backseat_gaming | default(value=false)) -%}
     {%- set has_blurb = page.extra.blurb | default(value="") | length > 0 -%}
     {%- set search_context = [page.title, subtitle, playtime, platforms | join(sep=" "), genres | join(sep=" "), rating_values | join(sep=" "), completed] | join(sep=" ") -%}
-    <div class="game-card" data-game-card data-search-text="{{ search_context | lower | escape }}"
+    <div class="game-card mako-window mako-window--compact" data-game-card data-search-text="{{ search_context | lower | escape }}"
         data-rating="{{ rating_int }}">
         <div class="game-container">
             {%- if page.extra.url_cover_small -%}
@@ -107,19 +107,19 @@
                     {% endif %}
                 </div>
                 <div class="game-entry__meta">
-                    <span class="game-entry__badge">
+                    <span class="game-entry__badge mako-badge">
                         <span class="game-entry__badge-label">Completed</span>
                         <span class="game-entry__badge-value"><time
                                 datetime="{{ completed }}">{{ completed | date(format="%d %b %Y") }}</time></span>
                     </span>
                     {% if playtime %}
-                    <span class="game-entry__badge">
+                    <span class="game-entry__badge mako-badge">
                         <span class="game-entry__badge-label">Playtime</span>
                         <span class="game-entry__badge-value">{{ playtime }}</span>
                     </span>
                     {% endif %}
                     {% if has_rating %}
-                    <span class="game-entry__badge">
+                    <span class="game-entry__badge mako-badge">
                         <span class="game-entry__badge-label">Rating</span>
                         <span class="game-entry__badge-value">{{ rating_display }}/10</span>
                         <span class="game-entry__badge-scale" role="img" aria-label="Rating {{ rating_display }} of 10">
