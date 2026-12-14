@@ -895,7 +895,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "BALL x PIT is a brick-breaking, ball-fusing, base-building survival roguelite where you battle hordes of monstrous enemies with your arsenal of ricocheting balls.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 419026,
+                    "name": "Ball x Pit: Risen Ballbylon"
+                }
+            ],
             "keywords": [
                 {
                     "id": 98,
@@ -3294,6 +3299,14 @@
                 {
                     "id": 154706,
                     "name": "RimWorld: Ideology"
+                },
+                {
+                    "id": 291070,
+                    "name": "RimWorld: Anomaly"
+                },
+                {
+                    "id": 349256,
+                    "name": "RimWorld: Odyssey"
                 }
             ],
             "keywords": [
@@ -3344,12 +3357,20 @@
             ],
             "played_dlcs": [
                 {
+                    "id": 131676,
+                    "name": "RimWorld: Royalty"
+                },
+                {
+                    "id": 220558,
+                    "name": "RimWorld: Biotech"
+                },
+                {
                     "id": 154706,
                     "name": "RimWorld: Ideology"
                 },
                 {
-                    "id": 131676,
-                    "name": "RimWorld: Royalty"
+                    "id": 349256,
+                    "name": "RimWorld: Odyssey"
                 }
             ],
             "is_favorite": false,
@@ -5491,7 +5512,20 @@
             "rating": null,
             "rating_count": null,
             "summary": "Welcome to The Long Dark, the innovative exploration-survival experience Wired magazine calls \"the pinnacle of an entire genre\". The game is a thoughtful, exploration-survival experience that challenges solo players to think for themselves as they explore an expansive frozen wilderness in the aftermath of a geomagnetic disaster. There are no zombies but only you, the cold, and all the threats Mother Nature can muster.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 231021,
+                    "name": "The Long Dark: Wintermute"
+                },
+                {
+                    "id": 423916,
+                    "name": "The Long Dark: Iron Road"
+                },
+                {
+                    "id": 227238,
+                    "name": "The Long Dark: Tales from the Far Territory"
+                }
+            ],
             "keywords": [
                 {
                     "id": 64,
@@ -8846,7 +8880,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "Cyberpunk 2077 is an open-world action-adventure game set in Night City, a sprawling metropolis driven by power, glamour, and body modification. Players assume the role of V, a mercenary outlaw in pursuit of a unique implant that holds the key to immortality. The game allows extensive customization of cyberware, skills, and playstyle. Choices made throughout the journey influence both the narrative and the world.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 215769,
+                    "name": "Cyberpunk 2077: Phantom Liberty"
+                }
+            ],
             "keywords": [
                 {
                     "id": 103,
@@ -9088,7 +9127,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "Awaken as a vampire. Hunt for blood in nearby settlements to regain your strength and evade the scorching sun to survive. Raise your castle and thrive in an ever-changing open world full of mystery. Gain allies online and conquer the land of the living.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 249516,
+                    "name": "V Rising: Secrets of Gloomrot"
+                }
+            ],
             "keywords": [
                 {
                     "id": 546,
@@ -9814,7 +9858,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "Outer Wilds is a critically-acclaimed and award-winning open world mystery about a solar system trapped in an endless time loop. The newest member of the space program in a small village on the planet Timber Hearth, the player navigates a space shuttle and travels across their solar system to get to the bottom of its mysteries by exploring the cosmos and gathering the knowledge hidden within each of the system's planets, left behind by another civilization in the distant past.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 146761,
+                    "name": "Outer Wilds: Echoes of the Eye"
+                }
+            ],
             "keywords": [
                 {
                     "id": 23,
@@ -14137,7 +14186,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "A rogue-lite that offers extensive persistent progression. Build your town, upgrade and equip your heroes, before taking on the the ever-changing Dark Citadel - either solo or with a team of friends.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 411671,
+                    "name": "Heroes of Hammerwatch II: Celestial Ruins"
+                }
+            ],
             "keywords": [
                 {
                     "id": 1980,
@@ -16164,6 +16218,10 @@
                 {
                     "id": 182124,
                     "name": "Far Cry 6: Control"
+                },
+                {
+                    "id": 228591,
+                    "name": "Far Cry 6: Lost Between Worlds"
                 }
             ],
             "keywords": [
@@ -17370,7 +17428,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "Satisfactory is a first-person factory simulation game set on an alien planet. Players take the role of a Pioneer, an employee of the megacorporation FICSIT Inc., tasked with harvesting natural resources and constructing increasingly complex automated production lines. The goal is to manufacture components for \"Project Assembly,\" delivered via a space elevator to an orbital platform. The game features a hand-crafted open world spanning approximately 30 square kilometers across multiple biomes, a tiered technology progression system, cooperative multiplayer, and extensive logistics management through conveyor belts, pipelines, and vehicles.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 420812,
+                    "name": "Satisfactory: Core Values"
+                }
+            ],
             "keywords": [
                 {
                     "id": 510,
@@ -18064,6 +18127,10 @@
                 {
                     "id": 314280,
                     "name": "Dave the Diver: Balatro"
+                },
+                {
+                    "id": 325582,
+                    "name": "Dave the Diver: In the Jungle"
                 }
             ],
             "keywords": [
@@ -18898,6 +18965,10 @@
                 {
                     "id": 415376,
                     "name": "Elden Ring: Tarnished Pack"
+                },
+                {
+                    "id": 240009,
+                    "name": "Elden Ring: Shadow of the Erdtree"
                 }
             ],
             "keywords": [
@@ -20211,6 +20282,18 @@
                 {
                     "id": 293724,
                     "name": "Immortals Fenyx Rising: Season Pass"
+                },
+                {
+                    "id": 142848,
+                    "name": "Immortals Fenyx Rising: A New God"
+                },
+                {
+                    "id": 144579,
+                    "name": "Immortals Fenyx Rising: Myths of the Eastern Realm"
+                },
+                {
+                    "id": 144580,
+                    "name": "Immortals Fenyx Rising: The Lost Gods"
                 }
             ],
             "keywords": [
@@ -22673,7 +22756,16 @@
             "rating": null,
             "rating_count": null,
             "summary": "Endless demons to slaughter. Deep customization through Talents, Skill Points, Runes, and Legendary loot. Randomized dungeons contained in a dynamic open world. Survive and conquer darkness\u2014or succumb to the shadows.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 381239,
+                    "name": "Diablo IV: Lord of Hatred"
+                },
+                {
+                    "id": 275171,
+                    "name": "Diablo IV: Vessel of Hatred"
+                }
+            ],
             "keywords": [
                 {
                     "id": 72,
@@ -25303,7 +25395,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "Age of Empires (AoE) is a history-based real-time strategy video game developed by Ensemble Studios and published by Microsoft. The game uses the Genie, a 2D sprite-based game engine. The game allows the user to act as the leader of an ancient civilization by advancing it through four ages (the Stone, Tool, Bronze, and Iron Ages), gaining access to new and improved units with each advance.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 291,
+                    "name": "Age of Empires: The Rise of Rome"
+                }
+            ],
             "keywords": [
                 {
                     "id": 34,
@@ -25588,6 +25685,10 @@
                 {
                     "id": 363156,
                     "name": "Astroneer: Megatech"
+                },
+                {
+                    "id": 315620,
+                    "name": "Astroneer: Glitchwalkers"
                 }
             ],
             "keywords": [
@@ -27877,7 +27978,16 @@
             "rating": null,
             "rating_count": null,
             "summary": "In this highly anticipated next installment in the Age of Empires franchise from Ensemble Studios, Age of Empires III places players in the time period of roughly 1500\u20131850, picking up where Age of Empires II: The Age of Kings left off. As players work to establish their empire, they take on the role of a European power struggling to explore, colonize, and conquer North and South America.\n\nAge of Empires III introduces exciting new gameplay elements, including the all-new Home City and an incredible combat system. Players have new civilizations to discover, random maps to conquer, and a single-player campaign unlike any other. Players also find stunning graphics as a result of a revolutionary graphics engine that pushes the limits of PC graphics technology in an entirely new way.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 3017,
+                    "name": "Age of Empires III: The WarChiefs"
+                },
+                {
+                    "id": 8220,
+                    "name": "Age of Empires III: The Asian Dynasties"
+                }
+            ],
             "keywords": [
                 {
                     "id": 683,
@@ -28979,6 +29089,10 @@
                 {
                     "id": 16299,
                     "name": "Dying Light: Bozak Horde"
+                },
+                {
+                    "id": 15445,
+                    "name": "Dying Light: The Following"
                 }
             ],
             "keywords": [
@@ -30263,6 +30377,14 @@
                 {
                     "id": 348054,
                     "name": "Sid Meier's Civilization V: Civ and Scenario Pack - Mongols (Genghis Khan)"
+                },
+                {
+                    "id": 3271,
+                    "name": "Sid Meier's Civilization V: Gods & Kings"
+                },
+                {
+                    "id": 3272,
+                    "name": "Sid Meier's Civilization V: Brave New World"
                 }
             ],
             "keywords": [
@@ -34864,7 +34986,24 @@
             "rating": null,
             "rating_count": null,
             "summary": "The classic multiplayer roguelike, Risk of Rain, returns with an extra dimension and more challenging action. No run will ever be the same with randomized stages, enemies, bosses, and items. Play solo, or team up with up to four friends to fight your way through hordes of monsters, unlock new loot, and find a way to escape the planet.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 189842,
+                    "name": "Risk of Rain 2: Survivors of the Void"
+                },
+                {
+                    "id": 397819,
+                    "name": "Risk of Rain 2: Hallowed Concepts"
+                },
+                {
+                    "id": 343014,
+                    "name": "Risk of Rain 2: Alloyed Collective"
+                },
+                {
+                    "id": 276287,
+                    "name": "Risk of Rain 2: Seekers of the Storm"
+                }
+            ],
             "keywords": [
                 {
                     "id": 911,
@@ -42275,7 +42414,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "You will be mining resources, researching technologies, building infrastructure, automating production and fighting enemies. Use your imagination to design your factory, combine simple elements into ingenious structures, apply management skills to keep it working and finally protect it from the creatures who don't really like you.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 263344,
+                    "name": "Factorio: Space Age"
+                }
+            ],
             "keywords": [
                 {
                     "id": 3,
@@ -43449,6 +43593,90 @@
                 {
                     "id": 287948,
                     "name": "The Sims 4: Crystal Creations"
+                },
+                {
+                    "id": 13143,
+                    "name": "The Sims 4: Get to Work"
+                },
+                {
+                    "id": 135144,
+                    "name": "The Sims 4: Eco Lifestyle"
+                },
+                {
+                    "id": 234545,
+                    "name": "The Sims 4: Growing Together"
+                },
+                {
+                    "id": 110840,
+                    "name": "The Sims 4: Get Famous"
+                },
+                {
+                    "id": 275084,
+                    "name": "The Sims 4: For Rent"
+                },
+                {
+                    "id": 25321,
+                    "name": "The Sims 4: City Living"
+                },
+                {
+                    "id": 126182,
+                    "name": "The Sims 4: Discover University"
+                },
+                {
+                    "id": 152316,
+                    "name": "The Sims 4: Cottage Living"
+                },
+                {
+                    "id": 207387,
+                    "name": "The Sims 4: High School Years"
+                },
+                {
+                    "id": 253116,
+                    "name": "The Sims 4: Horse Ranch"
+                },
+                {
+                    "id": 119318,
+                    "name": "The Sims 4: Island Living"
+                },
+                {
+                    "id": 350995,
+                    "name": "The Sims 4: Enchanted by Nature"
+                },
+                {
+                    "id": 365588,
+                    "name": "The Sims 4: Adventure Awaits"
+                },
+                {
+                    "id": 330597,
+                    "name": "The Sims 4: Businesses & Hobbies"
+                },
+                {
+                    "id": 307067,
+                    "name": "The Sims 4: Lovestruck"
+                },
+                {
+                    "id": 75675,
+                    "name": "The Sims 4: Cats & Dogs"
+                },
+                {
+                    "id": 102585,
+                    "name": "The Sims 4: Seasons"
+                },
+                {
+                    "id": 140439,
+                    "name": "The Sims 4: Snowy Escape"
+                },
+                {
+                    "id": 13144,
+                    "name": "The Sims 4: Get Together"
+                },
+                {
+                    "id": 385654,
+                    "name": "The Sims 4: Royalty & Legacy"
+                },
+                {
+                    "id": 316426,
+                    "name": "The Sims 4: Life and Death"
                 }
             ],
             "keywords": [
@@ -44519,6 +44747,10 @@
                 {
                     "id": 119131,
                     "name": "Mortal Kombat 11: Shao Kahn"
+                },
+                {
+                    "id": 276518,
+                    "name": "Mortal Kombat 11: Aftermath"
                 }
             ],
             "keywords": [
@@ -46232,7 +46464,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "From one of gaming\u2019s most acclaimed sagas, Gears is bigger than ever, with five thrilling modes and the deepest campaign yet. With all-out war descending, Kait Diaz breaks away to uncover her connection to the enemy and discovers the true danger to Sera \u2013 herself.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 140517,
+                    "name": "Gears 5: Hivebusters"
+                }
+            ],
             "keywords": [
                 {
                     "id": 23930,
@@ -49124,7 +49361,16 @@
             "rating": null,
             "rating_count": null,
             "summary": "Dark Souls III is an action role-playing game developed by FromSoftware and published by Bandai Namco Entertainment. Released in March 2016, it is the fourth entry in the Souls series and the final instalment in the Dark Souls trilogy. Set in the decaying kingdom of Lothric, players take on the role of the \"Ashen One,\" an undead warrior tasked with rekindling the First Flame to prevent the world from falling into darkness.\n\nThe game features challenging combat, intricate level design, and a deep, lore-rich narrative.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 26916,
+                    "name": "Dark Souls III: The Ringed City"
+                },
+                {
+                    "id": 23158,
+                    "name": "Dark Souls III: Ashes of Ariandel"
+                }
+            ],
             "keywords": [
                 {
                     "id": 151,
@@ -50561,6 +50807,14 @@
                 {
                     "id": 153706,
                     "name": "Forza Horizon 4: 1967 Sunbeam Tiger"
+                },
+                {
+                    "id": 121517,
+                    "name": "Forza Horizon 4: LEGO Speed Champions"
+                },
+                {
+                    "id": 112024,
+                    "name": "Forza Horizon 4: Fortune Island"
                 }
             ],
             "keywords": [
@@ -51089,6 +51343,14 @@
                 {
                     "id": 241432,
                     "name": "Assassin's Creed Odyssey: The Blind King"
+                },
+                {
+                    "id": 112732,
+                    "name": "Assassin's Creed Odyssey: Legacy of the First Blade"
+                },
+                {
+                    "id": 113098,
+                    "name": "Assassin's Creed Odyssey: The Fate of Atlantis"
                 }
             ],
             "keywords": [
@@ -52253,7 +52515,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "For The King is a turn based roguelike, RPG that can be played solo or cooperatively online and features strategic adventuring, turn based combat, and persistent choices. Players must survive cunning enemies and creatures, wicked weather and brutal traps in their quest to solve the mysterious death of the king and bring order to the land.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 366684,
+                    "name": "For The King: Lost Civilization"
+                }
+            ],
             "keywords": [
                 {
                     "id": 415,
@@ -52552,7 +52819,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "Welcome to a vibrant world rich with the beauty of nature \u2013 but inhabited by awe-inspiring, highly advanced machines. As a young machine hunter named Aloy, you must unravel the mysteries of this world and find your own destiny.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 37083,
+                    "name": "Horizon Zero Dawn: The Frozen Wilds"
+                }
+            ],
             "keywords": [
                 {
                     "id": 69,
@@ -53165,6 +53437,14 @@
                 {
                     "id": 162075,
                     "name": "Tropico 5: Map Pack"
+                },
+                {
+                    "id": 53842,
+                    "name": "Tropico 5: Espionage"
+                },
+                {
+                    "id": 53840,
+                    "name": "Tropico 5: Waterborne"
                 }
             ],
             "keywords": [
@@ -54544,6 +54824,10 @@
                 {
                     "id": 19451,
                     "name": "XCOM 2: Alien Hunters"
+                },
+                {
+                    "id": 37060,
+                    "name": "XCOM 2: War of the Chosen"
                 }
             ],
             "keywords": [
@@ -56024,6 +56308,22 @@
                 {
                     "id": 26109,
                     "name": "Battlefield 1: Deluxe Edition Upgrade"
+                },
+                {
+                    "id": 76190,
+                    "name": "Battlefield 1: Turning Tides"
+                },
+                {
+                    "id": 82528,
+                    "name": "Battlefield 1: Apocalypse"
+                },
+                {
+                    "id": 28966,
+                    "name": "Battlefield 1: In the Name of the Tsar"
+                },
+                {
+                    "id": 26941,
+                    "name": "Battlefield 1: They Shall Not Pass"
                 }
             ],
             "keywords": [
@@ -57938,7 +58238,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "Domina is a Gladiator management game.\nThe graphics are definitely stylish (a type of pixel art very popular at the time) and the music mixes modern rhythms with ancient sounds in an exceptional way.\n\nThe gaming system is based on limited time and resources. Each day runs rather quickly and the player can play only a few activities. Training your fighters is essential, as is winning in the arena and obtaining prizes and resources that will allow us to better equip our gladiators and obtain favors from the authorities.\n\nThe fights are always risky because no result is perfectly guaranteed and losing the best fighters is a tragedy from which you recover only with great difficulty, especially when you are defeated in fights between teams of gladiators. Over time their ludus will grow in celebrity (in case of success) and we can compete with increasingly complex challenges, including participation in tournaments in various parts of Italy of increasing difficulty against opponents.\n\nFinally, there are the touches of class as gladiators who get drunk in the arena (if you insist on rewarding them with wine during training), weapons launched by the public to help a fighter, severed limbs and the ability to post on facebook and twitter replays duels.\n\nBut Domina also impresses with a different aspect from that of mere gameplay or production values. Domina is in fact a title designed to be played in a stream and offers several moments of meaningful interaction with the spectators. First of all, once the Twitch mode is activated, the game collects the names of the stream viewers and uses them for the various gladiators that the streamer manages during the game; both the first batch of fighters and all subsequent new arrivals will be identifiable as the stream viewers.\n\nAlready this, by itself, allows Domina to acquire a new level of interaction with the public and, therefore, of entertainment. The viewers follow the story of their character, require training, new equipment and invoke the use in the arena. As has already happened in an unstructured way in games like X-Com (the streamer created the characters in the image and request of the viewers), so it happens in a structured and automatic way in Domina.\n\nBut that is not all. In Domina the viewers vote in the various multi-choice events proposed by the game using a mechanism similar to other 'stream based' games. And then you enter the arena and the fun is multiplied because not only spectators can participate by launching incitements and insults (thus determining other game statistics), but, in case a gladiator surrenders without being killed, they can vote for death or life through the classic thumb up / down.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 167335,
+                    "name": "Domina: Ludus Expansion - Livery"
+                }
+            ],
             "keywords": [
                 {
                     "id": 343,
@@ -60649,7 +60954,20 @@
             "rating": null,
             "rating_count": null,
             "summary": "In Nioh, players will traverse war-torn Japan as William, a blonde-haired swordsman whose background as a fierce warrior and seasoned knowledge of the blade allows him to survive in the demon-plagued land of the samurai. Known as Yokai, these demons inhabit a number of dangerous locations and lie in wait in the shadows to ambush unsuspecting victims. Players will also face off with other samurai in supernatural sword battles and intense, multi-target engagements offering a level of difficulty that will truly test even the most hardened samurai\u2019s skills, patience, and strategy.\n\nOffering a deep and original storyline that takes place during the Warring States Period of Japanese history alongside strategic sword-fighting action, Nioh will challenge players in a way that makes every mission and accomplishment feel earned and worthwhile.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 59591,
+                    "name": "Nioh: Bloodshed's End"
+                },
+                {
+                    "id": 46777,
+                    "name": "Nioh: Defiant Honor"
+                },
+                {
+                    "id": 28366,
+                    "name": "Nioh: Dragon of the North"
+                }
+            ],
             "keywords": [
                 {
                     "id": 61,
@@ -61977,6 +62295,14 @@
                 {
                     "id": 164406,
                     "name": "Sid Meier's Civilization VI: Maya & Gran Colombia Pack"
+                },
+                {
+                    "id": 113374,
+                    "name": "Sid Meier's Civilization VI: Gathering Storm"
+                },
+                {
+                    "id": 76420,
+                    "name": "Sid Meier's Civilization VI: Rise and Fall"
                 }
             ],
             "keywords": [
@@ -64974,6 +65300,18 @@
                 {
                     "id": 170451,
                     "name": "The Witcher 3: Wild Hunt - New Quest 'Contract: Missing Miners'"
+                },
+                {
+                    "id": 12503,
+                    "name": "The Witcher 3: Wild Hunt - Hearts of Stone"
+                },
+                {
+                    "id": 13166,
+                    "name": "The Witcher 3: Wild Hunt - Blood and Wine"
+                },
+                {
+                    "id": 403150,
+                    "name": "The Witcher 3: Wild Hunt - Songs of the Past"
                 }
             ],
             "keywords": [
@@ -65908,7 +66246,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "An action RPG in which the player embodies a Hunter who, after being transfused with the mysterious blood local to the city of Yharnam, sets off into a \"night of the Hunt\", an extended night in which Hunters may phase in and out of dream and reality in order to thin the outbreak of abominable beasts that plague the land and, for the more resilient and insightful Hunters, uncover the answers to the Hunt's many mysteries.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 14647,
+                    "name": "Bloodborne: The Old Hunters"
+                }
+            ],
             "keywords": [
                 {
                     "id": 129,
@@ -69280,7 +69623,24 @@
             "rating": null,
             "rating_count": null,
             "summary": "Bungie has emphasized that the universe of Destiny will be \"alive\". Events may happen in-game that are not necessarily controlled or planned by the developer, which will help to create a dynamic developing experience for Bungie and a dynamic playing experience for gamers. The game's style has been described a first-person shooter that will incorporate massively multiplayer online game (MMO) elements, but Bungie has avoided defining Destiny as a traditional MMO game. Instead, the game has been referred to as a \"shared-world shooter,\" as it lacks many of the characteristics of a traditional MMO game. For instance, rather than players being able to see and interact with all other players in the game or on a particular server\u2014as is the case in many conventional MMO games\u2014Destiny will include on-the-fly matchmaking that will allow players to see and interact only with other players with whom they are \"matched\" by the game.\nDestiny will incorporate a new game engine that allows global illuminations and real-time dynamic lighting to occur together. An innovation in Bungie's \"hopper\" technology, which has been the backbone for Halo's matchmaking system, will allow better player matchmaking in order to create a more natural experience in either cooperative or competitive multiplayer modes.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 11174,
+                    "name": "Destiny: The Taken King"
+                },
+                {
+                    "id": 19587,
+                    "name": "Destiny: Rise of Iron"
+                },
+                {
+                    "id": 19920,
+                    "name": "Destiny: The Dark Below"
+                },
+                {
+                    "id": 19921,
+                    "name": "Destiny: House of Wolves"
+                }
+            ],
             "keywords": [
                 {
                     "id": 3,
@@ -71160,7 +71520,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "The Talos Principle is a philosophical first-person puzzle game from Croteam, the creators of the legendary Serious Sam series, written by Tom Jubert (FTL, The Swapper) and Jonas Kyratzes (The Sea Will Claim Everything).",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 15815,
+                    "name": "The Talos Principle: Road to Gehenna"
+                }
+            ],
             "keywords": [
                 {
                     "id": 274,
@@ -73183,7 +73548,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "In Magic 2015, players are given the ability to create custom decks. As games are won and experience is earned, new cards of the player's choice are added to their collection. Players are also given the ability to open virtual booster packs to give more options when deck building, and the game gives assistance in creating decks.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 362456,
+                    "name": "Magic: The Gathering - Duels of the Planeswalkers 2015: Garruk's Revenge"
+                }
+            ],
             "keywords": [
                 {
                     "id": 1158,
@@ -73432,7 +73802,156 @@
             "rating": null,
             "rating_count": null,
             "summary": "Hearthstone is a free-to-play digital collectible card game set in the Warcraft universe. Originally subtitled Heroes of Warcraft, the game features turn-based one-on-one matches where players build 30-card decks and select heroes from eleven classes, each with unique abilities. Players spend mana crystals each turn to summon minions, cast spells, and use weapons with the goal of reducing their opponent's health to zero. The game includes multiple modes such as ranked competitive play, Arena drafting, Battlegrounds (an auto battler for eight players), and rotating Tavern Brawl challenges. New card sets are released as expansions every four months, with a Standard format that rotates older cards out of competitive play.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 116236,
+                    "name": "Hearthstone: Rise of Shadows"
+                },
+                {
+                    "id": 389375,
+                    "name": "Hearthstone: Cataclysm"
+                },
+                {
+                    "id": 322149,
+                    "name": "Hearthstone: The Lost City of Un'Goro"
+                },
+                {
+                    "id": 121499,
+                    "name": "Hearthstone: Saviors of Uldum"
+                },
+                {
+                    "id": 325842,
+                    "name": "Hearthstone: Perils in Paradise"
+                },
+                {
+                    "id": 25601,
+                    "name": "Hearthstone: Mean Streets of Gadgetzan"
+                },
+                {
+                    "id": 21973,
+                    "name": "Hearthstone: The Grand Tournament"
+                },
+                {
+                    "id": 21977,
+                    "name": "Hearthstone: Curse of Naxxramas"
+                },
+                {
+                    "id": 19162,
+                    "name": "Hearthstone: Whispers of Old Gods"
+                },
+                {
+                    "id": 21971,
+                    "name": "Hearthstone: Goblins vs Gnomes"
+                },
+                {
+                    "id": 21975,
+                    "name": "Hearthstone: The League of Explorers"
+                },
+                {
+                    "id": 27429,
+                    "name": "Hearthstone: Journey to Un'Goro"
+                },
+                {
+                    "id": 76152,
+                    "name": "Hearthstone: Kobolds & Catacombs"
+                },
+                {
+                    "id": 21976,
+                    "name": "Hearthstone: One Night in Karazhan"
+                },
+                {
+                    "id": 52016,
+                    "name": "Hearthstone: Knights of the Frozen Throne"
+                },
+                {
+                    "id": 425976,
+                    "name": "Hearthstone: Reign of the Black Empire"
+                },
+                {
+                    "id": 387387,
+                    "name": "Hearthstone: Murder at Castle Nathria"
+                },
+                {
+                    "id": 387381,
+                    "name": "Hearthstone: United in Stormwind"
+                },
+                {
+                    "id": 387390,
+                    "name": "Hearthstone: March of the Lich King"
+                },
+                {
+                    "id": 387386,
+                    "name": "Hearthstone: Voyage to the Sunken City"
+                },
+                {
+                    "id": 387383,
+                    "name": "Hearthstone: Fractured in Alterac Valley"
+                },
+                {
+                    "id": 143738,
+                    "name": "Hearthstone: Forged in the Barrens"
+                },
+                {
+                    "id": 21974,
+                    "name": "Hearthstone: Blackrock Mountain"
+                },
+                {
+                    "id": 409429,
+                    "name": "Hearthstone: Escape from Violet Hold"
+                },
+                {
+                    "id": 322150,
+                    "name": "Hearthstone: Across the Timeways"
+                },
+                {
+                    "id": 275172,
+                    "name": "Hearthstone: Showdown in the Badlands"
+                },
+                {
+                    "id": 96374,
+                    "name": "Hearthstone: The Witchwood"
+                },
+                {
+                    "id": 125176,
+                    "name": "Hearthstone: Descent of Dragons"
+                },
+                {
+                    "id": 297259,
+                    "name": "Hearthstone: Whizbang's Workshop"
+                },
+                {
+                    "id": 322147,
+                    "name": "Hearthstone: The Great Dark Beyond"
+                },
+                {
+                    "id": 322148,
+                    "name": "Hearthstone: Into the Emerald Dream"
+                },
+                {
+                    "id": 131879,
+                    "name": "Hearthstone: Ashes of Outland"
+                },
+                {
+                    "id": 256780,
+                    "name": "Hearthstone: Titans"
+                },
+                {
+                    "id": 105125,
+                    "name": "Hearthstone: The Boomsday Project"
+                },
+                {
+                    "id": 138798,
+                    "name": "Hearthstone: Scholomance Academy"
+                },
+                {
+                    "id": 111655,
+                    "name": "Hearthstone: Rastakhan's Rumble"
+                },
+                {
+                    "id": 387391,
+                    "name": "Hearthstone: Festival of Legends"
+                }
+            ],
             "keywords": [
                 {
                     "id": 96,
@@ -74621,6 +75140,18 @@
                 {
                     "id": 296954,
                     "name": "Hero Siege: Stormweaver"
+                },
+                {
+                    "id": 168489,
+                    "name": "Hero Siege: Wrath of Mevius - Digital Collector's Edition"
+                },
+                {
+                    "id": 204954,
+                    "name": "Hero Siege: Gates of Valhalla - Collector's Edition"
+                },
+                {
+                    "id": 204957,
+                    "name": "Hero Siege: Gates of Valhalla"
                 }
             ],
             "keywords": [
@@ -76835,7 +77366,40 @@
             "rating": null,
             "rating_count": null,
             "summary": "In The Sims 2, your Sims will be more lifelike, more responsive, and more complex than ever before. You'll be able to control your Sims over their entire lifetimes, taking them from their first steps to their golden years. Guide them through \"Life's Big Moments\" and build their \"Life Score\" with every decision you make. And since every Sim will have its own DNA, their appearance and personality will be passed down through the generations. Life in The Sims 2 will take on a whole different dimension with an entirely new 3-D engine.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 5535,
+                    "name": "The Sims 2: Open for Business"
+                },
+                {
+                    "id": 5538,
+                    "name": "The Sims 2: Apartment Life"
+                },
+                {
+                    "id": 225,
+                    "name": "The Sims 2: Pets"
+                },
+                {
+                    "id": 5536,
+                    "name": "The Sims 2: Bon Voyage"
+                },
+                {
+                    "id": 13126,
+                    "name": "The Sims 2: University"
+                },
+                {
+                    "id": 226,
+                    "name": "The Sims 2: Seasons"
+                },
+                {
+                    "id": 5534,
+                    "name": "The Sims 2: Nightlife"
+                },
+                {
+                    "id": 5537,
+                    "name": "The Sims 2: FreeTime"
+                }
+            ],
             "keywords": [
                 {
                     "id": 43,
@@ -78877,6 +79441,18 @@
                 {
                     "id": 224108,
                     "name": "StarCraft: Precursor"
+                },
+                {
+                    "id": 456,
+                    "name": "StarCraft: Brood War"
+                },
+                {
+                    "id": 66116,
+                    "name": "StarCraft: Retribution"
+                },
+                {
+                    "id": 75401,
+                    "name": "StarCraft: Insurrection"
                 }
             ],
             "keywords": [
@@ -82092,7 +82668,20 @@
             "rating": null,
             "rating_count": null,
             "summary": "In Age of Empires II: HD Edition, fans of the original game and new players alike will fall in love with the classic Age of Empires II experience. Explore all the original single player campaigns from both Age of Kings and The Conquerors expansion, choose from 18 civilizations spanning over a thousand years of history, and head online to challenge other Steam players in your quest for world domination throughout the ages. Originally developed by Ensemble Studios and reimagined in high definition by Hidden Path Entertainment, Microsoft Studios is proud to bring Age of Empires II: HD Edition.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 68158,
+                    "name": "Age of Empires II: HD Edition - The African Kingdoms"
+                },
+                {
+                    "id": 75298,
+                    "name": "Age of Empires II: HD Edition - Rise of the Rajas"
+                },
+                {
+                    "id": 9951,
+                    "name": "Age of Empires II: HD Edition - The Forgotten"
+                }
+            ],
             "keywords": [
                 {
                     "id": 993,
@@ -82262,7 +82851,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "The award-winning developer Crytek is back with Crysis 3, the first blockbuster shooter of 2013! Crysis 3 is the ultimate sandbox shooter, realized in the stunning visuals only Crytek and the latest version of CryENGINE can deliver. Available now on Xbox 360, PlayStation 3, and PC.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 10117,
+                    "name": "Crysis 3: The Lost Island"
+                }
+            ],
             "keywords": [
                 {
                     "id": 3,
@@ -83111,7 +83705,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "XCOM: Enemy Unknown is a turn-based tactics game with a strategic management layer, and a reimagining of the 1994 strategy title UFO: Enemy Unknown. Players lead a squad of soldiers through turn-based combat missions against alien forces, using cover, positioning, and class-based abilities, where fallen soldiers can be lost permanently. Between missions, players oversee a central base: researching recovered alien technology, building facilities, managing funds, and deciding which global threats to respond to as they try to keep member nations from abandoning the project.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 5894,
+                    "name": "XCOM: Enemy Within"
+                }
+            ],
             "keywords": [
                 {
                     "id": 3,
@@ -85544,7 +86143,16 @@
             "rating": null,
             "rating_count": null,
             "summary": "A turn-based strategy video game set around several different historic civilizations.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 72019,
+                    "name": "Sid Meier's Civilization II: Fantastic Worlds"
+                },
+                {
+                    "id": 115032,
+                    "name": "Sid Meier's Civilization II: Conflicts in Civilization"
+                }
+            ],
             "keywords": [],
             "created_at": 1317748691,
             "updated_at": 1796420506,
@@ -86492,6 +87100,10 @@
                 {
                     "id": 362453,
                     "name": "Magic: The Gathering - Duels of the Planeswalkers 2013: Deck Pack 2"
+                },
+                {
+                    "id": 20835,
+                    "name": "Magic: The Gathering - Duels of the Planeswalkers 2013: Expansion"
                 }
             ],
             "keywords": [
@@ -87179,6 +87791,10 @@
                 {
                     "id": 38659,
                     "name": "Diablo III: Rise of the Necromancer"
+                },
+                {
+                    "id": 3182,
+                    "name": "Diablo III: Reaper of Souls"
                 }
             ],
             "keywords": [
@@ -87657,7 +88273,16 @@
             "rating": null,
             "rating_count": null,
             "summary": "It has all the features, flexibility, art, animation, and power you need to create an environment of your dreams. Choose from a selection of bonus cities and scenarios to rule or ruin as you please. Build schools, libraries, hospitals, zoos, prisons, power plants, and much more... Lay down roads, railways, and highways. Explore the underground layer and build subways and utilities without compromising your aesthetics. Customize different buildings or design your own graphics sets from scratch.\n\nThis is the ultimate classic Maxis city-building and management simulation. If this game were any more realistic, it'd be illegal to turn it off!",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 130907,
+                    "name": "SimCity 2000 Urban Renewal Kit"
+                },
+                {
+                    "id": 314688,
+                    "name": "SimCity 2000: Scenarios Volume 1: Great Disasters"
+                }
+            ],
             "keywords": [
                 {
                     "id": 994,
@@ -89769,7 +90394,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "Chivalry: Medieval Warfare is a fast-paced online multiplayer action game which will have players turning in their guns and grenades for battle axes and swords. Chivalry: Medieval Warfare combines a sharp melee edge and familiar competitive gameplay along with the genuine look and feel of open-field combat in the Middle Ages. Players will use different attacks, blocks and counters insuring that combat is tactical, responsive and of course chaotic.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 10083,
+                    "name": "Chivalry: Deadliest Warrior"
+                }
+            ],
             "keywords": [
                 {
                     "id": 151,
@@ -90134,7 +90764,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "Set out on a grand adventure in this turn-based, retro style, pixel-art RPG, inspired by the great titles of the 90's. Take on the roles of in-game players taking on the roles of their characters in a traditional pen and paper RPG session in the ultimate meta roleplaying experience.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 171459,
+                    "name": "Knights of Pen and Paper: Haunted Fall"
+                }
+            ],
             "keywords": [
                 {
                     "id": 126,
@@ -92154,6 +92789,10 @@
                 {
                     "id": 2992,
                     "name": "The Elder Scrolls V: Skyrim - Dawnguard"
+                },
+                {
+                    "id": 6069,
+                    "name": "The Elder Scrolls V: Skyrim - Dragonborn"
                 }
             ],
             "keywords": [
@@ -92908,7 +93547,28 @@
             "rating": null,
             "rating_count": null,
             "summary": "In Battlefield 3, players step into the role of the elite U.S. Marines. As the first boots on the ground, players will experience heart-pounding missions across diverse locations including Paris, Tehran and New York. As a U.S. Marine in the field, periods of tension and anticipation are punctuated by moments of complete chaos. As bullets whiz by, as walls crumble, as explosions force players to the ground, the battlefield feels more alive and interactive than ever before.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 3038,
+                    "name": "Battlefield 3: Aftermath"
+                },
+                {
+                    "id": 3039,
+                    "name": "Battlefield 3: End Game"
+                },
+                {
+                    "id": 3036,
+                    "name": "Battlefield 3: Close Quarters"
+                },
+                {
+                    "id": 3033,
+                    "name": "Battlefield 3: Back to Karkand"
+                },
+                {
+                    "id": 3037,
+                    "name": "Battlefield 3: Armored Kill"
+                }
+            ],
             "keywords": [
                 {
                     "id": 1,
@@ -94056,6 +94716,10 @@
                 {
                     "id": 26116,
                     "name": "Batman: Arkham City - Catwoman Bundle"
+                },
+                {
+                    "id": 18442,
+                    "name": "Batman: Arkham City - Harley Quinn's Revenge"
                 }
             ],
             "keywords": [
@@ -101980,6 +102644,10 @@
                 {
                     "id": 50820,
                     "name": "Magicka: Wizard's Survival Kit"
+                },
+                {
+                    "id": 21781,
+                    "name": "Magicka: Vietnam"
                 }
             ],
             "keywords": [
@@ -104080,6 +104748,10 @@
                 {
                     "id": 22962,
                     "name": "Battlefield: Bad Company 2 - Onslaught"
+                },
+                {
+                    "id": 607,
+                    "name": "Battlefield: Bad Company 2 Vietnam"
                 }
             ],
             "keywords": [
@@ -104256,7 +104928,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "Combining the deep tactical elements of turn-based strategy games with the rapid gameplay of real-time strategy, Rise of Nations puts you in command of one of 18 civilizations over the course of thousands of years of history.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 849,
+                    "name": "Rise of Nations: Thrones & Patriots"
+                }
+            ],
             "keywords": [
                 {
                     "id": 1,
@@ -106288,6 +106965,54 @@
                 {
                     "id": 14564,
                     "name": "The Sims 3: Hidden Springs"
+                },
+                {
+                    "id": 13116,
+                    "name": "The Sims 3: Into the Future"
+                },
+                {
+                    "id": 13115,
+                    "name": "The Sims 3: Island Paradise"
+                },
+                {
+                    "id": 10981,
+                    "name": "The Sims 3: Generations"
+                },
+                {
+                    "id": 13114,
+                    "name": "The Sims 3: Seasons"
+                },
+                {
+                    "id": 13098,
+                    "name": "The Sims 3: Ambitions"
+                },
+                {
+                    "id": 7645,
+                    "name": "The Sims 3: Supernatural"
+                },
+                {
+                    "id": 3158,
+                    "name": "The Sims 3: University Life"
+                },
+                {
+                    "id": 13112,
+                    "name": "The Sims 3: Late Night"
+                },
+                {
+                    "id": 13113,
+                    "name": "The Sims 3: Pets"
+                },
+                {
+                    "id": 30145,
+                    "name": "The Sims 3: Showtime Katy Perry Collector's Edition"
+                },
+                {
+                    "id": 10980,
+                    "name": "The Sims 3: Showtime"
+                },
+                {
+                    "id": 898,
+                    "name": "The Sims 3: World Adventures"
                 }
             ],
             "keywords": [
@@ -111401,6 +112126,10 @@
                 {
                     "id": 117267,
                     "name": "Burnout Paradise: Big Surf Island"
+                },
+                {
+                    "id": 23041,
+                    "name": "Burnout Paradise: Bikes Pack"
                 }
             ],
             "keywords": [
@@ -125037,7 +125766,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "Half-Life is a 1998 first-person shooter (FPS) game developed by Valve Corporation and published by Sierra Studios for Windows. It was Valve's debut product and the first game in the Half-Life series. The player assumes the role of Gordon Freeman, a theoretical physicist who must escape from the Black Mesa Research Facility after it is overrun by aliens following a disastrous scientific experiment. Its gameplay consists of diverse combat, exploration and puzzles.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 252806,
+                    "name": "Half-Life: Hostile Takeover"
+                }
+            ],
             "keywords": [
                 {
                     "id": 3,
@@ -125546,7 +126280,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "Grand Theft Auto is the first game in the Grand Theft Auto series and a sandbox-crime game published by Rockstar Games.\n\nThe original Grand Theft Auto is made up of a series of levels each set in one of the three cities in the game. In each level, the player has a target number of points to achieve, and five lives to attain the score.\n\nThe score counter doubles as a money meter; the player can spend this money on paint jobs and various other things. However, any money spent is of course taken away from the score, making the goal that little bit further away.\n\nOn obtaining the target number of points, the player must then drive to a certain location to complete the level, which allows progress to the next one.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 8235,
+                    "name": "Grand Theft Auto: London 1969"
+                }
+            ],
             "keywords": [
                 {
                     "id": 129,
@@ -132790,7 +133529,24 @@
             "rating": null,
             "rating_count": null,
             "summary": "Lineage II. The legend that started it all. MMORPG with a huge open world and a variety of social features. Become a powerful warrior, play a new class (the Death Knight) and join the fight for dominance!",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 102485,
+                    "name": "Lineage II: The Chaotic Chronicle"
+                },
+                {
+                    "id": 21497,
+                    "name": "Lineage II: The Chaotic Throne - The 1st Throne: The Kamael"
+                },
+                {
+                    "id": 23530,
+                    "name": "Lineage 2: Goddess of Destruction"
+                },
+                {
+                    "id": 56276,
+                    "name": "Lineage II: Grand Crusade"
+                }
+            ],
             "keywords": [
                 {
                     "id": 236,
@@ -138591,7 +139347,16 @@
             "rating": null,
             "rating_count": null,
             "summary": "RollerCoaster Tycoon 3 is a 3D theme park management and construction simulation. Players can build and manage amusement parks, design roller coasters, and view attractions from multiple camera angles, including the Coaster Cam, which allows rides to be experienced from a first-person perspective.\n\nThe game includes a redesigned user interface, full camera control, a park lighting system, and customizable guests that can be added to the park. Fireworks displays can be created with the Fireworks MixMaster, while Sandbox mode provides unlimited funds for unrestricted park construction. Available visual themes include Generic, Spooky, Western, Adventure, and Sci-fi.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 22288,
+                    "name": "RollerCoaster Tycoon 3: Soaked!"
+                },
+                {
+                    "id": 22514,
+                    "name": "RollerCoaster Tycoon 3: Wild!"
+                }
+            ],
             "keywords": [
                 {
                     "id": 379,
@@ -139436,7 +140201,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "Having placed their previous online shooters in WWII, the Vietnam War, and modern day settings, Battlefield 2142 took place in a future where a new ice age had thrown the world into a panic.\n\nThe soil not covered by ice can only feed a fraction of the Earth\u2019s population, and players choose to fight for one of two military super powers in an epic battle for survival: The European Union or the newly formed Pan Asian Coalition. Introducing a futuristic art style, science fiction weaponry, and the asymmetric game mode Titan, Battlefield 2142 still has a hardcore following that doesn\u2019t want to leave the future behind.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 14535,
+                    "name": "Battlefield 2142: Northern Strike"
+                }
+            ],
             "keywords": [
                 {
                     "id": 1,
@@ -141887,6 +142657,30 @@
                 {
                     "id": 271795,
                     "name": "Aftershock for Quake"
+                },
+                {
+                    "id": 15759,
+                    "name": "Quake: Mission Pack 2 - Dissolution of Eternity"
+                },
+                {
+                    "id": 62367,
+                    "name": "Q!Zone"
+                },
+                {
+                    "id": 15760,
+                    "name": "Quake: Mission Pack 1 - Scourge of Armagon"
+                },
+                {
+                    "id": 196720,
+                    "name": "The Sword of Ares for Quake"
+                },
+                {
+                    "id": 71652,
+                    "name": "Malice for Quake"
+                },
+                {
+                    "id": 165308,
+                    "name": "Quake: Abyss of Pandemonium"
                 }
             ],
             "keywords": [
@@ -143395,7 +144189,16 @@
             "rating": null,
             "rating_count": null,
             "summary": "The premise of the game is to complete a series of preset scenarios by successfully building and maintaining amusement parks through business ownership as a theme park entrepreneur. The key to any park is building a large amount and diverse range of rides for the visitors. Players can choose from dozens of roller coaster types and can also build log flumes, carousels, bumper cars, haunted houses, go karts, ferris wheels, and swinging ships, among other rides. The intensity and type of rides must be balanced, as visitors' preferences vary significantly from person to person. For example, some guests prefer exciting rides and have high nausea tolerance levels, while other guests are just the opposite.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 19528,
+                    "name": "RollerCoaster Tycoon: Corkscrew Follies"
+                },
+                {
+                    "id": 19529,
+                    "name": "RollerCoaster Tycoon: Loopy Landscapes"
+                }
+            ],
             "keywords": [
                 {
                     "id": 379,
@@ -144267,7 +145070,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "Like its predecessor, Diablo II is an action role-playing game with dark fantasy and horror themes. The player controls a new hero attempting to stop the destruction unleashed by Diablo's return. The game's 4 acts feature a variety of locations and settings to explore and battle in, as well as an increased cast of characters to play as and interact with. Diablo II had become one of the most popular online games of all time. Major factors that contributed to Diablo II's success include what fans found to be addictive hack-and-slash gameplay and free access to Battle.net.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 246,
+                    "name": "Diablo II: Lord of Destruction"
+                }
+            ],
             "keywords": [
                 {
                     "id": 5,
@@ -146755,7 +147563,56 @@
             "rating": null,
             "rating_count": null,
             "summary": "World of Warcraft is a massively multiplayer online roleplaying game (MMORPG) set in the Warcraft universe. Players assume the roles of Warcraft heroes as they explore, adventure, and quest across a vast world. Being \"Massively Multiplayer,\" World of Warcraft allows thousands of players to interact within the same world. Whether adventuring together or fighting against each other in epic battles, players will form friendships, forge alliances, and compete with enemies for power and glory.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 3157,
+                    "name": "World of Warcraft: Warlords of Draenor"
+                },
+                {
+                    "id": 227,
+                    "name": "World of Warcraft: The Burning Crusade"
+                },
+                {
+                    "id": 1332,
+                    "name": "World of Warcraft: Mists of Pandaria"
+                },
+                {
+                    "id": 275176,
+                    "name": "World of Warcraft: The War Within"
+                },
+                {
+                    "id": 229,
+                    "name": "World of Warcraft: Cataclysm"
+                },
+                {
+                    "id": 228,
+                    "name": "World of Warcraft: Wrath of the Lich King"
+                },
+                {
+                    "id": 11593,
+                    "name": "World of Warcraft: Legion"
+                },
+                {
+                    "id": 198157,
+                    "name": "World of Warcraft: Dragonflight"
+                },
+                {
+                    "id": 125175,
+                    "name": "World of Warcraft: Shadowlands"
+                },
+                {
+                    "id": 275178,
+                    "name": "World of Warcraft: The Last Titan"
+                },
+                {
+                    "id": 275177,
+                    "name": "World of Warcraft: Midnight"
+                },
+                {
+                    "id": 75380,
+                    "name": "World of Warcraft: Battle for Azeroth"
+                }
+            ],
             "keywords": [
                 {
                     "id": 87,
@@ -148448,7 +149305,12 @@
             "rating": null,
             "rating_count": null,
             "summary": "Quake III Arena is a first-person shooter built around competitive multiplayer combat. Unlike earlier entries in the Quake series, it has no story-driven campaign, and its single-player mode instead pits the player against computer-controlled bots across a series of increasingly difficult arenas. Matches take place in maps that mix gothic and technological architecture, with weapons and power-ups spawning at fixed points that players fight to control. Movement techniques such as strafe-jumping and rocket-jumping are central to high-level play. Game modes include free-for-all deathmatch, team deathmatch, one-on-one tournament duels, and capture the flag, and the game supports network and internet play along with extensive customization and modding.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 6634,
+                    "name": "Quake III: Team Arena"
+                }
+            ],
             "keywords": [
                 {
                     "id": 129,
@@ -148769,7 +149631,16 @@
             "rating": null,
             "rating_count": null,
             "summary": "Stretch your imagination further to build bigger parks and higher coasters! Break ground and start from scratch, open the gates to a remarkable Six Flags park, or just create the most gut-wrenching roller coaster imaginable - now you can play your way! Choose and complete different scenarios accordingly to the experience and content you like. Satisfy the visitors by building various attractions and facilities.Wild new rides, exciting new themes, and improved easy-to-use building tools make creating the ultimate amusement park more fun than ever!",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 77218,
+                    "name": "RollerCoaster Tycoon 2: Time Twister"
+                },
+                {
+                    "id": 23705,
+                    "name": "RollerCoaster Tycoon 2: Wacky Worlds"
+                }
+            ],
             "keywords": [
                 {
                     "id": 379,
@@ -148953,6 +149824,10 @@
                 {
                     "id": 3814,
                     "name": "Battlefield 2: Armored Fury"
+                },
+                {
+                    "id": 347,
+                    "name": "Battlefield 2: Special Forces"
                 }
             ],
             "keywords": [
@@ -151430,7 +152305,36 @@
             "rating": null,
             "rating_count": null,
             "summary": "The Sims is a life-building simulation with emphasis on intimate details of individual characters rather than expansion of an entire society or civilization. You are in control of nearly every aspect of the lives of the individuals who make up your chosen population in the neighborhood. Characters are developed from the ground up and you infuse and mold them with personalities, looks, desires, moods, urges, living arrangements, career and personal choices, life styles, and reactions.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 5533,
+                    "name": "The Sims: Makin' Magic"
+                },
+                {
+                    "id": 5531,
+                    "name": "The Sims: Unleashed"
+                },
+                {
+                    "id": 5532,
+                    "name": "The Sims: Superstar"
+                },
+                {
+                    "id": 899,
+                    "name": "The Sims: Hot Date"
+                },
+                {
+                    "id": 5528,
+                    "name": "The Sims: Livin' Large"
+                },
+                {
+                    "id": 5530,
+                    "name": "The Sims: Vacation"
+                },
+                {
+                    "id": 5529,
+                    "name": "The Sims: House Party"
+                }
+            ],
             "keywords": [
                 {
                     "id": 358,
@@ -155887,6 +156791,10 @@
                 {
                     "id": 332776,
                     "name": "Age of Mythology: The Golden Gift"
+                },
+                {
+                    "id": 8221,
+                    "name": "Age of Mythology: The Titans"
                 }
             ],
             "keywords": [
@@ -156163,7 +157071,16 @@
             "rating": null,
             "rating_count": null,
             "summary": "Building upon and vastly refining the ideas from Codename Eagle, Battlefield 1942 let players engage in infantry combat and get behind the wheel of a variety of vehicles from submarines to battleships and bombers. The game introduced the signature Battlefield rock-paper-scissors gameplay, as well as the exciting \u201cBattlefield Moments\u201d people refer to when talking about their unique and unscripted experiences within the multiplayer game.",
-            "dlcs": [],
+            "dlcs": [
+                {
+                    "id": 346,
+                    "name": "Battlefield 1942: Secret Weapons of WWII"
+                },
+                {
+                    "id": 345,
+                    "name": "Battlefield 1942: The Road to Rome"
+                }
+            ],
             "keywords": [
                 {
                     "id": 19,
@@ -156729,6 +157646,14 @@
                 {
                     "id": 144613,
                     "name": "Quake II Netpack I: Extremities"
+                },
+                {
+                    "id": 15621,
+                    "name": "Quake II Mission Pack: Ground Zero"
+                },
+                {
+                    "id": 15620,
+                    "name": "Quake II Mission Pack: The Reckoning"
                 }
             ],
             "keywords": [
