@@ -315,8 +315,8 @@ class TestTemplatesContract:
     def test_index_template_loads_completions_json_from_static(self):
         index_html = (TEMPLATES_DIR / "index.html").read_text(encoding="utf-8")
         assert (
-            'get_url(path="completions.json")' in index_html
-        ), "index.html must load completions.json from the site root (iplayed_ssg/static)"
+            'assets::site_url(path="completions.json")' in index_html
+        ), "index.html must load completions.json from the site's base path (iplayed_ssg/static)"
 
     def test_static_completions_json_copy_is_the_trimmed_projection(self):
         """The dashboard copy served by the site must be the trimmed projection

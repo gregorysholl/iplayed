@@ -14,21 +14,8 @@
 {%- endblock -%}
 
 {%- block main -%}
-{%- set base_url = config.base_url | trim_end_matches(pat="/") -%}
-{%- set completions_url = get_url(path="completions.json") -%}
-{%- if completions_url is starting_with(base_url) -%}
-{%- set completions_url = completions_url | trim_start_matches(pat=base_url) -%}
-{%- endif -%}
-{%- if completions_url is not starting_with("/") -%}
-{%- set completions_url = "/" ~ completions_url -%}
-{%- endif -%}
-{%- set games_base_url = get_url(path='games', trailing_slash=true) -%}
-{%- if games_base_url is starting_with(base_url) -%}
-{%- set games_base_url = games_base_url | trim_start_matches(pat=base_url) -%}
-{%- endif -%}
-{%- if games_base_url is not starting_with("/") -%}
-{%- set games_base_url = "/" ~ games_base_url -%}
-{%- endif -%}
+{%- set completions_url = assets::site_url(path="completions.json") -%}
+{%- set games_base_url = assets::site_url(path='games', trailing_slash=true) -%}
 <header class="content">
     <h1>{{ config.title }}</h1>
 </header>

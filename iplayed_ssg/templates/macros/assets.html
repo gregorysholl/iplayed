@@ -1,15 +1,22 @@
-{#- Self-relative URLs for static assets.
+{#- Self-relative URLs for static assets and site data.
 
-    `get_url()` only emits absolute URLs (`config.base_url` + path), which is why
-    the head used to load fonts/css/js from the apex site and the CSP had to
-    allowlist that domain. Stripping the configured base_url leaves a
-    root-relative path such as `/css/style.css`, so every asset is fetched from
-    the site's own origin and the CSP can stay at `'self'`. -#}
-{%- macro asset_url(path, cachebust=false, trailing_slash=false) -%}
+    `get_url()` emits absolute URLs (`config.base_url` + path). Stripping only
+    the scheme and host leaves the site path prefix intact (for example
+    `/iplayed/css/style.css` instead of `/css/style.css`), so URLs stay on the
+    site's own origin while respecting project-page subpaths such as GitHub
+    Pages' `/iplayed/`. The CSP can remain at `'self'`. -#}
+{%- macro site_url(path, cachebust=false, trailing_slash=false) -%}
     {%- set base = config.base_url | trim_end_matches(pat="/") -%}
-    {%- set url = get_url(path=path, cachebust=cachebust, trailing_slash=trailing_slash) | replace(from=base, to="") -%}
+    {%- set scheme_parts = base | split(pat="://") -%}
+    {%- set scheme = scheme_parts | nth(n=0) -%}
+    {%- set host = scheme_parts | nth(n=1) | split(pat="/") | nth(n=0) -%}
+    {%- set origin = scheme ~ "://" ~ host -%}
+    {%- set url = get_url(path=path, cachebust=cachebust, trailing_slash=trailing_slash) | replace(from=origin, to="") -%}
     {%- if url is not starting_with("/") -%}
         {%- set url = "/" ~ url -%}
     {%- endif -%}
     {{- url -}}
+{%- endmacro -%}
+{%- macro asset_url(path, cachebust=false, trailing_slash=false) -%}
+    {{- self::site_url(path=path, cachebust=cachebust, trailing_slash=trailing_slash) -}}
 {%- endmacro -%}

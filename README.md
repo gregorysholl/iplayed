@@ -124,9 +124,12 @@ GitHub Pages serves the site on that subdomain).
 build emits derives from it: the nav menu and game links (`get_url()` / `permalink`),
 `<link rel="canonical">`, `og:url`, the `<loc>` values in `sitemap.xml`, the permalinks
 in the search index, and the `Sitemap:` line of the generated `robots.txt`. Static
-assets and the dashboard's data URLs stay root-relative, so they always load from
-whichever origin serves the page. There is therefore no mixed-host output: links,
-canonical, `og:url`, sitemap and robots all name the same host.
+assets and the dashboard's data URLs are same-origin: the templates strip only the
+scheme and host from `get_url()`, keeping any configured base path (for example
+`/iplayed/css/style.css` and `/iplayed/completions.json`). They therefore load from
+whichever origin serves the page while still working on project-page subpaths.
+There is no mixed-host output: links, canonical, `og:url`, sitemap and robots all
+name the same host.
 
 The apex path `https://nikolasmoya.com/iplayed/` is **non-canonical**. GitHub Pages
 cannot issue a redirect for it from this repository (the apex site is served from a
@@ -155,8 +158,9 @@ and the bare origin `/` for the home page. The non-slash variants (`/games`,
 - the logo and 404 "home" links use `get_url(path="", trailing_slash=true)` because
   `get_url(path="/")` would emit the bare origin without the slash;
 - the dashboard's game links are built in `static/js/stats-dashboard.js` from the
-  `data-games-base-url` attribute, which `templates/index.html` renders as
-  `get_url(path='games', trailing_slash=true)` → `/games/`.
+  `data-games-base-url` attribute, which `templates/index.html` renders through
+  `assets::site_url(path='games', trailing_slash=true)` → `/iplayed/games/`
+  (or `/games/` when the site is hosted at the domain root).
 
 GitHub Pages cannot be configured from this repository (no `_redirects` / `.htaccess`
 support), but it already answers a request for a directory path without the slash —

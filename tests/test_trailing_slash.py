@@ -159,11 +159,13 @@ class TestTemplatesEmitOnlySlashLinks:
         """templates/index.html feeds data-games-base-url to stats-dashboard.js,
         which appends '<slug>/' to build game links."""
         text = (TEMPLATES_DIR / "index.html").read_text(encoding="utf-8")
-        match = re.search(r"get_url\(path=['\"]games['\"]\s*,\s*trailing_slash=true\)", text)
+        match = re.search(
+            r"assets::site_url\(path=['\"]games['\"]\s*,\s*trailing_slash=true\)", text
+        )
         assert match, (
-            "index.html must render data-games-base-url with "
-            "get_url(path='games', trailing_slash=true) so the dashboard builds "
-            "slash-terminated game permalinks"
+            "index.html must render data-games-base-url through the base-path-aware "
+            "site_url(path='games', trailing_slash=true) helper so the dashboard builds "
+            "slash-terminated game permalinks under subpath deployments"
         )
 
 

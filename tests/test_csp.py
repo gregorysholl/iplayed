@@ -135,10 +135,15 @@ class TestCspPartial:
 
 
 class TestSelfRelativeAssets:
-    def test_asset_macro_strips_base_url(self):
+    def test_asset_macro_strips_only_the_origin_and_keeps_the_base_path(self):
         text = ASSETS_MACRO.read_text(encoding="utf-8")
         assert "config.base_url" in text
-        assert "replace(" in text, "the asset macro must strip config.base_url from get_url() output"
+        assert "site_url" in text, "the asset macros must share the base-path-aware site_url() helper"
+        assert 'replace(from=origin, to="")' in text, (
+            "the URL helper must strip only the scheme and host from get_url() output so a "
+            "project-page path such as /iplayed/ is preserved"
+        )
+        assert 'scheme ~ "://" ~ host' in text, "the helper must derive the origin from config.base_url"
 
     def test_no_template_hardcodes_the_apex_domain(self):
         for template in sorted(TEMPLATES_DIR.rglob("*.html")):
@@ -147,7 +152,8 @@ class TestSelfRelativeAssets:
 
     def test_link_and_script_subresources_use_the_asset_macro(self):
         """Every <link href>/<script src> in the asset templates must go through
-        assets::asset_url() so it renders as a root-relative (same-origin) URL."""
+        assets::asset_url() so it renders as a same-origin URL that keeps the
+        configured base path (e.g. /iplayed/)."""
         tag_re = re.compile(r"<(link|script)\b[^>]*>", re.S)
         attr_re = re.compile(r'(?:href|src)="(\{\{.*?\}\})"', re.S)
         checked = 0
