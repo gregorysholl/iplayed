@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+Allow: /
+Sitemap: https://gregorysholl.github.io/iplayed/sitemap.xml

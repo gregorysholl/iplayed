@@ -1,0 +1,770 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>iPlayed - playstation</title>
+    <subtitle>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://gregorysholl.github.io/iplayed/platforms/playstation/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2023-03-17T00:00:00+00:00</updated>
+    <id>https://gregorysholl.github.io/iplayed/platforms/playstation/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Tomb Raider</title>
+        <published>2023-03-17T00:00:00+00:00</published>
+        <updated>2023-03-17T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/tomb-raider/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/tomb-raider/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/tomb-raider/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Rampage World Tour</title>
+        <published>2014-11-25T00:00:00+00:00</published>
+        <updated>2014-11-25T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/rampage-world-tour/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/rampage-world-tour/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/rampage-world-tour/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Syphon Filter 2</title>
+        <published>2014-08-01T00:00:00+00:00</published>
+        <updated>2014-08-01T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/syphon-filter-2/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/syphon-filter-2/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/syphon-filter-2/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Spider-Man 2: Enter Electro</title>
+        <published>2014-01-26T00:00:00+00:00</published>
+        <updated>2014-01-26T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/spider-man-2-enter-electro/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/spider-man-2-enter-electro/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/spider-man-2-enter-electro/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Crash Team Racing</title>
+        <published>2013-07-18T00:00:00+00:00</published>
+        <updated>2013-07-18T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/crash-team-racing/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/crash-team-racing/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/crash-team-racing/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Duke Nukem: Time to Kill</title>
+        <published>2013-01-14T00:00:00+00:00</published>
+        <updated>2013-01-14T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/duke-nukem-time-to-kill--1/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/duke-nukem-time-to-kill--1/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/duke-nukem-time-to-kill--1/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Ace Combat 3: Electrosphere</title>
+        <published>2012-10-11T00:00:00+00:00</published>
+        <updated>2012-10-11T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/ace-combat-3-electrosphere/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/ace-combat-3-electrosphere/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/ace-combat-3-electrosphere/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Sid Meier&#x27;s Civilization II</title>
+        <published>2012-09-17T00:00:00+00:00</published>
+        <updated>2012-09-17T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/sid-meiers-civilization-ii/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/sid-meiers-civilization-ii/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/sid-meiers-civilization-ii/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Tomb Raider: The Last Revelation</title>
+        <published>2012-07-23T00:00:00+00:00</published>
+        <updated>2012-07-23T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/tomb-raider-the-last-revelation/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/tomb-raider-the-last-revelation/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/tomb-raider-the-last-revelation/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Dead in the Water</title>
+        <published>2012-07-18T00:00:00+00:00</published>
+        <updated>2012-07-18T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/dead-in-the-water/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/dead-in-the-water/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/dead-in-the-water/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Vigilante 8</title>
+        <published>2012-02-10T00:00:00+00:00</published>
+        <updated>2012-02-10T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/vigilante-8/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/vigilante-8/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/vigilante-8/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Vigilante 8: 2nd Offense</title>
+        <published>2011-09-28T00:00:00+00:00</published>
+        <updated>2011-09-28T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/vigilante-8-2nd-offense/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/vigilante-8-2nd-offense/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/vigilante-8-2nd-offense/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Metal Gear Solid</title>
+        <published>2011-07-27T00:00:00+00:00</published>
+        <updated>2011-07-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/metal-gear-solid/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/metal-gear-solid/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/metal-gear-solid/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Tomb Raider: Chronicles</title>
+        <published>2010-10-19T00:00:00+00:00</published>
+        <updated>2010-10-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/tomb-raider-chronicles/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/tomb-raider-chronicles/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/tomb-raider-chronicles/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Monster Rancher Hop-A-Bout</title>
+        <published>2010-02-25T00:00:00+00:00</published>
+        <updated>2010-02-25T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/monster-rancher-hop-a-bout/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/monster-rancher-hop-a-bout/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/monster-rancher-hop-a-bout/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Syphon Filter 3</title>
+        <published>2010-01-23T00:00:00+00:00</published>
+        <updated>2010-01-23T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/syphon-filter-3/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/syphon-filter-3/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/syphon-filter-3/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Mission: Impossible</title>
+        <published>2009-02-11T00:00:00+00:00</published>
+        <updated>2009-02-11T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/mission-impossible/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/mission-impossible/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/mission-impossible/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Tony Hawk&#x27;s Pro Skater 2</title>
+        <published>2008-08-19T00:00:00+00:00</published>
+        <updated>2008-08-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/tony-hawk-s-pro-skater-2/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/tony-hawk-s-pro-skater-2/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/tony-hawk-s-pro-skater-2/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Medal of Honor: Underground</title>
+        <published>2008-03-15T00:00:00+00:00</published>
+        <updated>2008-03-15T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/medal-of-honor-underground/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/medal-of-honor-underground/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/medal-of-honor-underground/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Mortal Kombat Trilogy</title>
+        <published>2008-01-19T00:00:00+00:00</published>
+        <updated>2008-01-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/mortal-kombat-trilogy/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/mortal-kombat-trilogy/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/mortal-kombat-trilogy/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Supercross 2000</title>
+        <published>2007-07-18T00:00:00+00:00</published>
+        <updated>2007-07-18T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/supercross-2000/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/supercross-2000/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/supercross-2000/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Road Rash 3D</title>
+        <published>2007-04-27T00:00:00+00:00</published>
+        <updated>2007-04-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/road-rash-3d/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/road-rash-3d/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/road-rash-3d/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Eternal Eyes</title>
+        <published>2007-04-25T00:00:00+00:00</published>
+        <updated>2007-04-25T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/eternal-eyes/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/eternal-eyes/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/eternal-eyes/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Disney&#x27;s 102 Dalmatians: Puppies to the Rescue</title>
+        <published>2007-04-04T00:00:00+00:00</published>
+        <updated>2007-04-04T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/disneys-102-dalmatians-puppies-to-the-rescue/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/disneys-102-dalmatians-puppies-to-the-rescue/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/disneys-102-dalmatians-puppies-to-the-rescue/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>World&#x27;s Scariest Police Chases</title>
+        <published>2007-03-21T00:00:00+00:00</published>
+        <updated>2007-03-21T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/worlds-scariest-police-chases/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/worlds-scariest-police-chases/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/worlds-scariest-police-chases/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Worms Armageddon</title>
+        <published>2007-01-23T00:00:00+00:00</published>
+        <updated>2007-01-23T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/worms-armageddon/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/worms-armageddon/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/worms-armageddon/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Breath of Fire IV</title>
+        <published>2006-09-18T00:00:00+00:00</published>
+        <updated>2006-09-18T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/breath-of-fire-iv/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/breath-of-fire-iv/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/breath-of-fire-iv/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Harvest Moon: Back to Nature</title>
+        <published>2006-08-06T00:00:00+00:00</published>
+        <updated>2006-08-06T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/harvest-moon-back-to-nature/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/harvest-moon-back-to-nature/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/harvest-moon-back-to-nature/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Final Fantasy IX</title>
+        <published>2006-07-12T00:00:00+00:00</published>
+        <updated>2006-07-12T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/final-fantasy-ix/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/final-fantasy-ix/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/final-fantasy-ix/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Crash Bandicoot 2: Cortex Strikes Back</title>
+        <published>2006-04-22T00:00:00+00:00</published>
+        <updated>2006-04-22T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/crash-bandicoot-2-cortex-strikes-back/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/crash-bandicoot-2-cortex-strikes-back/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/crash-bandicoot-2-cortex-strikes-back/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Breath of Fire III</title>
+        <published>2006-04-16T00:00:00+00:00</published>
+        <updated>2006-04-16T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/breath-of-fire-iii/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/breath-of-fire-iii/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/breath-of-fire-iii/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Herc&#x27;s Adventures</title>
+        <published>2006-03-23T00:00:00+00:00</published>
+        <updated>2006-03-23T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/hercs-adventures/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/hercs-adventures/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/hercs-adventures/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>James Bond 007: Tomorrow Never Dies</title>
+        <published>2005-09-15T00:00:00+00:00</published>
+        <updated>2005-09-15T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/james-bond-007-tomorrow-never-dies/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/james-bond-007-tomorrow-never-dies/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/james-bond-007-tomorrow-never-dies/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Fighting Force</title>
+        <published>2005-05-02T00:00:00+00:00</published>
+        <updated>2005-05-02T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/fighting-force/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/fighting-force/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/fighting-force/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Looney Tunes: Sheep Raider</title>
+        <published>2004-07-01T00:00:00+00:00</published>
+        <updated>2004-07-01T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/looney-tunes-sheep-raider/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/looney-tunes-sheep-raider/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/looney-tunes-sheep-raider/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Small Soldiers</title>
+        <published>2004-04-25T00:00:00+00:00</published>
+        <updated>2004-04-25T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/small-soldiers/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/small-soldiers/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/small-soldiers/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>James Bond 007: The World Is Not Enough</title>
+        <published>2004-03-12T00:00:00+00:00</published>
+        <updated>2004-03-12T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/james-bond-007-the-world-is-not-enough--2/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/james-bond-007-the-world-is-not-enough--2/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/james-bond-007-the-world-is-not-enough--2/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Gran Turismo 2</title>
+        <published>2004-03-11T00:00:00+00:00</published>
+        <updated>2004-03-11T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/gran-turismo-2/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/gran-turismo-2/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/gran-turismo-2/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Crash Bandicoot</title>
+        <published>2004-02-23T00:00:00+00:00</published>
+        <updated>2004-02-23T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/crash-bandicoot/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/crash-bandicoot/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/crash-bandicoot/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>The Mummy</title>
+        <published>2001-11-21T00:00:00+00:00</published>
+        <updated>2001-11-21T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/the-mummy--1/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/the-mummy--1/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/the-mummy--1/"></content>
+        
+    </entry>
+</feed>

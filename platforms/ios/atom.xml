@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>iPlayed - ios</title>
+    <subtitle>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://gregorysholl.github.io/iplayed/platforms/ios/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2026-12-14T00:00:00+00:00</updated>
+    <id>https://gregorysholl.github.io/iplayed/platforms/ios/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Fortnite</title>
+        <published>2026-12-14T00:00:00+00:00</published>
+        <updated>2026-12-14T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/fortnite/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/fortnite/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/fortnite/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Lichess</title>
+        <published>2026-11-08T00:00:00+00:00</published>
+        <updated>2026-11-08T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/lichess/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/lichess/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/lichess/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Star Realms</title>
+        <published>2023-05-02T00:00:00+00:00</published>
+        <updated>2023-05-02T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/star-realms/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/star-realms/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/star-realms/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Doodle Devil</title>
+        <published>2022-03-13T00:00:00+00:00</published>
+        <updated>2022-03-13T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/doodle-devil/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/doodle-devil/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/doodle-devil/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>ISlash Dojo</title>
+        <published>2020-06-17T00:00:00+00:00</published>
+        <updated>2020-06-17T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/islash-dojo/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/islash-dojo/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/islash-dojo/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Papers, Please</title>
+        <published>2013-08-25T00:00:00+00:00</published>
+        <updated>2013-08-25T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/papers-please/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/papers-please/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/papers-please/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Monument Valley</title>
+        <published>2011-08-20T00:00:00+00:00</published>
+        <updated>2011-08-20T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/monument-valley/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/monument-valley/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/monument-valley/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Temple Run</title>
+        <published>2011-08-15T00:00:00+00:00</published>
+        <updated>2011-08-15T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/temple-run/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/temple-run/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/temple-run/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Doodle God</title>
+        <published>2011-02-22T00:00:00+00:00</published>
+        <updated>2011-02-22T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/doodle-god/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/doodle-god/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/doodle-god/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Temple Run 2</title>
+        <published>2011-01-14T00:00:00+00:00</published>
+        <updated>2011-01-14T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/temple-run-2/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/temple-run-2/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/temple-run-2/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Cut the Rope</title>
+        <published>2010-06-15T00:00:00+00:00</published>
+        <updated>2010-06-15T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/cut-the-rope/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/cut-the-rope/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/cut-the-rope/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Unblock Me</title>
+        <published>2009-05-09T00:00:00+00:00</published>
+        <updated>2009-05-09T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/unblock-me/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/unblock-me/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/unblock-me/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Plants vs. Zombies</title>
+        <published>2009-05-08T00:00:00+00:00</published>
+        <updated>2009-05-08T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/plants-vs-zombies/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/plants-vs-zombies/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/plants-vs-zombies/"></content>
+        
+    </entry>
+</feed>

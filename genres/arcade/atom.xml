@@ -1,0 +1,637 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>iPlayed - arcade</title>
+    <subtitle>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://gregorysholl.github.io/iplayed/genres/arcade/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2026-11-27T00:00:00+00:00</updated>
+    <id>https://gregorysholl.github.io/iplayed/genres/arcade/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Ball x Pit</title>
+        <published>2026-11-27T00:00:00+00:00</published>
+        <updated>2026-11-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/ball-x-pit/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/ball-x-pit/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/ball-x-pit/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Streets of Rage 4</title>
+        <published>2026-01-24T00:00:00+00:00</published>
+        <updated>2026-01-24T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/streets-of-rage-4/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/streets-of-rage-4/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/streets-of-rage-4/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Peglin</title>
+        <published>2025-01-10T00:00:00+00:00</published>
+        <updated>2025-01-10T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/peglin/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/peglin/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/peglin/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Gods Remastered</title>
+        <published>2024-08-31T00:00:00+00:00</published>
+        <updated>2024-08-31T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/gods-remastered/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/gods-remastered/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/gods-remastered/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Jupiter Hell</title>
+        <published>2024-04-05T00:00:00+00:00</published>
+        <updated>2024-04-05T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/jupiter-hell/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/jupiter-hell/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/jupiter-hell/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Vampire Survivors</title>
+        <published>2023-11-30T00:00:00+00:00</published>
+        <updated>2023-11-30T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/vampire-survivors/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/vampire-survivors/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/vampire-survivors/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Teenage Mutant Ninja Turtles: Shredder&#x27;s Revenge</title>
+        <published>2022-06-24T00:00:00+00:00</published>
+        <updated>2022-06-24T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/teenage-mutant-ninja-turtles-shredders-revenge/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/teenage-mutant-ninja-turtles-shredders-revenge/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/teenage-mutant-ninja-turtles-shredders-revenge/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Minecraft</title>
+        <published>2021-11-19T00:00:00+00:00</published>
+        <updated>2021-11-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/minecraft--1/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/minecraft--1/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/minecraft--1/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Lovers in a Dangerous Spacetime</title>
+        <published>2019-12-01T00:00:00+00:00</published>
+        <updated>2019-12-01T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/lovers-in-a-dangerous-spacetime/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/lovers-in-a-dangerous-spacetime/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/lovers-in-a-dangerous-spacetime/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Cuphead</title>
+        <published>2017-09-13T00:00:00+00:00</published>
+        <updated>2017-09-13T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/cuphead/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/cuphead/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/cuphead/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Mario Kart 8 Deluxe</title>
+        <published>2017-03-24T00:00:00+00:00</published>
+        <updated>2017-03-24T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/mario-kart-8-deluxe/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/mario-kart-8-deluxe/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/mario-kart-8-deluxe/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Overcooked!</title>
+        <published>2016-08-27T00:00:00+00:00</published>
+        <updated>2016-08-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/overcooked/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/overcooked/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/overcooked/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>No Man&#x27;s Sky</title>
+        <published>2016-08-10T00:00:00+00:00</published>
+        <updated>2016-08-10T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/no-man-s-sky/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/no-man-s-sky/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/no-man-s-sky/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Broforce</title>
+        <published>2015-03-17T00:00:00+00:00</published>
+        <updated>2015-03-17T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/broforce/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/broforce/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/broforce/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Mini Metro</title>
+        <published>2015-02-22T00:00:00+00:00</published>
+        <updated>2015-02-22T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/mini-metro/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/mini-metro/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/mini-metro/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Rampage World Tour</title>
+        <published>2014-11-25T00:00:00+00:00</published>
+        <updated>2014-11-25T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/rampage-world-tour/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/rampage-world-tour/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/rampage-world-tour/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Pac-Man: Championship Edition DX+</title>
+        <published>2013-09-05T00:00:00+00:00</published>
+        <updated>2013-09-05T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/pac-man-championship-edition-dx-plus/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/pac-man-championship-edition-dx-plus/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/pac-man-championship-edition-dx-plus/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Call of Juarez: Gunslinger</title>
+        <published>2013-05-24T00:00:00+00:00</published>
+        <updated>2013-05-24T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/call-of-juarez-gunslinger/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/call-of-juarez-gunslinger/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/call-of-juarez-gunslinger/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Candy Crush Saga</title>
+        <published>2012-04-08T00:00:00+00:00</published>
+        <updated>2012-04-08T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/candy-crush-saga/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/candy-crush-saga/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/candy-crush-saga/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Temple Run</title>
+        <published>2011-08-15T00:00:00+00:00</published>
+        <updated>2011-08-15T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/temple-run/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/temple-run/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/temple-run/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Fruit Ninja</title>
+        <published>2011-05-06T00:00:00+00:00</published>
+        <updated>2011-05-06T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/fruit-ninja/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/fruit-ninja/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/fruit-ninja/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Sega Bass Fishing</title>
+        <published>2010-07-14T00:00:00+00:00</published>
+        <updated>2010-07-14T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/sega-bass-fishing/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/sega-bass-fishing/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/sega-bass-fishing/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Monster Rancher Hop-A-Bout</title>
+        <published>2010-02-25T00:00:00+00:00</published>
+        <updated>2010-02-25T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/monster-rancher-hop-a-bout/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/monster-rancher-hop-a-bout/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/monster-rancher-hop-a-bout/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Mortal Kombat Trilogy</title>
+        <published>2008-01-19T00:00:00+00:00</published>
+        <updated>2008-01-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/mortal-kombat-trilogy/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/mortal-kombat-trilogy/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/mortal-kombat-trilogy/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Metal Slug</title>
+        <published>2006-10-23T00:00:00+00:00</published>
+        <updated>2006-10-23T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/metal-slug/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/metal-slug/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/metal-slug/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Luxor</title>
+        <published>2006-03-05T00:00:00+00:00</published>
+        <updated>2006-03-05T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/luxor/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/luxor/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/luxor/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Metal Slug 2</title>
+        <published>2004-05-11T00:00:00+00:00</published>
+        <updated>2004-05-11T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/metal-slug-2/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/metal-slug-2/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/metal-slug-2/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Metal Slug 3</title>
+        <published>2003-11-23T00:00:00+00:00</published>
+        <updated>2003-11-23T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/metal-slug-3/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/metal-slug-3/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/metal-slug-3/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Grand Theft Auto: Vice City</title>
+        <published>2003-03-24T00:00:00+00:00</published>
+        <updated>2003-03-24T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-vice-city/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/grand-theft-auto-vice-city/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-vice-city/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Super Mario Kart</title>
+        <published>1999-12-08T00:00:00+00:00</published>
+        <updated>1999-12-08T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/super-mario-kart/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/super-mario-kart/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/super-mario-kart/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Disney&#x27;s Aladdin</title>
+        <published>1999-09-01T00:00:00+00:00</published>
+        <updated>1999-09-01T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/disney-s-aladdin/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/disney-s-aladdin/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/disney-s-aladdin/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Duck Hunt</title>
+        <published>1999-07-27T00:00:00+00:00</published>
+        <updated>1999-07-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/duck-hunt/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/duck-hunt/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/duck-hunt/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Super Bomberman 5</title>
+        <published>1999-03-03T00:00:00+00:00</published>
+        <updated>1999-03-03T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/super-bomberman-5/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/super-bomberman-5/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/super-bomberman-5/"></content>
+        
+    </entry>
+</feed>
