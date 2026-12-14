@@ -68,6 +68,13 @@ def compare(query: str, game1: BaseIGDBGame, game2: BaseIGDBGame) -> int:
     return 0
 
 
+def _parse_game(data: dict) -> BaseIGDBGame:
+    dlcs = data.get("dlcs", []) + data.get("expansions", [])
+    game = BaseIGDBGame.model_validate({**data, "dlcs": dlcs})
+    game.dlcs = list({dlc.id: dlc for dlc in game.dlcs}.values())
+    return game
+
+
 class IGDBClient:
     def __init__(self, client_id, client_secret):
         self.base_url = "https://api.igdb.com/v4"
@@ -84,7 +91,8 @@ class IGDBClient:
     parent_game.id, parent_game.name,
     version_parent.id, version_parent.name,
     themes.*,
-    dlcs.name, dlcs.id;
+    dlcs.name, dlcs.id,
+    expansions.name, expansions.id;
     """
 
     def payload_for_search(self, query: str, limit: int, offset: int) -> str:
@@ -151,7 +159,7 @@ class IGDBClient:
         async with httpx.AsyncClient() as client:
             response = await client.post(url, headers=headers, data=payload)
             data = response.json()
-        games = [BaseIGDBGame.model_validate(game) for game in data]
+        games = [_parse_game(game) for game in data]
         games = sorted(games, key=cmp_to_key(partial(compare, query)))
         return BaseIGDBSearchResults(limit=limit, offset=offset, results=games)
 
@@ -169,7 +177,7 @@ class IGDBClient:
         if len(data) == 0:
             return None
         else:
-            return BaseIGDBGame.model_validate(data[0])
+            return _parse_game(data[0])
 
 
 async def search_igdb_game(name: str):

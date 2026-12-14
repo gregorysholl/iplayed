@@ -247,6 +247,35 @@ class TestAuth:
 
 
 class TestClientEndpoints:
+    @pytest.mark.parametrize(
+        "fields, expected",
+        [
+            ({}, []),
+            ({"dlcs": [1]}, [1]),
+            ({"expansions": [2]}, [2]),
+            ({"dlcs": [3], "expansions": [2]}, [3, 2]),
+            ({"dlcs": [3, 1], "expansions": [1, 2]}, [3, 1, 2]),
+        ],
+    )
+    async def test_game_addons(self, mock_igdb_http, fields, expected):
+        addons = {
+            key: [{"id": i, "name": f"Addon {i}"} for i in ids]
+            for key, ids in fields.items()
+        }
+        seen = mock_igdb_http([{**GAME_ALPHA, **addons}])
+        client = igdb.IGDBClient("cid", "secret")
+
+        results = await client.game_search("Test Game")
+        for game in (results.results[0], client.game_by_id(123)):
+            assert [(item.id, item.name) for item in game.dlcs] == [(i, f"Addon {i}") for i in expected]
+            assert "expansions" not in game.model_dump()
+
+        for request in seen:
+            if request.url.path == "/v4/games":
+                body = request.content.decode()
+                assert "expansions.name" in body and "expansions.id" in body
+                assert "standalone_expansions" not in body
+
     async def test_game_search_validates_and_sorts_results(self, mock_igdb_http):
         seen = mock_igdb_http([GAME_BETA, GAME_ALPHA])  # exact match listed second on purpose
         client = igdb.IGDBClient("test-client-id", "test-client-secret")
