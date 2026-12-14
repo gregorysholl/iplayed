@@ -1,95 +1,81 @@
 import asyncio
 
-from deployment import DeployError, deploy_completions
+from deployment import deploy_completions
 from file_persistence import clear_pending_deploy
-from textual.app import ComposeResult
-from textual.containers import Horizontal, Vertical
+from screens.confirm_screen import ConfirmScreen
+from textual import work
+from textual.containers import Horizontal, VerticalScroll
 from textual.screen import ModalScreen
-from textual.widgets import Button, Input, Label, Static
+from textual.widgets import Button, Input, Static
 
 
 class DeployPromptScreen(ModalScreen[str]):
-    CSS = """
-    DeployPromptScreen {
-        align: center middle;
-    }
+    AUTO_FOCUS = "#deploy-message"
+    BINDINGS = [("escape", "postpone", "Postpone")]
+    busy = False
 
-    #deploy-dialog {
-        width: 80;
-        height: auto;
-        padding: 2;
-        background: $surface;
-        border: thick $primary;
-    }
+    def compose(self):
+        with VerticalScroll(classes="dialog", can_focus=False):
+            yield Static("Pending deploy · completions.json")
+            yield Input(placeholder="Deploy message", id="deploy-message")
+            yield Static("", id="deploy-status", markup=False)
+            with Horizontal():
+                yield Button("Deploy now", id="deploy", variant="primary")
+                yield Button("Postpone", id="postpone")
+                yield Button("Delete marker", id="delete-marker", variant="error")
 
-    #deploy-actions {
-        height: auto;
-        margin-top: 1;
-    }
+    def on_resize(self, event):
+        self.query_one(".dialog").set_class(event.size.width < 58, "compact")
 
-    #deploy-actions Button {
-        margin-right: 1;
-    }
-
-    #deploy-status {
-        margin-top: 1;
-    }
-    """
-
-    BINDINGS = [
-        ("escape", "postpone", "Postpone deploy"),
-    ]
-
-    def compose(self) -> ComposeResult:
-        yield Vertical(
-            Label("completions.json has changes pending deploy."),
-            Input(placeholder="Deploy message", id="deploy-message"),
-            Horizontal(
-                Button("Deploy now", id="deploy", variant="primary"),
-                Button("Postpone deploy", id="postpone"),
-                Button("Delete Marker", id="delete-marker", variant="error"),
-                id="deploy-actions",
-            ),
-            Static("", id="deploy-status"),
-            id="deploy-dialog",
-        )
-
-    def on_mount(self) -> None:
-        self.query_one("#deploy", Button).focus()
-
-    async def on_button_pressed(self, event: Button.Pressed) -> None:
+    def on_button_pressed(self, event: Button.Pressed):
+        if self.busy:
+            return
         if event.button.id == "deploy":
-            await self.action_deploy()
+            self.action_deploy()
         elif event.button.id == "postpone":
             self.action_postpone()
-        elif event.button.id == "delete-marker":
-            self.action_delete_marker()
+        else:
+            self.app.push_screen(ConfirmScreen("Delete the pending deploy marker?"), self.delete_marker)
 
-    async def on_input_submitted(self, _: Input.Submitted) -> None:
-        await self.action_deploy()
+    def on_input_submitted(self, event: Input.Submitted):
+        self.action_deploy()
 
-    async def action_deploy(self) -> None:
-        message = self.query_one("#deploy-message", Input).value.strip()
+    def action_deploy(self):
+        if self.busy:
+            return
+        field = self.query_one(Input)
+        message = field.value.strip()
         status = self.query_one("#deploy-status", Static)
         if not message:
             status.update("Deploy message is required.")
-            self.query_one("#deploy-message", Input).focus()
+            field.focus()
             return
+        self.busy = True
+        self.query("Input, Button").set(disabled=True)
+        status.update("Deploying completions.json…")
+        self.deploy(message)
 
-        status.update("Deploying completions.json...")
-        self.query_one("#deploy", Button).disabled = True
+    @work
+    async def deploy(self, message):
         try:
             await asyncio.to_thread(deploy_completions, message)
-        except DeployError as exc:
-            status.update(f"Deploy failed: {exc}")
-            self.query_one("#deploy", Button).disabled = False
-            return
+        except Exception as exc:
+            self.busy = False
+            self.query("Input, Button").set(disabled=False)
+            self.query_one("#deploy-status", Static).update(f"Deploy failed: {exc}")
+            self.query_one(Input).focus()
+        else:
+            self.dismiss("deployed")
 
-        self.dismiss("deployed")
+    def action_postpone(self):
+        if not self.busy:
+            self.dismiss("postponed")
 
-    def action_postpone(self) -> None:
-        self.dismiss("postponed")
-
-    def action_delete_marker(self) -> None:
-        clear_pending_deploy()
-        self.dismiss("deleted")
+    def delete_marker(self, confirmed):
+        if confirmed:
+            try:
+                clear_pending_deploy()
+            except OSError as exc:
+                self.notify(str(exc), severity="error")
+            else:
+                self.dismiss("deleted")

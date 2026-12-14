@@ -212,6 +212,9 @@ class TestDataEntryScreen:
             await pilot.pause()
             await pilot.click("#delete")
             await pilot.pause()
+            db.delete_completion.assert_not_called()
+            await pilot.click("#confirm-delete")
+            await pilot.pause()
             db.delete_completion.assert_called_once_with(entry.game.id)
             db.add_or_update_completion.assert_not_called()
             assert app.dismissed == [entry.game.id]
@@ -233,7 +236,7 @@ class TestDataEntryScreen:
             assert completion.played_dlcs == [BaseIGDBReference(_id=101, name="DLC One")]
             assert completion.all_achievements_unlocked is True
             assert completion.backseat_gaming is False
-            assert completion.completed_at == datetime(2024, 5, 10)  # date picker drops the time
+            assert completion.completed_at == datetime(2024, 5, 10, 20, 30)
             assert completion.hours_played == 12.0
             assert completion.rating == 4
             assert completion.comments == "original comment"
@@ -251,13 +254,13 @@ class TestDataEntryScreen:
             assert screen.query_one(StarRating).has_focus
             await pilot.press("p")
             await pilot.pause()
-            assert screen.query_one("#platforms", CheckboxInput).has_focus
+            assert screen.query_one("#platforms-list", SelectionList).has_focus
             await pilot.press("d")
             await pilot.pause()
-            assert screen.query_one("#details", CheckboxInput).has_focus
+            assert screen.query_one("#details-list", SelectionList).has_focus
             await pilot.press("l")
             await pilot.pause()
-            assert screen.query_one("#dlcs", CheckboxInput).has_focus
+            assert screen.query_one("#dlcs-list", SelectionList).has_focus
 
     async def test_focus_shortcuts_are_ignored_while_comments_input_has_focus(self, data_entry_factory):
         app = EntryApp(_entry_with_content(data_entry_factory))

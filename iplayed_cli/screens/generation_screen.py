@@ -1,86 +1,81 @@
 import asyncio
-import threading
-from typing import Callable
 
 from file_persistence import completions_db
-from textual.app import ComposeResult
-from textual.containers import Center, Middle
-from textual.message import Message
+from textual import work
+from textual.binding import Binding
+from textual.containers import Vertical, VerticalScroll
 from textual.screen import Screen
 from textual.widgets import Button, Footer, Header, ProgressBar, Static
 
 
 class GenerationScreen(Screen):
+    AUTO_FOCUS = "#markdown"
     BINDINGS = [
-        ("escape", "app.pop_screen", "Back"),
-        ("1", "generate_markdown", "Generate All Markdown Files"),
-        ("2", "refresh_igdb", "Refresh All IGDB Game entries"),
+        ("escape", "back", "Back"),
+        Binding("1", "start('markdown')", show=False),
+        Binding("2", "start('igdb_refresh')", show=False),
     ]
+    busy = False
 
-    class GenerationComplete(Message):
-        def __init__(self, task_name: str) -> None:
-            self.task_name = task_name
-            super().__init__()
-
-    def compose(self) -> ComposeResult:
+    def compose(self):
         yield Header()
-        with Center():
-            with Middle():
-                yield Button("[1] Generate All Markdown Files", id="markdown")
-                yield Button("[2] Refresh All IGDB Game entries", id="igdb_refresh")
-                yield ProgressBar(id="progress", total=10)
-                yield Static("Status", id="status")
+        with VerticalScroll(classes="panel-scroll"):
+            with Vertical(classes="panel"):
+                yield Static("Content management", classes="heading")
+                yield Button("[1] Generate Markdown files", id="markdown")
+                yield Button("[2] Refresh all IGDB games", id="igdb_refresh")
+                yield ProgressBar(id="progress", total=1, show_eta=False)
+                yield Static("Ready", id="status", markup=False)
         yield Footer()
 
-    async def action_generate_markdown(self) -> None:
-        await self._press_button_by_id("markdown")
+    def check_action(self, action, parameters):
+        return not self.busy or action not in ("start", "back")
 
-    async def action_refresh_igdb(self) -> None:
-        await self._press_button_by_id("igdb_refresh")
+    def action_back(self):
+        self.dismiss()
 
-    async def _press_button_by_id(self, btn_id: str) -> None:
-        btn = self.query_one(f"#{btn_id}", Button)
-        if btn:
-            await self.on_button_pressed(Button.Pressed(btn))
+    def on_button_pressed(self, event: Button.Pressed):
+        self.action_start(event.button.id)
 
-    async def on_button_pressed(self, event: Button.Pressed) -> None:
-        task_map = {
-            "markdown": completions_db.generate_markdown_files,
-            "igdb_refresh": completions_db.refresh_all_igdb_games,
-        }
-        func = task_map.get(event.button.id)
-        if func:
-            # Schedule the task so the event handler can return immediately
-            # and the UI can process progress updates from the background thread.
-            asyncio.create_task(self.run_task(event.button.label, func))
+    def action_start(self, task: str):
+        if self.busy:
+            return
+        self.busy = True
+        self.query(Button).set(disabled=True)
+        self.refresh_bindings()
+        self.run_task(task)
 
-    async def run_task(self, task_name: str, func: Callable[[Callable[[int, int, str], None]], None]) -> None:
-        """Run a sync task in a background thread with live progress updates."""
-
-        # Reset progress
-        self._update_ui(0, 1, f"Starting {task_name}...")
-
-        def thread_entry():
-            func(self.progress_update_safe)
-
-        await asyncio.to_thread(thread_entry)
-
-        self.post_message(self.GenerationComplete(task_name))
-        self._update_ui(0, 1, f"{task_name} complete!")
-
-    def progress_update_safe(self, current: int, total: int, message: str) -> None:
-        """Thread-safe UI update."""
-        if threading.current_thread() is threading.main_thread():
-            self._update_ui(current, total, message)
-        else:
-            self.app.call_from_thread(self._update_ui, current, total, message)
-
-    def _update_ui(self, current: int, total: int, message: str) -> None:
-        progress_bar = self.query_one(ProgressBar)
-        progress_bar.update(total=total, progress=current)
+    @work
+    async def run_task(self, task: str):
+        func = (
+            completions_db.generate_markdown_files
+            if task == "markdown"
+            else completions_db.refresh_all_igdb_games
+        )
+        bar = self.query_one(ProgressBar)
         status = self.query_one("#status", Static)
-        status.update(f"{message} ({current}/{total})")
+        bar.update(total=1, progress=0)
+        status.update("Starting…")
+        failures = []
 
+        def update(current, total, message):
+            bar.update(total=max(1, total), progress=current)
+            status.update(f"{current}/{total}  {message}")
+            if message.startswith("Error refreshing") or message.endswith("not found in IGDB."):
+                failures.append(message)
 
-if __name__ == "__main__":
-    print(-9 % 10)
+        def progress(current, total, message):
+            self.app.call_from_thread(update, current, total, message)
+
+        try:
+            await asyncio.to_thread(func, progress)
+        except Exception as exc:
+            status.update(f"Failed: {exc}")
+        else:
+            bar.update(total=1, progress=1)
+            status.update(f"{len(failures)} failed. {failures[-1]}" if failures else "Complete")
+        finally:
+            self.busy = False
+            self.query(Button).set(disabled=False)
+            self.query_one(f"#{task}").focus()
+            self.refresh_bindings()

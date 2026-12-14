@@ -56,6 +56,12 @@ uv run python iplayed_cli/app.py
 
 The CLI requires all four `.env` variables, even for screens that do not make an IGDB request. IGDB operations require network access and are subject to API rate limits. Its deploy action also requires Git authentication for the `origin` remote and pushes to `main`.
 
+Use **Tab** / **Shift+Tab** to move between controls and **Esc** to go back.
+
+- **Completions:** **F** opens the filter. Enter a name and press **Enter** to search locally, falling back to IGDB if there are no matches. **G** searches IGDB for the submitted name even when local matches exist. **Esc** clears the search.
+- **Tables:** **Enter** or **E** opens the selected game. **X** prompts before deleting a completion. Sort local games by name (**N**), hours (**W**), date (**Q**) or rating (**R**). Repeat to reverse the order.
+- **Editor:** Outside input fields, jump to platforms (**P**), details (**D**), DLC (**L**), date (**T**), rating (**R**), comments (**C**) or hours (**H**). Use **Space** to toggle list items and **←** / **→** to adjust the rating. **Ctrl+S** saves; **Esc** cancels.
+
 ## Build the site
 
 Generate Markdown from the completion data and write the trimmed data the site's dashboard fetches:
@@ -164,4 +170,3 @@ via `completions_to_markdown`, then `zola build`) and asserts that the sitemap
 parses as valid XML, that every `<loc>` contains only URL-legal, percent-encoded
 characters (no raw spaces), and that every `<loc>` percent-decodes to a page that
 was actually generated in `public/`.
-

@@ -1,4 +1,3 @@
-from textual.validation import Number
 from textual.widget import Widget
 from textual.widgets import Input, Static
 
@@ -9,13 +8,12 @@ class TextInput(Widget):
         self.default = default
         self.title = title
         self.styles.height = "auto"
-        self.styles.max_height = 5
 
     def compose(self):
         yield Static(self.title)
         yield Input(
             value=self.default,
-            id=self.id,
+            id=f"{self.id}-input",
             type="text",
         )
 

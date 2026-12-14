@@ -1,45 +1,28 @@
 import config
-from textual.containers import Horizontal, VerticalScroll
+from textual.containers import Vertical, VerticalScroll
 from textual.screen import Screen
 from textual.widgets import Button, Footer, Header, Static
-from widgets.text_input import TextInput
 
 
 class ConfigurationRevisionScreen(Screen):
-    BINDINGS = [
-        ("escape", "app.pop_screen", "Back"),
-    ]
-    CSS = """
-    TextInput{
-        margin-top: 1;
-        margin-bottom: 1;
-    }
-
-    Button {
-        margin-right: 1;
-    }
-    """
+    AUTO_FOCUS = "#confirm"
+    BINDINGS = [("escape", "app.pop_screen", "Back")]
 
     def compose(self):
         yield Header()
-        yield VerticalScroll(
-            TextInput(title="Content directory", default=config.SSG_CONTENT_DIRECTORY, id="content_dir", disabled=True),
-            TextInput(
-                title="Static site generator directory", default=config.SSG_DIRECTORY, id="ssg_dir", disabled=True
-            ),
-            Static(
-                "This will build the static site generator with the current local data. "
-                "It will read the completions file and generate markdown files for each game. "
-                "It will also copy the completions file to the static site generator directory. "
-                "Modify values in .env file",
-            ),
-            Horizontal(Button("Confirm", id="confirm")),
-        )
+        with VerticalScroll(classes="panel-scroll"):
+            with Vertical(id="config-panel", classes="panel"):
+                yield Static("Configuration", classes="heading")
+                yield Static("Content directory", classes="heading")
+                yield Static(config.SSG_CONTENT_DIRECTORY, markup=False)
+                yield Static("Static site generator directory", classes="heading")
+                yield Static(config.SSG_DIRECTORY, markup=False)
+                yield Static(
+                    "Content management generates Markdown for each game and copies the public "
+                    "completions file to the site. Edit .env to change these paths."
+                )
+        yield Button("Back", id="confirm")
         yield Footer()
 
-    def on_mount(self) -> None:
-        self.query_one(Button).focus()
-
     def on_button_pressed(self, event: Button.Pressed) -> None:
-        if event.button.id == "confirm":
-            self.app.pop_screen()
+        self.dismiss()

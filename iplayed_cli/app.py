@@ -5,20 +5,7 @@ from textual.app import App
 
 
 class IPlayedCLI(App):
-    CSS = """
-        Screen {
-            padding: 5;
-        }
-        Vertical {
-           align: center middle;
-        }
-        Button {
-            width: 40;
-            height: 5;
-            color: $text;
-            text-align: left;
-        }
-    """
+    CSS_PATH = "app.tcss"
     TITLE = "iPlayed CLI"
 
     def on_mount(self) -> None:

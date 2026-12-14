@@ -4,42 +4,30 @@ from screens.config_review_screen import ConfigurationRevisionScreen
 from screens.deploy_prompt_screen import DeployPromptScreen
 from screens.generation_screen import GenerationScreen
 from textual.app import ComposeResult
-from textual.containers import Vertical
+from textual.binding import Binding
+from textual.containers import Vertical, VerticalScroll
 from textual.screen import Screen
-from textual.widgets import Button, Footer, Header
+from textual.widgets import Button, Footer, Header, Static
 
 
 class MainMenuScreen(Screen):
-    CSS = """
-    #main-menu-buttons {
-        width: 40;
-        height: 100%;
-        align-horizontal: center;
-        padding: 1;
-        content-align: center middle;
-    }
-
-    #main-menu-buttons Button {
-        width: 100%;
-        content-align: center middle;
-    }
-    """
+    AUTO_FOCUS = "#completions"
 
     BINDINGS = [
-        ("1", "completions", "Manage Completions"),
-        ("2", "configurations", "Review configuration"),
-        ("3", "content_management", "Content management"),
+        Binding("1", "completions", show=False),
+        Binding("2", "configurations", show=False),
+        Binding("3", "content_management", show=False),
         ("escape", "quit", "Quit"),
     ]
 
     def compose(self) -> ComposeResult:
         yield Header()
-        yield Vertical(
-            Button("[1] Manage Completions", id="completions"),
-            Button("[2] Review configuration", id="configurations"),
-            Button("[3] Content management", id="content_management"),
-            id="main-menu-buttons",
-        )
+        with VerticalScroll(classes="panel-scroll", can_focus=False):
+            with Vertical(classes="panel"):
+                yield Static("Main menu", classes="heading")
+                yield Button("[1] Manage completions", id="completions")
+                yield Button("[2] Review configuration", id="configurations")
+                yield Button("[3] Content management", id="content_management")
         yield Footer()
 
     def on_button_pressed(self, event: Button.Pressed) -> None:

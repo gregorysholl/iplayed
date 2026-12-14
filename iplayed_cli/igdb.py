@@ -153,7 +153,7 @@ class IGDBClient:
         headers = {
             "Client-ID": self.client_id,
             "Accept": self.accept,
-            "Authorization": f"Bearer {self.auth_token()}",
+            "Authorization": f"Bearer {await asyncio.to_thread(self.auth_token)}",
         }
         payload = self.payload_for_search(query, limit, offset)
         async with httpx.AsyncClient() as client:

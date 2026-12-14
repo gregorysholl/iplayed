@@ -4,11 +4,13 @@ from enum import Enum
 import humanize
 from data_schema import DataEntry
 from file_persistence import completions_db
+from rich.text import Text
+from screens.confirm_screen import ConfirmScreen
 from screens.data_entry_screen import DataEntryScreen
-from textual.coordinate import Coordinate
+from textual.binding import Binding
+from textual.message import Message
 from textual.widget import Widget
-from textual.widgets import DataTable
-from utils import humanize_hours
+from textual.widgets import DataTable, Static
 
 
 class SortType(Enum):
@@ -18,148 +20,169 @@ class SortType(Enum):
     HOURS_PLAYED = "hours_played"
 
 
+SORT_KEYS = {
+    SortType.NAME: lambda entry: entry.game.name.casefold(),
+    SortType.RATING: lambda entry: entry.completion.rating or 0,
+    SortType.HOURS_PLAYED: lambda entry: entry.completion.hours_played or 0,
+    SortType.COMPLETION_DATE: lambda entry: (
+        entry.completion.completed_at.date() if entry.completion.completed_at else dt.date.min
+    ),
+}
+
+
 class GameDataTableBase(Widget):
-    can_focus = True
-    DEFAULT_CSS = """
-    """
+    class Changed(Message):
+        """Refresh local results after a save or deletion in either table."""
+
     BINDINGS = [
-        ("q", "sort_by_name", "Sort By Name"),
-        ("e", "edit_completion", "Add/Edit"),
-        ("z", "edit_completion", "Add/Edit"),
+        ("e", "edit_completion", "Edit"),
+        Binding("z", "edit_completion", show=False),
     ]
+    title = "IGDB"
+    columns = ("Game", "Platforms", "ID")
+    sort_types = (SortType.NAME,)
+    name_width = 30
+    compact = False
 
     def __init__(self, id: str, **kwargs):
         super().__init__(id=id, **kwargs)
         self.data: list[DataEntry] = []
-        self.last_sort_type: Enum | None = None
-        self.last_sort_reverse: bool = False
-        self.table = DataTable()
-        self.table.cursor_type = "row"
+        self.last_sort_type = None
+        self.last_sort_reverse = False
+        self.table = DataTable(cursor_type="row", id=f"{id}-table")
 
     def compose(self):
+        yield Static(self.title, markup=False)
         yield self.table
 
     def get_selected_entry(self) -> DataEntry | None:
-        if not self.table.row_count:
-            return None
-        coord = self.table.cursor_coordinate
-        if not coord:
-            return None
-        key = self.table.coordinate_to_cell_key(coord).row_key.value
-        return next((d for d in self.data if d.game.id == key), None)
+        row = self.table.cursor_row
+        return self.data[row] if 0 <= row < len(self.data) else None
 
-    def load(self, data: list[DataEntry], cursor_row: int = 0) -> None:
-        raise NotImplementedError("Subclasses must implement `load()`")
+    def cells(self, entry):
+        return Text(entry.game.name), Text(", ".join(p.name for p in entry.game.platforms)), str(entry.game.id)
 
-    def _sort_data(self, sort_type: SortType, key_fn, initial_reverse: bool = False) -> None:
-        if not self.data:
-            return
-        reverse = initial_reverse
-        if self.last_sort_type == sort_type:
-            reverse = not self.last_sort_reverse
-        self.data.sort(key=key_fn, reverse=reverse)
-        self.last_sort_type = sort_type
-        self.last_sort_reverse = reverse
-        self.load(self.data)
-
-    def action_sort_by_name(self) -> None:
-        self._sort_data(SortType.NAME, key_fn=lambda c: c.game.name.lower(), initial_reverse=False)
-
-    def on_data_entry_view_close(self, data: DataEntry | int | None) -> None:
-        if data is None:
-            return
-
-        # Game was deleted
-        if isinstance(data, int):
-            self.data = [c for c in self.data if c.game.id != data]
-        # Game was added or edited
+    def on_resize(self, event):
+        # Rebuild only at breakpoints, not for each column of a live resize.
+        self.compact = event.size.width < 70
+        if self.compact:
+            width = 21
+        elif event.size.width < 110:
+            width = 30
         else:
-            for idx, entry in enumerate(self.data):
-                if entry.game.id == data.game.id:
-                    self.data[idx] = data
-                break
-            else:
-                self.data.append(data)
+            width = 50
+        if width != self.name_width:
+            self.name_width = width
+            if self.data:
+                self.load(self.data)
 
+    def load(self, data: list[DataEntry], cursor_row: int | None = None):
+        selected = self.get_selected_entry()
+        self.data = list(data)
+        if self.last_sort_type:
+            self.data.sort(key=SORT_KEYS[self.last_sort_type], reverse=self.last_sort_reverse)
+        if cursor_row is None:
+            cursor_row = next(
+                (i for i, entry in enumerate(self.data) if selected and entry.game.id == selected.game.id),
+                self.table.cursor_row,
+            )
+        self.table.clear(columns=True)
+        columns = self.columns[:2] if self.compact else self.columns
+        for index, label in enumerate(columns):
+            if index < len(self.sort_types) and self.sort_types[index] == self.last_sort_type:
+                label += " ↓" if self.last_sort_reverse else " ↑"
+            self.table.add_column(label, width=self.name_width if index == 0 else None)
+        for entry in self.data:
+            cells = self.cells(entry)
+            cells[0].truncate(self.name_width, overflow="ellipsis")
+            self.table.add_row(*cells[:len(columns)], key=entry.game.id)
+        if self.data:
+            self.table.move_cursor(row=min(cursor_row, len(self.data) - 1), column=0, animate=False)
+        count = str(len(self.data)) if self.data else "No results"
+        self.query_one(Static).update(f"{self.title} · {count}")
+        self.refresh_bindings()
+
+    def sort(self, sort_type):
+        self.last_sort_reverse = (
+            not self.last_sort_reverse if sort_type == self.last_sort_type else sort_type != SortType.NAME
+        )
+        self.last_sort_type = sort_type
         self.load(self.data)
 
-    def action_edit_completion(self) -> None:
-        if not self.table.has_focus:
-            return
-        game_id = self.table.coordinate_to_cell_key(self.table.cursor_coordinate).row_key.value
-        data = next((c for c in self.data if c.game.id == game_id), None)
-        if not data:
-            return
-        self.app.push_screen(DataEntryScreen(data=data), self.on_data_entry_view_close)
+    def action_sort_by_name(self):
+        self.sort(SortType.NAME)
 
-    def focus(self, scroll_visible: bool = True) -> Widget:
+    def on_data_table_header_selected(self, event: DataTable.HeaderSelected):
+        if event.column_index < len(self.sort_types):
+            self.sort(self.sort_types[event.column_index])
+
+    def check_action(self, action, parameters):
+        return bool(self.data)
+
+    def on_data_table_row_selected(self, event: DataTable.RowSelected):
+        self.action_edit_completion()
+
+    def action_edit_completion(self):
+        selected = self.get_selected_entry()
+        if selected and self.table.has_focus:
+            saved = completions_db.get_game_by_id(selected.game.id)
+            self.app.push_screen(
+                DataEntryScreen(saved or selected, existing=saved is not None), self.on_data_entry_view_close
+            )
+
+    def on_data_entry_view_close(self, result):
+        if result is not None:
+            self.post_message(self.Changed())
         self.table.focus()
-        return self
 
 
 class CompletionsTable(GameDataTableBase):
+    title = "Completions"
+    columns = ("Game (N)", "Hours (W)", "Completed (Q)", "Rating (R)", "Platforms")
+    sort_types = (SortType.NAME, SortType.HOURS_PLAYED, SortType.COMPLETION_DATE, SortType.RATING)
     BINDINGS = [
-        ("n", "sort_by_name", "Sort By Name"),
-        ("w", "sort_by_hours_played", "Sort By Hours Played"),
-        ("q", "sort_by_completion_date", "Sort By Completion Date"),
-        ("r", "sort_by_rating", "Sort By Rating"),
-        ("x", "delete", "Delete"),
+        ("x", "delete", "Del"),
+        Binding("n", "sort_by_name", show=False),
+        Binding("w", "sort_by_hours_played", show=False),
+        Binding("q", "sort_by_completion_date", show=False),
+        Binding("r", "sort_by_rating", show=False),
     ]
 
-    def load(self, data: list[DataEntry], cursor_row: int = 0) -> None:
-        self.data = data
-        self.table.clear(columns=True)
-        self.table.add_columns("Game", "Hours Played", "Completed at", "Rating", "Played platforms")
-        for entry in data:
-            self.table.add_row(
-                entry.game.name,
-                humanize_hours(entry.completion.hours_played),
-                humanize.naturaldate(entry.completion.completed_at),
-                f"{entry.completion.rating:.1f}" if entry.completion.rating else "N/A",
-                ", ".join(entry.completion.played_platforms_names) if entry.completion.played_platforms else "N/A",
-                key=entry.game.id,
-            )
-        self.table.cursor_coordinate = Coordinate(row=cursor_row, column=0)
-
-    def action_sort_by_hours_played(self) -> None:
-        self._sort_data(
-            SortType.HOURS_PLAYED,
-            key_fn=lambda c: c.completion.hours_played or 0,
-            initial_reverse=True,
+    def cells(self, entry):
+        completion = entry.completion
+        return (
+            Text(entry.game.name),
+            f"{completion.hours_played:g}" if completion.hours_played is not None else "—",
+            humanize.naturaldate(completion.completed_at) if completion.completed_at else "—",
+            f"{completion.rating:.1f}" if completion.rating else "—",
+            Text(", ".join(completion.played_platforms_names) or "—"),
         )
 
-    def action_sort_by_completion_date(self) -> None:
-        self._sort_data(
-            SortType.COMPLETION_DATE,
-            key_fn=lambda c: (c.completion.completed_at.date() if c.completion.completed_at else dt.date.min),
-            initial_reverse=True,
-        )
+    def action_sort_by_hours_played(self):
+        self.sort(SortType.HOURS_PLAYED)
 
-    def action_sort_by_rating(self) -> None:
-        self._sort_data(
-            SortType.RATING,
-            key_fn=lambda c: c.completion.rating or 0,
-            initial_reverse=True,
-        )
+    def action_sort_by_completion_date(self):
+        self.sort(SortType.COMPLETION_DATE)
 
-    def action_delete(self) -> None:
-        if not self.table.has_focus:
+    def action_sort_by_rating(self):
+        self.sort(SortType.RATING)
+
+    def action_delete(self):
+        selected = self.get_selected_entry()
+        if not selected or not self.table.has_focus:
             return
-        game_id = self.table.coordinate_to_cell_key(self.table.cursor_coordinate).row_key.value
-        self.data = completions_db.delete_completion(game_id)
-        self.load(self.data, self.table.cursor_row)
+
+        def delete(confirmed):
+            if confirmed:
+                try:
+                    completions_db.delete_completion(selected.game.id)
+                except OSError as exc:
+                    self.notify(f"Delete failed: {exc}", severity="error")
+                else:
+                    self.post_message(self.Changed())
+
+        self.app.push_screen(ConfirmScreen(f"Delete completion for {selected.game.name}?"), delete)
 
 
 class RemoteResultsTable(GameDataTableBase):
-    def load(self, data: list[DataEntry], cursor_row: int = 0) -> None:
-        self.data = data
-        self.table.clear(columns=True)
-        self.table.add_columns("Id", "Game", "Platforms")
-        for entry in data:
-            self.table.add_row(
-                str(entry.game.id),
-                entry.game.name,
-                ", ".join(p.name for p in entry.game.platforms),
-                key=entry.game.id,
-            )
-        self.table.cursor_coordinate = Coordinate(row=cursor_row, column=0)
+    BINDINGS = [Binding("q", "sort_by_name", show=False), ("e", "edit_completion", "Add/edit")]

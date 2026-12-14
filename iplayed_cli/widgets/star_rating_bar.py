@@ -1,110 +1,73 @@
-from textual.containers import Horizontal, Vertical
-from textual.events import Key
+from textual.containers import Horizontal
+from textual.events import Click, Key
 from textual.message import Message
 from textual.widget import Widget
 from textual.widgets import Static
 
 
-class StarRating(Widget):
+class StarRating(Widget, can_focus=True):
     class RatingSelected(Message):
-        def __init__(self, rating: int) -> None:
-            self.rating = rating
+        def __init__(self, rating: int):
             super().__init__()
+            self.rating = rating
 
     DEFAULT_CSS = """
-    StarRating {
-        layout: horizontal;
-        padding: 0 1;
-        height: 4;
-        min-height: 4;
-        max-height: 4;
-        width: 60;
-        max-width: 80;
-        content-align: left top;
-        border: round yellow;
-    }
-
-    .star {
-        width: 5;
-        min-width: 5;
-        content-align: center middle;
-        color: #666;
-        text-style: bold;
-    }
-
-    .star.selected {
-        color: gold;
-    }
-
-    .star.hovered {
-        color: yellow;
-    }
-
-    StarRating:focus {
-        border: round green;
-    }
-
-    .star-row {
-        margin-top: 1;
-    }
-
+    StarRating { height: auto; border: tall $panel; }
+    StarRating:focus { border: tall $accent; }
+    StarRating Horizontal { height: 1; }
+    StarRating .star { width: 1fr; text-align: center; color: $text-muted; }
+    StarRating .selected { color: $warning; }
+    StarRating .hovered { text-style: bold; color: $accent; }
+    StarRating .star:hover { background: $boost; }
+    StarRating #score { width: 6; }
     """
 
-    def __init__(self, title: str, rating: float | None, max_stars: int = 10, id: str = "star_rating") -> None:
+    def __init__(self, title: str, rating: float | None, max_stars: int = 10, id: str = "star_rating"):
         super().__init__(id=id)
         self.title = title
-        self.rating = int(rating) if rating is not None else 0
         self.max_stars = max_stars
+        self.rating = rating or 0
         self.cursor_index = self.rating
-        self.can_focus = True
-        self.styles.height = 4
-        self.styles.min_height = 4
-        self.styles.max_height = 4
-        self.styles.width = 60
-        self.styles.max_width = 80
 
     def compose(self):
-        yield Vertical(
-            Static(self.title),
-            Horizontal(
-                *[Static("★", id=f"star-{i}", classes="star") for i in range(1, self.max_stars + 1)], classes="star-row"
-            ),
-        )
-
-    async def on_mount(self) -> None:
-        self.update_stars()
+        yield Static(self.title)
+        with Horizontal():
+            for i in range(1, self.max_stars + 1):
+                yield Static("☆", id=f"star-{i}", classes="star")
+            yield Static(id="score")
 
     def update_stars(self):
         for i, star in enumerate(self.query(".star"), start=1):
-            star.remove_class("hovered")
-            if self.has_focus and i <= self.cursor_index:
-                star.add_class("hovered")
-            else:
-                star.remove_class("hovered")
+            star.set_class(i <= self.rating, "selected")
+            star.set_class(self.has_focus and i <= self.cursor_index, "hovered")
+            star.update("★" if i <= self.cursor_index else "☆")
+        self.query_one("#score", Static).update(f"{self.cursor_index:g}/{self.max_stars}")
 
-            if i <= self.rating:
-                star.add_class("selected")
-            else:
-                star.remove_class("selected")
+    on_mount = on_focus = on_blur = update_stars
 
-    def on_key(self, event: Key) -> None:
+    def on_key(self, event: Key):
         if event.key == "left":
             self.cursor_index = max(0, self.cursor_index - 1)
-            self.update_stars()
         elif event.key == "right":
             self.cursor_index = min(self.max_stars, self.cursor_index + 1)
-            self.update_stars()
-        elif event.key in ("enter", "space"):
-            self.rating = self.cursor_index
-            self.update_stars()
-            self.post_message(self.RatingSelected(self.rating))
-
-    def on_focus(self) -> None:
+        elif event.key in ("space", "enter"):
+            self.confirm()
+        else:
+            return
+        event.stop()
         self.update_stars()
 
-    def on_blur(self) -> None:
-        self.update_stars()
+    def on_click(self, event: Click):
+        if event.widget.has_class("star"):
+            self.focus()
+            self.cursor_index = int(event.widget.id.split("-")[-1])
+            self.confirm()
+            self.update_stars()
+
+    def confirm(self):
+        self.rating = self.cursor_index
+        self.post_message(self.RatingSelected(self.rating))
 
     @property
-    def value(self) -> int:
+    def value(self):
         return self.cursor_index
