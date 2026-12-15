@@ -1,0 +1,21 @@
+{% if completed %}
+<div class="game-stat">
+    <span class="mako-label--regular">Completed</span>
+    <time datetime="{{ completed }}">{{ completed | date(format="%d %b %Y") }}</time>
+</div>
+{% endif %}
+{% if playtime %}
+<div class="game-stat">
+    <span class="mako-label--regular">Playtime</span>
+    <span>{{ playtime }}</span>
+</div>
+{% endif %}
+<div class="game-stat">
+    <span class="mako-label--regular">Rating</span>
+    {% if ratings %}
+    <div class="mako-gauge-track--boxed" aria-hidden="true">
+        <div class="mako-chart-fill--limit"{% if ratings | first | float == 10 %} data-full="true"{% endif %}></div>
+    </div>
+    {% endif %}
+    <span>{% if ratings %}{{ ratings | first | trim_end_matches(pat=".0") }}/10{% else %}Unrated{% endif %}</span>
+</div>

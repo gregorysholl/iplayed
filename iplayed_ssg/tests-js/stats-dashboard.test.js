@@ -8,7 +8,7 @@
  * `Chart` constructor is stubbed.
  */
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
-import { runScript, setBody, click, parseCssColor, readScript, listScripts } from './helpers.js';
+import { runScript, setBody, click, readScript, listScripts } from './helpers.js';
 
 /** Minimal Chart.js stub: records instances, exposes the mutable defaults the script sets. */
 function installFakeChart() {
@@ -38,13 +38,15 @@ function statsFixture({ completionsUrl = '/completions.json', gamesBaseUrl = '/g
         <span id="avgPerMonthCell">—</span>
       </div>
       <div id="recentCompletions" class="stats-list"></div>
-      <div id="year-tabs" class="stats-tabs" role="tablist"></div>
-      <div id="monthly-heatmap" class="stats-heatmap" role="grid"></div>
-      <div id="month-detail" class="stats-heatmap__detail">Select a month to view completions.</div>
-      <canvas id="platformHistogram"></canvas>
-      <canvas id="ratingHistogram"></canvas>
+      <div id="year-controls" hidden>
+        <button id="previous-year"></button><output id="completion-year"></output><button id="next-year"></button>
+      </div>
+      <div id="monthly-heatmap"></div>
+      <dialog id="month-detail"><h3 id="month-title"></h3><ul id="month-games"></ul></dialog>
+      <div id="platformHistogram"><div class="mako-chart-area"></div><div class="mako-chart-xaxis"></div></div>
+      <div id="ratingHistogram"><div class="mako-chart-area"></div><div class="mako-chart-xaxis"></div></div>
       <canvas id="genreComparison"></canvas>
-      <div id="topGamesByGenre" class="stats-list"></div>
+      <table><tbody id="topGamesByGenre"></tbody></table>
     </div>
   </section>`;
 }
@@ -74,20 +76,13 @@ function mockFetch(payload, { ok = true, status = 200 } = {}) {
   return fetchMock;
 }
 
-async function setup({ payload = COMPLETIONS, fixture = statsFixture(), textColor } = {}) {
+async function setup({ payload = COMPLETIONS, fixture = statsFixture() } = {}) {
   setBody(fixture);
-  if (textColor !== undefined) {
-    document.documentElement.style.setProperty('--text-color', textColor);
-  } else {
-    document.documentElement.style.removeProperty('--text-color');
-  }
+  const drawer = document.getElementById('month-detail');
+  drawer.showModal = () => { drawer.open = true; }; // jsdom lacks showModal
   const fetchMock = mockFetch(payload);
   runScript('stats-dashboard.js');
-  // wait until loadStats() has processed the payload: the month detail is
-  // always written (also for empty payloads, which render no heatmap)
-  await vi.waitFor(() => {
-    expect(document.getElementById('month-detail').textContent).not.toBe('Select a month to view completions.');
-  });
+  await vi.waitFor(() => expect(document.getElementById('gamesMonthsCell').textContent).not.toBe('—'));
   const el = (id) => document.getElementById(id);
   return {
     fetchMock,
@@ -96,18 +91,13 @@ async function setup({ payload = COMPLETIONS, fixture = statsFixture(), textColo
     gamesMonthsCell: el('gamesMonthsCell'),
     avgPerMonthCell: el('avgPerMonthCell'),
     rangeEl: el('hoursPlayedRange'),
-    tabs: el('year-tabs'),
+    previous: el('previous-year'), next: el('next-year'), year: el('completion-year'),
     heatmap: el('monthly-heatmap'),
     monthDetail: el('month-detail'),
     topList: el('topGamesByGenre'),
     recentList: el('recentCompletions'),
   };
 }
-
-const heatmapCells = (heatmap) => Array.from(heatmap.children);
-const filledStripes = (cell) => cell.querySelectorAll('.stats-heatmap__stripe--filled').length;
-const stripeSymbols = (cell) =>
-  Array.from(cell.querySelectorAll('.stats-heatmap__stripe')).map((s) => s.textContent);
 
 describe('stats-dashboard.js', () => {
   beforeEach(() => {
@@ -147,94 +137,40 @@ describe('stats-dashboard.js', () => {
     expect(avgPerMonthCell.textContent).toBe('0.67');
   });
 
-  it('renders year tabs, selects the latest year and renders its 12 heatmap cells', async () => {
-    const { tabs, heatmap } = await setup();
-    const tabButtons = Array.from(tabs.children);
-    expect(tabButtons.map((b) => b.textContent)).toEqual(['2024', '2025']);
-    expect(tabButtons[1].getAttribute('aria-selected')).toBe('true');
-    expect(tabButtons[0].getAttribute('aria-selected')).toBe('false');
-    const cells = heatmapCells(heatmap);
-    expect(cells.length).toBe(12);
-    expect(cells.map((c) => c.dataset.count)).toEqual(['0', '0', '1', '0', '0', '0', '0', '0', '0', '0', '0', '0']);
-    // the first month with completions becomes the active cell by default
-    expect(cells[2].classList.contains('is-active')).toBe(true);
-    expect(cells[0].classList.contains('is-active')).toBe(false);
+  it('starts on the latest year and navigates within the available years', async () => {
+    const { previous, next, year, heatmap, monthDetail } = await setup();
+    expect(year.textContent).toBe('2025');
+    expect(next.disabled).toBe(true);
+    expect(heatmap.children).toHaveLength(12);
+    expect(heatmap.children[2].getAttribute('aria-label')).toBe('Mar 2025: 1 completion');
+    click(previous);
+    expect(year.textContent).toBe('2024');
+    expect(previous.disabled).toBe(true);
+    expect(heatmap.children[0].getAttribute('aria-label')).toBe('Jan 2024: 2 completions');
+    click(next);
+    expect(year.textContent).toBe('2025');
+    expect(monthDetail.open).toBe(false);
   });
 
-  it('switches the heatmap to another year when its tab is clicked', async () => {
-    const { tabs, heatmap } = await setup();
-    click(tabs.children[0]); // 2024
-    expect(tabs.children[0].getAttribute('aria-selected')).toBe('true');
-    expect(tabs.children[1].getAttribute('aria-selected')).toBe('false');
-    const cells = heatmapCells(heatmap);
-    expect(cells.map((c) => c.dataset.count)).toEqual(['2', '1', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0']);
-  });
-
-  it('normalizes heatmap stripes: count 0, mid counts and the max count', async () => {
-    const { tabs, heatmap } = await setup();
-    click(tabs.children[0]); // 2024: Jan has 2 (max), Feb has 1
-    const cells = heatmapCells(heatmap);
-    // count 0 -> no filled stripe, all empty symbols
-    expect(filledStripes(cells[3])).toBe(0);
-    expect(stripeSymbols(cells[3])).toEqual(['.', '.', '.', '.', '.']);
-    // count == max -> all 5 stripes filled
-    expect(filledStripes(cells[0])).toBe(5);
-    expect(stripeSymbols(cells[0])).toEqual(['|', '|', '|', '|', '|']);
-    // count 1 of max 2 -> ceil(0.5 * 5) = 3 filled stripes
-    expect(filledStripes(cells[1])).toBe(3);
-    expect(stripeSymbols(cells[1])).toEqual(['|', '|', '|', '.', '.']);
-    // alpha: max -> 100%, 0 -> 8%, half -> 54%
-    expect(cells[0].style.getPropertyValue('--stats-heat-alpha')).toBe('100%');
-    expect(cells[3].style.getPropertyValue('--stats-heat-alpha')).toBe('8%');
-    expect(cells[1].style.getPropertyValue('--stats-heat-alpha')).toBe('54%');
-  });
-
-  it('shows the month detail when a heatmap cell is clicked', async () => {
-    const { tabs, heatmap, monthDetail } = await setup();
-    click(tabs.children[0]); // 2024
-    const cells = heatmapCells(heatmap);
-    click(cells[0]); // Jan 2024
-    expect(cells[0].classList.contains('is-active')).toBe(true);
-    expect(monthDetail.innerHTML).toContain('<strong>Jan 2024</strong>');
-    expect(monthDetail.innerHTML).toContain('<li>Celeste</li>');
-    expect(monthDetail.innerHTML).toContain('<li>Hollow Knight</li>');
-    // clicking an empty month
-    click(cells[5]); // Jun 2024
-    expect(monthDetail.innerHTML).toContain('<strong>Jun 2024</strong>');
-    expect(monthDetail.innerHTML).toContain('no completions logged.');
-  });
-
-  it('mixes the month label color from the theme text color (6-digit hex fallback)', async () => {
-    const { tabs, heatmap } = await setup({ textColor: undefined });
-    click(tabs.children[0]); // 2024, max = 2
-    const cells = heatmapCells(heatmap);
-    // --text-color is unset in jsdom, so the script falls back to #ffffff
-    // value == max -> ratio 1 -> pure text color rgb(255, 255, 255)
-    expect(parseCssColor(cells[0].querySelector('.stats-heatmap__month').style.color)).toEqual([255, 255, 255]);
-    // value == 0 -> dedicated zero color #9e9e9e
-    expect(parseCssColor(cells[3].querySelector('.stats-heatmap__month').style.color)).toEqual([0x9e, 0x9e, 0x9e]);
-    // value 1 of max 2 -> ratio = 0.5^0.65 ≈ 0.6373 -> 241*(1-t) + 255*t ≈ 250
-    expect(parseCssColor(cells[1].querySelector('.stats-heatmap__month').style.color)).toEqual([250, 250, 250]);
-  });
-
-  it('parses 3-digit hex theme colors for the label mix', async () => {
-    const { tabs, heatmap } = await setup({ textColor: '#abc' });
-    click(tabs.children[0]);
-    const cells = heatmapCells(heatmap);
-    // #abc -> (170, 187, 204); full ratio -> rgb(170, 187, 204)
-    expect(parseCssColor(cells[0].querySelector('.stats-heatmap__month').style.color)).toEqual([170, 187, 204]);
-  });
-
-  it('parses rgb() and rgba() theme colors for the label mix', async () => {
-    const rgbSetup = await setup({ textColor: 'rgb(10, 20, 30)' });
-    click(rgbSetup.tabs.children[0]);
-    let cell = heatmapCells(rgbSetup.heatmap)[0];
-    expect(parseCssColor(cell.querySelector('.stats-heatmap__month').style.color)).toEqual([10, 20, 30]);
-
-    const rgbaSetup = await setup({ textColor: 'rgba(1, 2, 3, 0.5)' });
-    click(rgbaSetup.tabs.children[0]);
-    cell = heatmapCells(rgbaSetup.heatmap)[0];
-    expect(parseCssColor(cell.querySelector('.stats-heatmap__month').style.color)).toEqual([1, 2, 3]);
+  it('shows every game for the chosen month in the drawer, including beyond the recent five', async () => {
+    const payload = [...Array(6).fill(COMPLETIONS[0]), ...Array(3).fill(COMPLETIONS[2]), COMPLETIONS[3]];
+    const { previous, heatmap, monthDetail, recentList } = await setup({ payload });
+    click(previous);
+    expect(heatmap.children[0].querySelector('.mako-badge--yellow').textContent).toBe('6');
+    expect(heatmap.children[1].querySelector('.mako-badge--cyan').textContent).toBe('3');
+    expect(recentList.children).toHaveLength(5);
+    click(heatmap.children[0]);
+    expect(monthDetail.open).toBe(true);
+    expect(monthDetail.querySelector('h3').textContent).toBe('Jan 2024');
+    expect(monthDetail.querySelectorAll('li')).toHaveLength(6);
+    expect(monthDetail.querySelector('a').getAttribute('href')).toBe('/games/celeste/');
+    expect(monthDetail.querySelector('time')).toBeNull();
+    expect(recentList.querySelectorAll('time')).toHaveLength(5);
+    monthDetail.open = false;
+    click(heatmap.children[5]);
+    expect(monthDetail.querySelector('h3').textContent).toBe('Jun 2024');
+    expect(monthDetail.textContent).toContain('No completions this month.');
+    expect(monthDetail.querySelector('a')).toBeNull();
   });
 
   it('renders recent completions newest-first with permalinks from data-games-base-url', async () => {
@@ -268,16 +204,28 @@ describe('stats-dashboard.js', () => {
     expect(rows[1].querySelector('.stats-list__game-link').textContent).toBe('Celeste');
   });
 
-  it('creates the platform, rating and genre charts through the Chart stub', async () => {
+  it('renders platform totals in descending order without Chart.js', async () => {
+    delete window.Chart;
     await setup();
-    expect(window.Chart.instances.length).toBe(3);
-    const platform = window.Chart.instances.find((c) => c.config.type === 'bar' && c.el.id === 'platformHistogram');
-    // Switch 3, PC 2 -> sorted by count desc
-    expect(platform.config.data.labels).toEqual(['Switch', 'PC']);
-    expect(platform.config.data.datasets[0].data).toEqual([3, 2]);
-    const rating = window.Chart.instances.find((c) => c.el.id === 'ratingHistogram');
-    // labels 10..0 + Unrated; buckets: 10, 9, 8 (7.6 rounds to 8), Unrated
-    expect(rating.config.data.datasets[0].data).toEqual([1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1]);
+    const plot = document.getElementById('platformHistogram');
+    expect([...plot.querySelectorAll('.mako-chart-label')].map(el => el.textContent)).toEqual(['Switch', 'PC']);
+    expect([...plot.querySelectorAll('.mako-chart-value')].map(el => el.textContent)).toEqual(['3', '2']);
+  });
+
+  it('shows ratings from 10 to 0 and Unrated, with green bars only for nonzero counts', async () => {
+    delete window.Chart;
+    await setup();
+    const plot = document.getElementById('ratingHistogram');
+    expect([...plot.querySelectorAll('.mako-chart-label')].map(el => el.textContent))
+      .toEqual(['10', '9', '8', '7', '6', '5', '4', '3', '2', '1', '0', 'Unrated']);
+    expect([...plot.querySelectorAll('.mako-chart-value')].map(el => Number(el.textContent)))
+      .toEqual([1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1]);
+    expect(plot.querySelectorAll('.mako-chart-fill--mp')).toHaveLength(4);
+  });
+
+  it('creates the genre chart through the Chart stub', async () => {
+    await setup();
+    expect(window.Chart.instances.length).toBe(1);
     const genre = window.Chart.instances.find((c) => c.config.type === 'bubble');
     expect(genre.config.data.datasets[0].data.length).toBe(3);
     // Chart defaults are configured by the script
@@ -292,8 +240,8 @@ describe('stats-dashboard.js', () => {
   });
 
   it('handles an empty completions payload', async () => {
-    const { monthDetail, hoursCell, gamesMonthsCell, avgPerMonthCell, rangeEl } = await setup({ payload: [] });
-    expect(monthDetail.textContent).toBe('No completion data available yet.');
+    const { heatmap, hoursCell, gamesMonthsCell, avgPerMonthCell, rangeEl } = await setup({ payload: [] });
+    expect(heatmap.textContent).toBe('No completion data available yet.');
     expect(hoursCell.textContent).toBe('0 h hours (0 days)');
     expect(gamesMonthsCell.textContent).toBe('0');
     expect(avgPerMonthCell.textContent).toBe('0');
@@ -305,7 +253,7 @@ describe('stats-dashboard.js', () => {
     const fetchMock = mockFetch(null, { ok: false, status: 500 });
     runScript('stats-dashboard.js');
     await vi.waitFor(() => {
-      expect(document.getElementById('month-detail').textContent).toBe('Unable to load statistics right now.');
+      expect(document.getElementById('monthly-heatmap').textContent).toBe('Unable to load statistics right now.');
     });
     expect(document.getElementById('hoursPlayedRange').textContent).toContain('Failed to load stats (500)');
     expect(document.getElementById('hoursPlayedDisplay').textContent).toBe('');
@@ -356,16 +304,11 @@ describe('stats-dashboard.js', () => {
     });
 
     it('renders game names in the month detail as text, never as markup', async () => {
-      const { tabs, heatmap, monthDetail } = await setup({ payload: XSS_COMPLETIONS });
-      click(tabs.children[0]); // 2024
-      click(heatmapCells(heatmap)[4]); // May 2024
-      expect(monthDetail.querySelector('strong').textContent).toBe('May 2024');
-      const items = monthDetail.querySelectorAll('.stats-mini-list li');
-      expect(items.length).toBe(1);
-      expect(items[0].textContent).toBe(XSS_NAME);
-      expect(items[0].childElementCount).toBe(0);
-      // nothing from the payload was parsed as an element
-      expect(monthDetail.querySelectorAll('img, script, iframe, svg, b').length).toBe(0);
+      const { heatmap, monthDetail } = await setup({ payload: XSS_COMPLETIONS });
+      click(heatmap.children[4]);
+      expect(monthDetail.querySelector('h3').textContent).toBe('May 2024');
+      expect(monthDetail.querySelector('a.stats-list__game-link').textContent).toBe(XSS_NAME);
+      expect(monthDetail.querySelectorAll('img[onerror], script, iframe, svg, b')).toHaveLength(0);
       expect(window.__pwned).toBeUndefined();
     });
 
@@ -410,31 +353,6 @@ describe('stats-dashboard.js', () => {
         expect(link.getAttribute('href')).toBe('/games/javascript:alert(1)/');
         expect(link.protocol).not.toBe('javascript:');
       }
-    });
-
-    it('builds heatmap cells from DOM elements (month label, stripes, sr-only count)', async () => {
-      const { tabs, heatmap } = await setup();
-      const cell = heatmapCells(heatmap)[0];
-      expect(cell.querySelector('.stats-heatmap__month').textContent).toBe('Jan');
-      expect(cell.querySelectorAll('.stats-heatmap__stripes .stats-heatmap__stripe').length).toBe(5);
-      expect(cell.querySelector('.stats-heatmap__value .sr-only').textContent).toBe('0 completions');
-      // switching years re-renders the heatmap by replacing the cells
-      click(tabs.children[0]); // 2024
-      expect(heatmapCells(heatmap).length).toBe(12);
-      expect(heatmapCells(heatmap)[0].querySelector('.sr-only').textContent).toBe('2 completions');
-    });
-
-    it('pluralizes the sr-only heatmap count ("1 completion", "N completions")', async () => {
-      const { tabs, heatmap } = await setup();
-      // the latest year (2025) is selected by default; Mar 2025 has exactly 1 completion
-      let cells = heatmapCells(heatmap);
-      expect(cells[2].querySelector('.sr-only').textContent).toBe('1 completion');
-      expect(cells[0].querySelector('.sr-only').textContent).toBe('0 completions');
-      // 2024: Jan has 2, Feb has 1
-      click(tabs.children[0]);
-      cells = heatmapCells(heatmap);
-      expect(cells[0].querySelector('.sr-only').textContent).toBe('2 completions');
-      expect(cells[1].querySelector('.sr-only').textContent).toBe('1 completion');
     });
 
     it('renders the empty states as paragraph elements with the same text', async () => {

@@ -1,16 +1,19 @@
 {% extends "base.html" %}
 
-{%- block title -%}
-Page not found | {{ config.title }}
-{%- endblock -%}
+{% block title %}404 — Page not found | {{ config.title }}{% endblock %}
 
-{%- block robots -%}
+{% block robots %}
 <meta name="robots" content="noindex, follow">
-{%- endblock -%}
+{% endblock %}
 
-{%- block main -%}
-<section class="framed mako-window">
-    <h1>404: Page not found...</h1>
-    <p>Sorry, this page doesn't exist. Go back <a href="{{ get_url(path='', trailing_slash=true, lang=lang) }}">home</a>?</p>
-</section>
-{%- endblock -%}
+{% block header %}{% endblock %}
+
+{% block main %}
+<div class="not-found">
+    <section class="mako-window mako-card" aria-labelledby="system-title">
+        <h1 class="mako-label" id="system-title">System</h1>
+        <p>The requested page could not be found.</p>
+        <a class="mako-button" href="{{ get_url(path='', trailing_slash=true, lang=lang) }}">Return to title screen</a>
+    </section>
+</div>
+{% endblock %}

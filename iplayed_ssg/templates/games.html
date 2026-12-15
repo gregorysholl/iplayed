@@ -1,36 +1,19 @@
 {% extends "base.html" %}
 
-{%- block title -%}
-{{ section.title | default(value="Games") }} | {{ config.title }}
-{%- endblock -%}
+{% block title %}{{ section.title | default(value="Games") }} | {{ config.title }}{% endblock %}
 
-{%- block description -%}
-{%- if section.description %}
-<meta name="description" content="{{ section.description | markdown(inline=true) | striptags | safe }}">
-{%- elif config.description %}
-<meta name="description" content="{{ config.description | safe }}">
-{%- endif -%}
-{%- endblock -%}
+{% block description %}
+{% if section.description %}
+<meta name="description" content="{{ section.description | markdown(inline=true) | striptags }}">
+{% else %}
+{{ super() }}
+{% endif %}
+{% endblock %}
 
-{%- block main -%}
-{%- set games = paginator.pages | default(value=section.pages) -%}
-{%- set enable_search = true -%}
-<header class="content">
-    <h1>{{ section.title | default(value="Games") }}</h1>
-</header>
+{% block main %}
+<h1 class="mako-banner">{{ section.title | default(value="Games") }}</h1>
+
+{% set games = paginator.pages | default(value=section.pages) %}
+{% set enable_search = true %}
 {% include "partials/games_list.html" %}
-
-{%- if paginator and paginator.number_pagers > 1 %}
-<nav class="pagination">
-    <ul>
-        {%- if paginator.previous %}
-        <li><a rel="prev" href="{{ paginator.previous | safe }}" aria-label="newer posts">&lt;&nbsp;[newer posts]</a>
-        </li>
-        {%- endif %}
-        {%- if paginator.next %}
-        <li><a rel="next" href="{{ paginator.next | safe }}" aria-label="older posts">[older posts]&nbsp;&gt;</a></li>
-        {%- endif %}
-    </ul>
-</nav>
-{%- endif %}
-{%- endblock -%}
+{% endblock %}

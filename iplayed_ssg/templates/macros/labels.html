@@ -1,0 +1,22 @@
+{%- macro short_platforms(text) -%}
+    {{- text | replace(from="PC (Microsoft Windows)", to="PC") | replace(from="pc (microsoft windows)", to="PC")
+        | replace(from="Super Nintendo Entertainment System", to="SNES")
+        | replace(from="super nintendo entertainment system", to="SNES")
+        | replace(from="Nintendo Entertainment System", to="NES")
+        | replace(from="nintendo entertainment system", to="NES") -}}
+{%- endmacro -%}
+
+{%- macro term(name, kind="") -%}
+    {%- set label = name | lower -%}
+    {%- if kind == "rating" -%}{{ name | trim_end_matches(pat=".0") }}/10
+    {%- elif label == "pc (microsoft windows)" -%}PC
+    {%- elif label == "nintendo entertainment system" -%}NES
+    {%- elif label == "super nintendo entertainment system" -%}SNES
+    {%- elif label == "ios" -%}iOS
+    {%- elif label == "dos" or label == "moba" -%}{{ label | upper }}
+    {%- else -%}
+        {{- label | title | replace(from="Playstation", to="PlayStation")
+            | replace(from="Rpg", to="RPG") | replace(from="Rts", to="RTS")
+            | replace(from="Tbs", to="TBS") | replace(from="X|s", to="X|S") -}}
+    {%- endif -%}
+{%- endmacro -%}

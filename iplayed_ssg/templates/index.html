@@ -1,120 +1,90 @@
 {% extends "base.html" %}
-{%- import "macros/assets.html" as assets -%}
+{% import "macros/assets.html" as assets %}
 
-{%- block title -%}
-{{ section.title | default(value="Home") }} | {{ config.title }}
-{%- endblock -%}
+{% block title %}{{ section.title | default(value="Home") }} | {{ config.title }}{% endblock %}
 
-{%- block description -%}
-{%- if section.description %}
-<meta name="description" content="{{ section.description | markdown(inline=true) | striptags | safe }}">
-{%- elif config.description %}
-<meta name="description" content="{{ config.description | safe }}">
-{%- endif -%}
-{%- endblock -%}
+{% block styles %}
+<link rel="stylesheet" href="{{ assets::asset_url(path="css/dashboard.css", cachebust=true) }}">
+{% endblock %}
 
-{%- block main -%}
-{%- set completions_url = assets::site_url(path="completions.json") -%}
-{%- set games_base_url = assets::site_url(path='games', trailing_slash=true) -%}
-<header class="content">
-    <h1>{{ config.title }}</h1>
-</header>
-<section class="stats content" data-stats-root data-completions-url="{{ completions_url | safe }}"
-    data-games-base-url="{{ games_base_url | safe }}">
-    {% if section.content %}
-    {{ section.content | markdown | safe }}
-    {% endif %}
+{% block main %}
+<h1>{{ config.title }}</h1>
+{{ section.content | safe }}
 
-    <div class="stats-dashboard">
+<div data-stats-root
+    data-completions-url="{{ assets::site_url(path="completions.json") }}"
+    data-games-base-url="{{ assets::site_url(path="games", trailing_slash=true) }}">
+    <section class="mako-window" aria-labelledby="timePlayed">
+        <h2 class="mako-label" id="timePlayed">Time played <span id="hoursPlayedRange"></span></h2>
+        <table class="mako-table" aria-labelledby="timePlayed">
+            <thead>
+                <tr>
+                    <th scope="col">Total time played</th>
+                    <th scope="col">Games</th>
+                    <th scope="col">Average games per month</th>
+                </tr>
+            </thead>
+            <tbody id="hoursPlayedDisplay" aria-live="polite">
+                <tr>
+                    <td id="hoursCell">—</td>
+                    <td id="gamesMonthsCell">—</td>
+                    <td id="avgPerMonthCell">—</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
 
-        <article class="stats-card stats-card--highlight mako-window">
-            <header>
-                <h2 class="mako-label">Time played <span id="hoursPlayedRange" class="stats-card__range"></span></h2>
-            </header>
-            <div id="hoursPlayedDisplay" class="stats-total-grid" aria-live="polite" role="group"
-                aria-label="Hours played and derived stats">
+    <section class="mako-window" aria-labelledby="recentTitle">
+        <h2 class="mako-chart-title" id="recentTitle">Recent completions</h2>
+        <ul class="mako-list completion-list" id="recentCompletions" aria-live="polite"></ul>
+    </section>
 
-                <div class="stats-conversions" aria-hidden="false">
-                    <div class="stats-conversion">
-                        <span class="stats-conversion__label">Total time played</span>
-                        <span class="stats-conversion__value" id="hoursCell">—</span>
-                    </div>
-                    <div class="stats-conversion">
-                        <span class="stats-conversion__label">Games</span>
-                        <span class="stats-conversion__value" id="gamesMonthsCell">—</span>
-                    </div>
-                    <div class="stats-conversion">
-                        <span class="stats-conversion__label">Avg games per month</span>
-                        <span class="stats-conversion__value" id="avgPerMonthCell">—</span>
-                    </div>
-                </div>
+    <section class="mako-window" aria-labelledby="monthlyTitle">
+        <h2 class="mako-chart-title" id="monthlyTitle">Completions per month</h2>
+        <div class="mako-button-group" id="year-controls" role="group" aria-label="Completion year" hidden>
+            <button type="button" class="mako-button" id="previous-year" aria-label="Previous year">◀</button>
+            <output class="mako-button" id="completion-year"></output>
+            <button type="button" class="mako-button" id="next-year" aria-label="Next year">▶</button>
+        </div>
+        <div id="monthly-heatmap"></div>
+        <dialog id="month-detail" class="mako-window mako-drawer-content" data-side="bottom"
+            aria-labelledby="month-title">
+            <h3 class="mako-drawer-title" id="month-title" tabindex="-1" autofocus></h3>
+            <ul class="mako-list completion-list" id="month-games"></ul>
+        </dialog>
+    </section>
 
+    <section class="mako-window mako-chart" aria-labelledby="platformTitle">
+        <h2 class="mako-chart-title" id="platformTitle">Completions per platform</h2>
+        <div class="mako-chart-plot" id="platformHistogram" tabindex="0" role="group"
+            aria-labelledby="platformTitle">
+            <div class="mako-chart-area" role="list"></div>
+            <div class="mako-chart-xaxis" aria-hidden="true"></div>
+        </div>
+    </section>
 
+    <section class="mako-window mako-chart" aria-labelledby="ratingTitle">
+        <h2 class="mako-chart-title" id="ratingTitle">Distribution of ratings across games</h2>
+        <div class="mako-chart-plot" id="ratingHistogram" tabindex="0" role="group"
+            aria-labelledby="ratingTitle">
+            <div class="mako-chart-area" role="list"></div>
+            <div class="mako-chart-xaxis" aria-hidden="true"></div>
+        </div>
+    </section>
 
-                <p class="sr-only" id="hoursPlayedDesc">Total hours played and derived conversions. Values are derived
-                    from the same base total.</p>
-            </div>
-        </article>
-        <article class="stats-card mako-window">
-            <header>
-                <h2 class="mako-label">Recent Completions</h2>
-            </header>
-            <div id="recentCompletions" class="stats-list mako-list" aria-live="polite"></div>
-        </article>
-
-
-        <article class="stats-card mako-window">
-            <header class="stats-card__header">
-                <div>
-                    <h2 class="mako-label">Completions per Month</h2>
-                    <p class="stats-card__subtitle">Select a month to see the games you wrapped up.</p>
-                </div>
-                <div id="year-tabs" class="stats-tabs mako-tabs-list" role="tablist" aria-label="Years"></div>
-            </header>
-            <div id="monthly-heatmap" class="stats-heatmap" role="grid" aria-live="polite"></div>
-            <div id="month-detail" class="stats-heatmap__detail" aria-live="polite">
-                Select a month to view completions.
-            </div>
-        </article>
-
-        <article class="stats-card mako-window">
-            <header>
-                <h2 class="mako-label">Completions per Platform</h2>
-            </header>
-            <canvas id="platformHistogram" class="mako-chart" width="420" height="320" aria-label="Completions per platform"></canvas>
-            <a href="{{ get_url(path='platforms', trailing_slash=true) }}" class="stats-link">Browse platforms</a>
-        </article>
-
-        <article class="stats-card mako-window">
-            <header>
-                <h2 class="mako-label">Distribution of ratings across games</h2>
-                <p class="stats-card__subtitle">Ratings skew high — I buy games I already expect to enjoy.</p>
-            </header>
-            <canvas id="ratingHistogram" class="mako-chart" width="420" height="320" aria-label="Ratings histogram"></canvas>
-        </article>
-
-        <article class="stats-card mako-window">
-            <header>
-                <h2 class="mako-label">Hours and completions per genre</h2>
-            </header>
-            <canvas id="genreComparison" class="mako-chart" width="420" height="320" aria-label="Genre completion comparison"></canvas>
-        </article>
-
-        <article class="stats-card mako-window">
-            <header>
-                <h2 class="mako-label">Top Played Game by Genre</h2>
-            </header>
-            <div id="topGamesByGenre" class="stats-list mako-list" aria-live="polite"></div>
-            <a href="{{ get_url(path='genres', trailing_slash=true) }}" class="stats-link">Explore genres</a>
-        </article>
-    </div>
-</section>
-{#- Chart.js v4.6.2 UMD build, self-hosted from static/js/chart.umd.min.js
-    (pinned: sha384 recorded in static/js/chart.umd.min.js.sha384, license in
-    static/js/chart.umd.min.js.LICENSE.md). Served same-origin, so no CDN host
-    is needed in the CSP script-src. -#}
-<script src="{{ assets::asset_url(path="js/chart.umd.min.js", cachebust=true) }}"
-    integrity="sha384-wFIO1nJgUOP2XDesMi2Xqyej8+jLnzOfBrJbdvz7Pp+UI88xOiL08fKFupi2KqR0"
-    crossorigin="anonymous" defer></script>
+    <section class="mako-window" aria-labelledby="topGamesTitle">
+        <h2 class="mako-chart-title" id="topGamesTitle">Most played by genre</h2>
+        <table class="mako-table" aria-labelledby="topGamesTitle">
+            <thead>
+                <tr>
+                    <th scope="col">Genre</th>
+                    <th scope="col">Game</th>
+                    <th scope="col">Hours played</th>
+                </tr>
+            </thead>
+            <tbody id="topGamesByGenre"></tbody>
+        </table>
+    </section>
+</div>
 <script src="{{ assets::asset_url(path="js/stats-dashboard.js", cachebust=true) }}" defer></script>
-{%- endblock -%}
+{% endblock %}

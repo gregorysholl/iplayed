@@ -1,41 +1,25 @@
 {% extends "base.html" %}
-{%- import "macros/assets.html" as assets -%}
 
-{%- block title -%}
-{{ taxonomy.name | title }} | {{ config.title }}
-{%- endblock -%}
+{% block title %}{{ taxonomy.name | title }} | {{ config.title }}{% endblock %}
 
-{%- block main -%}
-{%- set term_count = terms | length -%}
-{%- if taxonomy.name is ending_with("ies") -%}
-{%- set singular_name = taxonomy.name | replace(from="ies", to="y") -%}
-{%- else -%}
-{%- set singular_name = taxonomy.name | trim_end_matches(pat="s") -%}
-{%- endif -%}
-
-<section class="taxonomy content">
-    <header class="taxonomy-header">
-        <h1>{{ taxonomy.name | title }}</h1>
-        <p class="taxonomy-subtitle">Select a {{ singular_name | default(value="category") }} to explore all
-            completions.</p>
-    </header>
-
-    {% if term_count > 0 %}
-    <div class="taxonomy-grid" data-taxonomy-list>
-        {%- for term in terms %}
-        {%- set page_count = [term.page_count ~ " game", term.page_count | pluralize] | join %}
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="{{ term.name | lower | escape }}">
-            <a class="taxonomy-card__link" href="{{ term.permalink | safe }}">
-                <span class="taxonomy-card__name">{{ term.name }}</span>
-                <span class="taxonomy-card__count">{{ page_count }}</span>
-            </a>
-        </article>
-        {%- endfor %}
-    </div>
-    {% else %}
-    <p class="taxonomy-empty">No {{ taxonomy.name }} yet. Check back later.</p>
+{% block main %}
+<div class="games-toolbar">
+    <h1 class="mako-banner">{{ taxonomy.name | title }}</h1>
+    {% if terms %}
+    {% include "partials/layout_switch.html" %}
     {% endif %}
-</section>
+</div>
 
-<script src="{{ assets::asset_url(path="js/taxonomy-search.js", cachebust=true) }}" defer></script>
-{%- endblock -%}
+{% if terms %}
+<div class="mako-window mako-list" data-taxonomy-list>
+    {% for term in terms %}
+    <a class="taxonomy-link mako-list-item" href="{{ term.permalink | safe }}">
+        <span>{{ labels::term(name=term.name, kind=taxonomy.name) }}</span>
+        <span class="mako-badge" aria-label="{{ term.page_count }} game{{ term.page_count | pluralize }}">{{ term.page_count }}</span>
+    </a>
+    {% endfor %}
+</div>
+{% else %}
+<p>No {{ taxonomy.name }} yet.</p>
+{% endif %}
+{% endblock %}

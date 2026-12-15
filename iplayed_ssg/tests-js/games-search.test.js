@@ -260,10 +260,22 @@ describe('games-search.js windowed rendering', () => {
 
   it('builds prev/numbered/next pagination controls with the current page marked', () => {
     const { pageButtons, pageButton } = setupWindowed(10, 4);
-    expect(pageButtons().map((b) => b.textContent)).toEqual(['\u2039', '1', '2', '3', '\u203A']);
+    expect(pageButtons().map((b) => b.textContent)).toEqual(['Prev', '1', '2', '3', 'Next']);
     expect(pageButton('1').getAttribute('aria-current')).toBe('page');
-    expect(pageButton('\u2039').disabled).toBe(true);
-    expect(pageButton('\u203A').disabled).toBe(false);
+    expect(pageButton('Prev').disabled).toBe(true);
+    expect(pageButton('Next').disabled).toBe(false);
+  });
+
+  it('collapses distant pages and updates the page count when navigating', () => {
+    const { pageButton } = setupWindowed(40, 4);
+    const labels = () => Array.from(document.querySelectorAll('[data-games-pagination] li'), li => li.textContent);
+    expect(labels()).toEqual(['Prev', '1', '2', '3', '4', '5', '...', '10', 'Next']);
+    click(pageButton('5'));
+    expect(labels()).toEqual(['Prev', '1', '...', '4', '5', '6', '...', '10', 'Next']);
+    click(pageButton('Next'));
+    expect(document.querySelector('[data-games-pagination] .mako-muted').textContent).toBe('Page 6 of 10');
+    click(pageButton('10'));
+    expect(labels()).toEqual(['Prev', '1', '...', '6', '7', '8', '9', '10', 'Next']);
   });
 
   it('navigates to another page with the numbered buttons', () => {
@@ -272,8 +284,8 @@ describe('games-search.js windowed rendering', () => {
     expect(renderedCards().map((c) => c.dataset.n)).toEqual(['9', '10']);
     expect(status.textContent).toBe('Showing 10 of 10 games');
     expect(pageButton('3').getAttribute('aria-current')).toBe('page');
-    expect(pageButton('\u203A').disabled).toBe(true);
-    click(pageButton('\u2039'));
+    expect(pageButton('Next').disabled).toBe(true);
+    click(pageButton('Prev'));
     expect(renderedCards().map((c) => c.dataset.n)).toEqual(['5', '6', '7', '8']);
     expect(pageButton('2').getAttribute('aria-current')).toBe('page');
   });

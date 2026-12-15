@@ -1,8 +1,8 @@
-<div class="header-container mako-window mako-window--compact">
-    <span class="header-logo-container">
-        {% include "partials/logo.html" %}
-    </span>
+<div class="mako-window">
+    {% include "partials/logo.html" %}
 </div>
-{% if config.extra.main_menu -%}
-{% include "partials/menu.html" %}
-{%- endif %}
+{% if config.extra.main_menu %}
+<div class="mako-window">
+    {% include "partials/menu.html" %}
+</div>
+{% endif %}

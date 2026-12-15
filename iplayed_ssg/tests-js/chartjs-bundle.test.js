@@ -40,13 +40,8 @@ function statsFixture() {
         <span id="hoursCell">—</span><span id="gamesMonthsCell">—</span><span id="avgPerMonthCell">—</span>
       </div>
       <div id="recentCompletions" class="stats-list"></div>
-      <div id="year-tabs" class="stats-tabs" role="tablist"></div>
-      <div id="monthly-heatmap" class="stats-heatmap" role="grid"></div>
-      <div id="month-detail" class="stats-heatmap__detail">Select a month to view completions.</div>
-      <canvas id="platformHistogram"></canvas>
-      <canvas id="ratingHistogram"></canvas>
       <canvas id="genreComparison"></canvas>
-      <div id="topGamesByGenre" class="stats-list"></div>
+      <table><tbody id="topGamesByGenre"></tbody></table>
     </div>
   </section>`;
 }
@@ -134,7 +129,7 @@ describe('self-hosted Chart.js bundle', () => {
     expect(license).toContain('Chart.js Contributors');
   });
 
-  it('still renders the three home-page charts through the real bundle', async () => {
+  it('renders the genre chart through the real bundle', async () => {
     stubCanvasApis();
     const Chart = loadRealChart();
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, status: 200, json: async () => COMPLETIONS }));
@@ -142,18 +137,8 @@ describe('self-hosted Chart.js bundle', () => {
     runScript('stats-dashboard.js');
 
     await vi.waitFor(() => {
-      expect(document.getElementById('month-detail').textContent).not.toBe('Select a month to view completions.');
+      expect(Chart.getChart(document.getElementById('genreComparison'))?.config.type).toBe('bubble');
     });
 
-    const expected = {
-      platformHistogram: 'bar',
-      ratingHistogram: 'bar',
-      genreComparison: 'bubble',
-    };
-    for (const [id, type] of Object.entries(expected)) {
-      const chart = Chart.getChart(document.getElementById(id));
-      expect(chart, `expected a Chart instance on #${id}`).toBeDefined();
-      expect(chart.config.type).toBe(type);
-    }
   });
 });

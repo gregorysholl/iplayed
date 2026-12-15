@@ -1,145 +1,79 @@
 {% extends "base.html" %}
 
-{%- block title -%}
-{{ page.title }} | {{ config.title }}
-{%- endblock -%}
+{% block title %}{{ page.title }} | {{ config.title }}{% endblock %}
 
-{%- block description -%}
-{%- if page.description %}
-<meta name="description" content="{{ page.description | markdown(inline=true) | striptags }}">
-{%- elif page.summary %}
-<meta name="description"
-    content="{{ page.summary | linebreaksbr | replace(from="<br>", to=" ") | striptags | trim_end_matches(pat=".") | safe }}">
-{%- elif config.description %}
-<meta name="description" content="{{ config.description | safe }}">
-{%- endif %}
-{%- endblock -%}
+{% block description %}
+{% if page.description %}
+<meta name="description" content="{{ labels::short_platforms(text=page.description | markdown(inline=true) | striptags) }}">
+{% elif page.summary %}
+<meta name="description" content="{{ page.summary | linebreaksbr | replace(from="<br>", to=" ") | striptags | trim_end_matches(pat=".") }}">
+{% else %}
+{{ super() }}
+{% endif %}
+{% endblock %}
 
-{%- block main -%}
-{%- set subtitle = page.extra.subtitle | default(value=page.description | default(value="")) -%}
-{%- set completed = page.extra.completed_at | default(value=page.date) -%}
-{%- set rating_values = page.taxonomies.rating | default(value=[]) -%}
-{%- set platforms = page.taxonomies.platforms | default(value=[]) -%}
-{%- set genres = page.taxonomies.genres | default(value=[]) -%}
-{%- set cover = page.extra.url_cover_big | default(value=page.extra.url_cover_small | default(value="")) -%}
-{%- set playtime = page.extra.playtime | default(value="") -%}
-{%- set all_achievements_unlocked = page.extra.all_achievements_unlocked | default(value=false) -%}
-{%- set backseat_mode = page.extra.backseat_mode | default(value=page.extra.backseat_gaming | default(value=false)) -%}
-{%- set additional_content = page.extra.additional_content | default(value=[]) -%}
-{%- set content_main = page.content %}
+{% block main %}
+<h1 class="mako-banner">{{ page.title }}</h1>
 
-<article class="post content">
-    <header>
-        <h1 class="post-title">{{ page.title }}</h1>
-    </header>
-    {% if cover or subtitle or platforms or genres or rating_values | length > 0 or completed %}
-    <section class="terminal-panel mako-window" aria-label="Game metadata">
-        <div class="terminal-panel__content">
-            {% if cover %}
-            <figure class="terminal-panel__media">
-                <img src="{{ cover | safe }}" alt="{{ page.title | safe }}">
-            </figure>
-            {% endif %}
-            <dl class="terminal-meta">
-                {% if completed %}
-                <dt class="terminal-meta__label mako-label">Completed</dt>
-                <dd class="terminal-meta__value">
-                    <time class="terminal-value"
-                        datetime="{{ completed }}">{{ completed | date(format="%d %b %Y") }}</time>
-                </dd>
-                {% endif %}
-                {% if playtime %}
-                <dt class="terminal-meta__label mako-label">Playtime</dt>
-                <dd class="terminal-meta__value">
-                    <span class="terminal-value">{{ playtime }}</span>
-                </dd>
-                {% endif %}
-                {% if rating_values | length > 0 %}
-                {% set rating_raw = rating_values | first %}
-                {% set rating_value = rating_raw | float %}
-                {% set rating_display = rating_raw | trim_end_matches(pat=".0") %}
-                {% set rating_pct = (rating_value * 10) | int %}
-                <dt class="terminal-meta__label mako-label">Rating</dt>
-                <dd class="terminal-meta__value">
-                    <div class="terminal-rating" aria-label="Rating: {{ rating_value }} out of 10">
-                        <div class="terminal-rating__scale" role="img" aria-label="{{ rating_value }} out of 10">
-                            <span class="terminal-rating__fill terminal-rating__fill--{{ rating_pct }}"></span>
-                        </div>
-                        <span class="terminal-rating__score">{{ rating_display }}/10</span>
-                    </div>
-                </dd>
-                {% endif %}
-                {% if platforms %}
-                <dt class="terminal-meta__label mako-label">Platforms</dt>
-                <dd class="terminal-meta__value terminal-meta__value--wrap">
-                    {% for platform in platforms %}
-                    {% set platform_url = get_taxonomy_url(kind="platforms", name=platform, lang=page.lang) %}
-                    <a class="terminal-chip" rel="tag" href="{{ platform_url | safe }}">{{ platform }}</a>
-                    {% endfor %}
-                </dd>
-                {% endif %}
-                {% if genres %}
-                <dt class="terminal-meta__label mako-label">Genres</dt>
-                <dd class="terminal-meta__value terminal-meta__value--wrap">
-                    {% for genre in genres %}
-                    {% set genre_url = get_taxonomy_url(kind="genres", name=genre, lang=page.lang) %}
-                    <a class="terminal-chip" rel="tag" href="{{ genre_url | safe }}">{{ genre }}</a>
-                    {% endfor %}
-                </dd>
-                {% endif %}
-                {% if all_achievements_unlocked or backseat_mode %}
-                <dt class="terminal-meta__label mako-label">Flags</dt>
-                <dd class="terminal-meta__value terminal-meta__value--wrap">
-                    {% if all_achievements_unlocked %}
-                    {% set achievements_url = get_taxonomy_url(kind="flags", name="all achievements unlocked", lang=page.lang) %}
-                    <a class="terminal-chip" rel="tag" href="{{ achievements_url | safe }}">
-                        ⭐ All Achievements
-                    </a>
-                    {% endif %}
-                    {% if backseat_mode %}
-                    {% set backseat_url = get_taxonomy_url(kind="flags", name="backseat mode", lang=page.lang) %}
-                    <a class="terminal-chip" rel="tag" href="{{ backseat_url | safe }}">
-                        🛋️ Backseat Gaming
-                    </a>
-                    {% endif %}
-                </dd>
-                {% endif %}
-            </dl>
-        </div>
-        {%- if page.extra.blurb | default(value="") | length > 0 -%}
-        <section class="critic-quote mako-window mako-window--compact" aria-label="Critic quote">
-            <blockquote class="critic-quote__text">
-                {{ page.extra.blurb | markdown(inline=true) | safe }}
-                <div class="critic-quote__author">— <cite>{{ page.extra.blurb_author }}</cite></div>
-            </blockquote>
-        </section>
-        {%- endif -%}
-        {% if additional_content | length > 0 %}
-        <section class="additional-content mako-window mako-window--compact" aria-label="Additional content status">
-            <h3>Additional Content</h3>
-            <ul class="addon-list">
-                {% for addon in additional_content %}
-                {% set addon_status_class = "addon-status--done" %}
-                {% if not addon.completed %}
-                {% set addon_status_class = "addon-status--pending" %}
-                {% endif %}
-                {% set addon_status_label = "" %}
-                {% if not addon.completed %}
-                {% set addon_status_label = "" %}
-                {% endif %}
-                <div class="addon-status {{ addon_status_class }}" role="status" aria-label="{{ addon_status_label }}">
-                    <span class="addon-status__dot" aria-hidden="true"></span>
-                    <span class="addon-status__text">{{ addon.name }}</span>
-                    <span class="addon-status__state">{{ addon_status_label }}</span>
-                </div>
-                {% endfor %}
-            </ul>
-        </section>
-        {% endif %}
-    </section>
+{% set cover = page.extra.url_cover_big | default(value=page.extra.url_cover_small | default(value="")) %}
+{% set completed = page.extra.completed_at | default(value=page.date) %}
+{% set playtime = page.extra.playtime | default(value="") %}
+{% set ratings = page.taxonomies.rating | default(value=[]) %}
+<section class="mako-window mako-card game-details" aria-label="Game details"
+    data-rating="{% if ratings %}{{ ratings | first | float | int }}{% endif %}">
+    {% if cover %}
+    <img src="{{ cover }}" alt="{{ page.title }} cover" width="264" height="374" decoding="async">
     {% endif %}
-    {{ content_main | safe }}
-</article>
+    <div class="mako-card-content">
+        {% include "partials/game_stats.html" %}
+        {% for kind in ["platforms", "genres", "flags"] %}
+        {% set terms = page.taxonomies[kind] | default(value=[]) %}
+        {% if terms %}
+        <div class="game-stat">
+            <span class="mako-label--regular">{{ kind | capitalize }}</span>
+            <div class="game-tags">
+                {% for term in terms %}
+                {% set url = get_taxonomy_url(kind=kind, name=term, lang=page.lang) %}
+                {% if term == "all achievements unlocked" %}
+                <a class="mako-badge mako-badge--yellow" rel="tag" href="{{ url | safe }}"
+                    aria-label="All achievements unlocked" title="All achievements unlocked">MSTR</a>
+                {% elif term == "backseat mode" %}
+                <a class="mako-badge mako-badge--cyan" rel="tag" href="{{ url | safe }}">Backseat Gaming</a>
+                {% else %}
+                <a class="mako-badge" rel="tag" href="{{ url | safe }}">{{ labels::term(name=term) }}</a>
+                {% endif %}
+                {% endfor %}
+            </div>
+        </div>
+        {% endif %}
+        {% endfor %}
 
+        {% if page.extra.blurb %}
+        <figure class="game-quote">
+            <textarea class="mako-textarea" readonly aria-label="Critic quote">{{ page.extra.blurb }}</textarea>
+            {% if page.extra.blurb_author %}
+            <figcaption>— <cite>{{ page.extra.blurb_author }}</cite></figcaption>
+            {% endif %}
+        </figure>
+        {% endif %}
 
-{%- endblock -%}
+    </div>
+</section>
+
+{% if page.extra.additional_content %}
+<section class="mako-window game-addons" aria-labelledby="addons-title">
+    <h2 class="mako-card-title" id="addons-title">Additional Content</h2>
+    <ul class="mako-list">
+        {% for addon in page.extra.additional_content %}
+        <li class="mako-checkbox-label">
+            <span class="mako-checkbox" role="checkbox" aria-readonly="true"
+                aria-checked="{{ addon.completed }}" aria-labelledby="addon-{{ loop.index }}">
+                {% if addon.completed %}<span class="mako-checkbox-indicator"></span>{% endif %}
+            </span>
+            <span id="addon-{{ loop.index }}">{{ addon.name }}</span>
+        </li>
+        {% endfor %}
+    </ul>
+</section>
+{% endif %}
+{% endblock %}
