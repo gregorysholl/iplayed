@@ -6,7 +6,9 @@
 <div class="games-toolbar">
     <h1 class="mako-banner">{{ taxonomy.name | title }}</h1>
     {% if terms %}
-    {% include "partials/layout_switch.html" %}
+    <div class="mako-window">
+        {% include "partials/layout_switch.html" %}
+    </div>
     {% endif %}
 </div>
 

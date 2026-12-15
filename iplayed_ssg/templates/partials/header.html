@@ -1,8 +1,6 @@
-<div class="mako-window">
+<div class="mako-window site-header">
     {% include "partials/logo.html" %}
-</div>
-{% if config.extra.main_menu %}
-<div class="mako-window">
+    {% if config.extra.main_menu %}
     {% include "partials/menu.html" %}
+    {% endif %}
 </div>
-{% endif %}

@@ -14,7 +14,8 @@
             return;
         }
 
-        const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+        const monthNames = ['January', 'February', 'March', 'April', 'May', 'June',
+            'July', 'August', 'September', 'October', 'November', 'December'];
         const els = {
             total: document.getElementById('hoursPlayedDisplay'),
             hoursCell: document.getElementById('hoursCell'),
@@ -124,7 +125,7 @@
                 button.setAttribute('aria-haspopup', 'dialog');
                 button.setAttribute('aria-controls', 'month-detail');
                 button.setAttribute('aria-label', `${month} ${year}: ${count} completion${count === 1 ? '' : 's'}`);
-                button.textContent = month;
+                button.textContent = month.slice(0, 3);
                 if (count) {
                     const badge = document.createElement('span');
                     badge.className = 'mako-badge';

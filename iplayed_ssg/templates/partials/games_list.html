@@ -50,28 +50,24 @@
     {% set backseat = page.extra.backseat_mode | default(value=page.extra.backseat_gaming | default(value=false)) %}
     <article class="mako-window mako-card" data-game-card data-search-text="{{ search_text | lower }}"
         data-rating="{% if ratings %}{{ ratings | first | float | int }}{% endif %}">
-        {% if page.extra.all_achievements_unlocked or page.extra.blurb %}
-        <div class="game-badges">
+        <header class="mako-card-header">
+            <h2 class="mako-card-title"><a href="{{ page.permalink | safe }}">{{ page.title }}</a></h2>
+            {% if backseat %}
+            <span class="mako-badge" role="img" aria-label="Backseat mode" title="Backseat mode">🛋️</span>
+            {% endif %}
             {% if page.extra.blurb %}
             <span class="mako-badge" role="img" aria-label="Blurb available" title="Blurb available">🖋</span>
             {% endif %}
             {% if page.extra.all_achievements_unlocked %}
             <span class="mako-badge mako-badge--yellow" role="img" aria-label="All achievements unlocked" title="All achievements unlocked">MSTR</span>
             {% endif %}
-        </div>
-        {% endif %}
+        </header>
         {% if cover %}
         <a class="game-cover" href="{{ page.permalink | safe }}" tabindex="-1">
             <img src="{{ cover }}" alt="{{ page.title }}" width="264" height="374" loading="lazy" decoding="async">
         </a>
         {% endif %}
         <div class="mako-card-content">
-            <header class="mako-card-header">
-                <h2 class="mako-card-title"><a href="{{ page.permalink | safe }}">{{ page.title }}</a></h2>
-                {% if backseat %}
-                <span class="mako-badge" role="img" aria-label="Backseat mode" title="Backseat mode">🛋️</span>
-                {% endif %}
-            </header>
             {% include "partials/game_stats.html" %}
         </div>
     </article>

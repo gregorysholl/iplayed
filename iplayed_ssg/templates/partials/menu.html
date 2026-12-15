@@ -1,5 +1,14 @@
 <nav aria-label="Main">
-    <div class="mako-button-group">
+    {% for mobile in [false, true] %}
+    {% if mobile %}
+    <div class="mako-navmenu">
+        <button type="button" class="mako-navmenu-trigger" popovertarget="nav-menu"
+            aria-controls="nav-menu" aria-expanded="false">Locations <span aria-hidden="true">▾</span></button>
+        <div class="mako-window mako-navmenu-panel" id="nav-menu" popover>
+    {% else %}
+    <div class="mako-tabs">
+        <div class="mako-tabs-list">
+    {% endif %}
         {% for item in config.extra.main_menu %}
             {% if item.url is starting_with("http") %}
                 {% set url = item.url %}
@@ -7,9 +16,13 @@
                 {% set trailing_slash = item.trailing_slash | default(value=true) %}
                 {% set url = get_url(path=item.url, trailing_slash=trailing_slash) %}
             {% endif %}
-            <a class="mako-button mako-button--sm" href="{{ url | safe }}"
-                {% if current_url and current_url == url %}aria-current="page"{% endif %}
+            <a class="{% if mobile %}mako-navmenu-link{% else %}mako-tabs-tab{% endif %}" href="{{ url | safe }}"
+                {% if current_url and current_url == url %}aria-current="page" data-selected
+                {% elif current_url and item.url and current_url is starting_with(url) %}aria-current="location" data-selected{% endif %}
                 {% if item.new_tab %}target="_blank" rel="noopener"{% endif %}>{{ item.name }}</a>
         {% endfor %}
+        </div>
     </div>
+    {% endfor %}
 </nav>
+<script src="{{ assets::asset_url(path="js/auto-close-popover-on-resize.js", cachebust=true) }}" defer></script>
