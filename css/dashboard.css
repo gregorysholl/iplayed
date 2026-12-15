@@ -126,6 +126,11 @@
     gap: 6px;
 }
 
+#month-games {
+    /* Leave room for the hand inside the drawer's scrollable area. */
+    padding-inline-start: 38px;
+}
+
 #month-games .mako-list-item {
     padding-block: 4px;
 }

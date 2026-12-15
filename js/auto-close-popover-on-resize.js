@@ -1,5 +1,5 @@
-const menu = document.querySelector("[popover]");
-const menuButton = document.querySelector("[popovertarget]");
+const menu = document.getElementById("nav-menu");
+const menuButton = document.querySelector('[popovertarget="nav-menu"]');
 const query = matchMedia("(min-width: 684px)");
 
 // The Popover API does not update ARIA state by itself, so keep the
@@ -10,11 +10,12 @@ const query = matchMedia("(min-width: 684px)");
 if (menu && menuButton) {
     menu.addEventListener("toggle", (event) => {
         menuButton.setAttribute("aria-expanded", event.newState === "open" ? "true" : "false");
+        menuButton.toggleAttribute("data-open", event.newState === "open");
     });
 }
 
 query.addEventListener("change", (event) => {
-    if (event.matches && menu.checkVisibility()) {
+    if (event.matches && menu?.checkVisibility()) {
         menu.hidePopover();
     }
 })
