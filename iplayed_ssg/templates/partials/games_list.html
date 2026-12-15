@@ -52,14 +52,18 @@
         data-rating="{% if ratings %}{{ ratings | first | float | int }}{% endif %}">
         <header class="mako-card-header">
             <h2 class="mako-card-title"><a href="{{ page.permalink | safe }}">{{ page.title }}</a></h2>
-            {% if backseat %}
-            <span class="mako-badge" role="img" aria-label="Backseat mode" title="Backseat mode">🛋️</span>
-            {% endif %}
-            {% if page.extra.blurb %}
-            <span class="mako-badge" role="img" aria-label="Blurb available" title="Blurb available">🖋</span>
-            {% endif %}
-            {% if page.extra.all_achievements_unlocked %}
-            <span class="mako-badge mako-badge--yellow" role="img" aria-label="All achievements unlocked" title="All achievements unlocked">MSTR</span>
+            {% if backseat or page.extra.blurb or page.extra.all_achievements_unlocked %}
+            <div class="game-badges">
+                {% if backseat %}
+                <span class="mako-badge" role="img" aria-label="Backseat mode" title="Backseat mode">🛋️</span>
+                {% endif %}
+                {% if page.extra.blurb %}
+                <span class="mako-badge" role="img" aria-label="Blurb available" title="Blurb available">🖋</span>
+                {% endif %}
+                {% if page.extra.all_achievements_unlocked %}
+                <span class="mako-badge mako-badge--yellow" role="img" aria-label="All achievements unlocked" title="All achievements unlocked">MSTR</span>
+                {% endif %}
+            </div>
             {% endif %}
         </header>
         {% if cover %}
@@ -82,7 +86,7 @@
         {% endfor %}
     </ul>
 </noscript>
-<script src="{{ assets::asset_url(path="js/games-search.js", cachebust=true) }}" defer></script>
 {% else %}
 </div>
 {% endif %}
+<script src="{{ assets::asset_url(path="js/games-search.js", cachebust=true) }}" defer></script>

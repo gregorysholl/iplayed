@@ -13,6 +13,27 @@
         var store = document.querySelector('template[data-games-list-store]');
         var pagination = document.querySelector('[data-games-pagination]');
 
+        // Static lists keep their rows; search and pagination replace them.
+        var ratingObserver;
+        if (listing && typeof IntersectionObserver !== 'undefined') {
+            ratingObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    entry.target.toggleAttribute('data-rating-paused', !entry.isIntersecting);
+                });
+            });
+            observeRatings();
+        }
+
+        function observeRatings() {
+            if (!ratingObserver) return;
+            ratingObserver.disconnect();
+            listing.querySelectorAll('.mako-limit-text').forEach(function (score) {
+                var row = score.parentElement;
+                row.setAttribute('data-rating-paused', '');
+                ratingObserver.observe(row);
+            });
+        }
+
         if (!input || !status) {
             return;
         }
@@ -197,6 +218,7 @@
                 clone.hidden = false;
                 listing.appendChild(clone);
             });
+            observeRatings();
             renderPagination(totalPages);
         }
 
