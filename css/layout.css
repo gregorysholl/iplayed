@@ -291,17 +291,25 @@ main h1.mako-banner {
 }
 
 [data-game-card] .mako-card-header {
-    flex-wrap: wrap;
     align-items: flex-start;
-    justify-content: flex-end;
     gap: 0.5rem;
-    overflow-wrap: anywhere;
 }
 
 [data-game-card] .mako-card-title {
-    margin-inline-end: auto;
+    min-width: 0;
+    overflow-wrap: anywhere;
     color: #fff;
     font-size: clamp(1.1em, 0.9em + 1vw, 1.5em);
+}
+
+.game-badges {
+    display: flex;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    min-width: min-content;
+    max-width: 45%;
 }
 
 [data-game-card] a {
@@ -370,6 +378,11 @@ main h1.mako-banner {
 
 .game-stat .mako-chart-fill--limit {
     height: 100%;
+}
+
+[data-rating-paused] .mako-chart-fill--limit[data-full],
+[data-rating-paused] .mako-limit-text > span {
+    animation-play-state: paused;
 }
 
 [data-rating="1"] .mako-chart-fill--limit { width: 10%; }
