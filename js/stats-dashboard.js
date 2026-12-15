@@ -21,11 +21,11 @@
             gamesMonthsCell: document.getElementById('gamesMonthsCell'),
             avgPerMonthCell: document.getElementById('avgPerMonthCell'),
             rangeEl: document.getElementById('hoursPlayedRange'),
-            tabs: document.getElementById('year-tabs'),
+            yearControls: document.getElementById('year-controls'),
             heatmap: document.getElementById('monthly-heatmap'),
             monthDetail: document.getElementById('month-detail'),
-            platformCanvas: document.getElementById('platformHistogram'),
-            ratingCanvas: document.getElementById('ratingHistogram'),
+            platformPlot: document.getElementById('platformHistogram'),
+            ratingPlot: document.getElementById('ratingHistogram'),
             genreCanvas: document.getElementById('genreComparison'),
             topList: document.getElementById('topGamesByGenre'),
             recentList: document.getElementById('recentCompletions')
@@ -48,126 +48,6 @@
 
         let themeColors = readThemeColors();
 
-        // Color helper: parse common color formats and mix two colors.
-        function parseColorString(col) {
-            if (!col) return { r: 0, g: 0, b: 0 };
-            const s = col.trim();
-            if (s.startsWith('#')) {
-                let hex = s.slice(1);
-                if (hex.length === 3) {
-                    hex = hex.split('').map((c) => c + c).join('');
-                }
-                const intVal = parseInt(hex, 16);
-                return { r: (intVal >> 16) & 255, g: (intVal >> 8) & 255, b: intVal & 255 };
-            }
-            const rgbMatch = s.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)/i);
-            if (rgbMatch) {
-                return { r: Number(rgbMatch[1]), g: Number(rgbMatch[2]), b: Number(rgbMatch[3]) };
-            }
-            // Fallback: use computed style to resolve named colors
-            try {
-                const el = document.createElement('div');
-                el.style.color = s;
-                document.body.appendChild(el);
-                const resolved = getComputedStyle(el).color;
-                document.body.removeChild(el);
-                const fallbackMatch = resolved.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)/i);
-                if (fallbackMatch) {
-                    return { r: Number(fallbackMatch[1]), g: Number(fallbackMatch[2]), b: Number(fallbackMatch[3]) };
-                }
-            } catch (e) {
-                // ignore
-            }
-            return { r: 0, g: 0, b: 0 };
-        }
-
-        function mixColors(colorA, colorB, t) {
-            const a = parseColorString(colorA);
-            const b = parseColorString(colorB);
-            const clamp = (v) => Math.max(0, Math.min(255, Math.round(v)));
-            const r = clamp(a.r * (1 - t) + b.r * t);
-            const g = clamp(a.g * (1 - t) + b.g * t);
-            const bl = clamp(a.b * (1 - t) + b.b * t);
-            return `rgb(${r}, ${g}, ${bl})`;
-        }
-
-        // WCAG 2.x relative luminance and contrast ratio
-        // (https://www.w3.org/TR/WCAG21/#dfn-relative-luminance,
-        //  https://www.w3.org/TR/WCAG21/#dfn-contrast-ratio).
-        function channelLuminance(value) {
-            const s = value / 255;
-            return s <= 0.03928 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
-        }
-
-        function relativeLuminance(color) {
-            return 0.2126 * channelLuminance(color.r)
-                + 0.7152 * channelLuminance(color.g)
-                + 0.0722 * channelLuminance(color.b);
-        }
-
-        function contrastRatio(luminanceA, luminanceB) {
-            const lighter = Math.max(luminanceA, luminanceB);
-            const darker = Math.min(luminanceA, luminanceB);
-            return (lighter + 0.05) / (darker + 0.05);
-        }
-
-        // Alpha-composite `top` over `bottom` in sRGB, the way the browser
-        // paints `color-mix(in srgb, ...)` results that still have alpha.
-        function compositeOver(top, bottom, alpha) {
-            const clamp = (v) => Math.max(0, Math.min(255, Math.round(v)));
-            return {
-                r: clamp(top.r * alpha + bottom.r * (1 - alpha)),
-                g: clamp(top.g * alpha + bottom.g * (1 - alpha)),
-                b: clamp(top.b * alpha + bottom.b * (1 - alpha))
-            };
-        }
-
-        // WCAG AA requires >= 4.5:1 for normal text. A heatmap cell paints
-        // var(--accent-color) at a per-cell alpha (--stats-heat-alpha) over
-        // the .stats-card backdrop, so no single text color contrasts
-        // everywhere: the foreground is picked per cell from the theme colors
-        // based on the blended background's luminance (light text below the
-        // threshold, dark text above it). sass/css/_stats.scss maps the
-        // resulting [data-heat-fg] value to the matching color.
-        const WCAG_AA_CONTRAST = 4.5;
-        // Small margin on top of 4.5:1 so 8-bit color rounding can never dip below AA.
-        const HEATMAP_FG_MIN_RATIO = WCAG_AA_CONTRAST + 0.1;
-        // .stats-card background: color-mix(in srgb, var(--background-color) 75%, #050505)
-        const STATS_CARD_BACKDROP = { color: { r: 5, g: 5, b: 5 }, mix: 0.75 };
-
-        function heatmapBackdrop() {
-            return compositeOver(parseColorString(themeColors.background), STATS_CARD_BACKDROP.color, STATS_CARD_BACKDROP.mix);
-        }
-
-        function pickHeatmapForeground(alpha) {
-            const cellBackground = compositeOver(parseColorString(themeColors.accent), heatmapBackdrop(), alpha);
-            const cellLuminance = relativeLuminance(cellBackground);
-            const themeCandidates = [
-                { fg: 'text', ratio: contrastRatio(cellLuminance, relativeLuminance(parseColorString(themeColors.text))) },
-                { fg: 'bg', ratio: contrastRatio(cellLuminance, relativeLuminance(parseColorString(themeColors.background))) }
-            ].sort((a, b) => b.ratio - a.ratio);
-            if (themeCandidates[0].ratio >= HEATMAP_FG_MIN_RATIO) {
-                return themeCandidates[0].fg;
-            }
-            // Neither theme color reaches AA on this background; of pure white
-            // and pure black at least one always does (>= ~4.58:1 on any color).
-            return contrastRatio(cellLuminance, 1) >= contrastRatio(cellLuminance, 0) ? 'white' : 'black';
-        }
-
-        function refreshHeatmapCellForegrounds() {
-            if (!els.heatmap) {
-                return;
-            }
-            Array.from(els.heatmap.children).forEach((cell) => {
-                if (!(cell instanceof HTMLElement)) {
-                    return;
-                }
-                const alphaPercent = parseFloat(cell.style.getPropertyValue('--stats-heat-alpha'));
-                const alpha = Number.isFinite(alphaPercent) ? alphaPercent / 100 : 0.15;
-                cell.dataset.heatFg = pickHeatmapForeground(alpha);
-            });
-        }
-
         if (typeof Chart !== 'undefined') {
             Chart.defaults.color = themeColors.text;
             Chart.defaults.font.family = '"Fira Code", Monaco, Consolas, "Ubuntu Mono", monospace';
@@ -179,35 +59,7 @@
 
         const numberFormatter = new Intl.NumberFormat('en-US', { maximumFractionDigits: 1 });
         const avgFormatter = new Intl.NumberFormat('en-US', { maximumFractionDigits: 2 });
-        const heatmapStripeConfig = {
-            stripeCount: 5,
-            filledSymbol: '|',
-            emptySymbol: '.'
-        };
-
         const formatHours = (value) => `${numberFormatter.format(value)} h`;
-
-        function buildCompletionStripes(count, maxCount) {
-            const normalizedMax = Math.max(1, maxCount);
-            const filledStripes = count
-                ? Math.min(
-                    heatmapStripeConfig.stripeCount,
-                    Math.max(1, Math.ceil((count / normalizedMax) * heatmapStripeConfig.stripeCount))
-                )
-                : 0;
-
-            return Array.from({ length: heatmapStripeConfig.stripeCount }, (_, index) => {
-                const isFilled = index < filledStripes;
-                const stripe = document.createElement('span');
-                stripe.className = isFilled
-                    ? 'stats-heatmap__stripe stats-heatmap__stripe--filled'
-                    : 'stats-heatmap__stripe';
-                stripe.textContent = isFilled
-                    ? heatmapStripeConfig.filledSymbol
-                    : heatmapStripeConfig.emptySymbol;
-                return stripe;
-            });
-        }
 
         function updateTotals(totalHours, totalGames, monthsCovered, avgGamesPerMonth, periodLabel) {
             if (!els.hoursCell || !els.gamesMonthsCell || !els.avgPerMonthCell || !els.rangeEl) return;
@@ -237,232 +89,179 @@
             }
         }
 
-        function updateMonthDetail(year, monthIndex, games) {
-            if (!els.monthDetail) {
-                return;
+        function initDrawer(drawer) {
+            async function dismiss() {
+                if (!drawer.open || drawer.classList.contains('is-closing')) return;
+                drawer.classList.add('is-closing');
+                // Keep the dialog in the top layer until its slide-out finishes.
+                await Promise.allSettled(drawer.getAnimations().map(animation => animation.finished));
+                drawer.close();
+                drawer.classList.remove('is-closing');
             }
-            els.monthDetail.replaceChildren();
-            const heading = document.createElement('strong');
-            heading.textContent = `${monthNames[monthIndex]} ${year}`;
-            if (!games.length) {
-                els.monthDetail.append(heading, document.createTextNode(': no completions logged.'));
-                return;
-            }
-            const list = document.createElement('ul');
-            list.className = 'stats-mini-list';
-            games.forEach((game) => {
-                const item = document.createElement('li');
-                item.textContent = game.name;
-                list.appendChild(item);
+
+            drawer.addEventListener('cancel', event => {
+                event.preventDefault();
+                dismiss();
             });
-            els.monthDetail.append(heading, list);
+            drawer.addEventListener('click', event => {
+                if (event.target !== drawer) return;
+                const bounds = drawer.getBoundingClientRect();
+                if (event.clientX < bounds.left || event.clientX > bounds.right ||
+                    event.clientY < bounds.top || event.clientY > bounds.bottom) {
+                    dismiss();
+                }
+            });
         }
 
-        function renderHeatmap(year, months) {
-            if (!els.heatmap) {
-                return;
-            }
+        function renderMonths(year, months) {
             els.heatmap.replaceChildren();
-            const monthIndexes = Array.from({ length: 12 }, (_, index) => index);
-            const maxCount = Math.max(1, ...monthIndexes.map((idx) => (months[idx] || []).length));
-            let activeCell = null;
-
-            monthIndexes.forEach((index) => {
+            monthNames.forEach((month, index) => {
                 const games = months[index] || [];
-                const value = games.length;
-                const cell = document.createElement('button');
-                cell.type = 'button';
-                cell.className = 'stats-heatmap__cell';
-                cell.dataset.count = value;
-
-                const monthEl = document.createElement('span');
-                monthEl.className = 'stats-heatmap__month';
-                monthEl.textContent = monthNames[index];
-
-                const stripesEl = document.createElement('span');
-                stripesEl.className = 'stats-heatmap__stripes';
-                stripesEl.setAttribute('aria-hidden', 'true');
-                buildCompletionStripes(value, maxCount).forEach((stripe) => stripesEl.appendChild(stripe));
-
-                const srOnlyEl = document.createElement('span');
-                srOnlyEl.className = 'sr-only';
-                srOnlyEl.textContent = `${value} completion${value === 1 ? '' : 's'}`;
-
-                const valueEl = document.createElement('span');
-                valueEl.className = 'stats-heatmap__value';
-                valueEl.append(stripesEl, srOnlyEl);
-
-                cell.append(monthEl, valueEl);
-                const alpha = 0.08 + (value / maxCount) * 0.92;
-                cell.style.setProperty('--stats-heat-alpha', `${(alpha * 100).toFixed(0)}%`);
-                cell.dataset.heatFg = pickHeatmapForeground(alpha);
-
-                // Improve contrast for low-count months by interpolating the
-                // month label color from a light gray up to the theme text color
-                // based on the completion ratio.
-                try {
-                    // Use a distinct darker gray for months with zero completions
-                    const zeroLabelColor = '#9e9e9e';
-                    // Slightly lighter endpoint to improve contrast on near-empty months
-                    const lowLabelColor = '#f1f1f1';
-                    // Use a gentle ease curve so very small ratios stay close to light
-                    const rawRatio = Math.max(0, Math.min(1, maxCount ? value / maxCount : 0));
-                    const curveExponent = 0.65; // <1 biases towards lighter labels for small values
-                    const ratio = Math.pow(rawRatio, curveExponent);
-                    const mixed = mixColors(lowLabelColor, themeColors.text || '#000000', ratio);
-                    monthEl.style.color = value === 0 ? zeroLabelColor : mixed;
-                } catch (e) {
-                    // If anything goes wrong, leave color as-is.
-                }
-
-                cell.addEventListener('click', () => {
-                    if (activeCell) {
-                        activeCell.classList.remove('is-active');
-                    }
-                    cell.classList.add('is-active');
-                    activeCell = cell;
-                    updateMonthDetail(year, index, games);
-                });
-                els.heatmap.appendChild(cell);
-            });
-
-            const defaultIndex = monthIndexes.find((idx) => (months[idx] || []).length) ?? monthIndexes[monthIndexes.length - 1];
-            const defaultCell = els.heatmap.children[defaultIndex];
-            if (defaultCell instanceof HTMLElement) {
-                defaultCell.classList.add('is-active');
-                activeCell = defaultCell;
-            }
-            updateMonthDetail(year, defaultIndex, months[defaultIndex] || []);
-        }
-
-        function renderYearTabs(gamesByYearMonth) {
-            if (!els.tabs) {
-                return;
-            }
-            els.tabs.replaceChildren();
-            const years = Object.keys(gamesByYearMonth).sort();
-            if (!years.length) {
-                if (els.monthDetail) {
-                    els.monthDetail.textContent = 'No completion data available yet.';
-                }
-                return;
-            }
-
-            const latestYear = years[years.length - 1];
-            years.forEach((year) => {
+                const count = games.length;
                 const button = document.createElement('button');
                 button.type = 'button';
-                button.className = 'stats-tab mako-tabs-tab';
-                button.textContent = year;
-                button.setAttribute('role', 'tab');
-                button.setAttribute('aria-selected', year === latestYear ? 'true' : 'false');
-                if (year === latestYear) {
-                    button.setAttribute('data-selected', '');
+                button.className = 'mako-button mako-button--sm';
+                button.setAttribute('aria-haspopup', 'dialog');
+                button.setAttribute('aria-controls', 'month-detail');
+                button.setAttribute('aria-label', `${month} ${year}: ${count} completion${count === 1 ? '' : 's'}`);
+                button.textContent = month;
+                if (count) {
+                    const badge = document.createElement('span');
+                    badge.className = 'mako-badge';
+                    if (count >= 6) badge.classList.add('mako-badge--yellow');
+                    else if (count >= 3) badge.classList.add('mako-badge--cyan');
+                    badge.textContent = count;
+                    button.appendChild(badge);
                 }
                 button.addEventListener('click', () => {
-                    [...els.tabs.children].forEach((tab) => {
-                        tab.setAttribute('aria-selected', 'false');
-                        tab.removeAttribute('data-selected');
-                    });
-                    button.setAttribute('aria-selected', 'true');
-                    button.setAttribute('data-selected', '');
-                    renderHeatmap(year, gamesByYearMonth[year]);
+                    document.getElementById('month-title').textContent = `${month} ${year}`;
+                    renderCompletions(document.getElementById('month-games'), games, 'No completions this month.');
+                    els.monthDetail.showModal();
+                    els.monthDetail.scrollTop = 0;
                 });
-                els.tabs.appendChild(button);
+                els.heatmap.appendChild(button);
             });
+        }
 
-            renderHeatmap(latestYear, gamesByYearMonth[latestYear]);
+        function initYearControls(gamesByYearMonth) {
+            if (!els.yearControls || !els.heatmap) return;
+            const years = Object.keys(gamesByYearMonth).sort();
+            if (!years.length) {
+                els.heatmap.textContent = 'No completion data available yet.';
+                return;
+            }
+            initDrawer(els.monthDetail);
+            const previous = document.getElementById('previous-year');
+            const next = document.getElementById('next-year');
+            const label = document.getElementById('completion-year');
+            let index = years.length - 1;
+            function displayYear() {
+                const year = years[index];
+                label.textContent = year;
+                previous.disabled = index === 0;
+                next.disabled = index === years.length - 1;
+                renderMonths(year, gamesByYearMonth[year]);
+            }
+            previous.addEventListener('click', () => {
+                index--;
+                displayYear();
+            });
+            next.addEventListener('click', () => {
+                index++;
+                displayYear();
+            });
+            els.yearControls.hidden = false;
+            displayYear();
         }
 
         function renderPlatformHistogram(platformCounts) {
-            if (!els.platformCanvas || typeof Chart === 'undefined') {
-                return;
-            }
+            if (!els.platformPlot) return;
             const entries = Object.entries(platformCounts).sort((a, b) => {
                 const diff = b[1] - a[1];
                 return diff !== 0 ? diff : a[0].localeCompare(b[0]);
             });
             if (!entries.length) {
-                els.platformCanvas.replaceWith(createEmptyState('platform data'));
+                els.platformPlot.replaceChildren(createEmptyState('platform data'));
                 return;
             }
-            const labels = entries.map(([platform]) => platform);
-            const data = entries.map(([, count]) => count);
+            const names = new Map([
+                ['PlayStation', 'PS1'],
+                ['Nintendo Switch', 'Switch'], ['Nintendo Switch 2', 'Switch 2'],
+                ['Nintendo 64', 'N64'], ['Super Famicom', 'SFC'],
+                ['Game Boy', 'GB'], ['Game Boy Advance', 'GBA'], ['Game Boy Color', 'GBC'],
+                ['Xbox Series X|S', 'XSX|S'], ['Web browser', 'Web']
+            ]);
+            renderBars(els.platformPlot, entries, 'hp', platform =>
+                names.get(platform) || platform.replace(/^PlayStation (\d+)$/, 'PS$1'));
+        }
 
-            charts.platform = new Chart(els.platformCanvas, {
-                type: 'bar',
-                data: {
-                    labels,
-                    datasets: [{
-                        label: 'Completions',
-                        data,
-                        backgroundColor: themeColors.accentSoft,
-                        borderColor: themeColors.accent,
-                        borderWidth: 1.5,
-                        borderRadius: 4
-                    }]
-                },
-                options: {
-                    responsive: true,
-                    plugins: {
-                        legend: { display: false }
-                    },
-                    scales: {
-                        x: {
-                            ticks: { color: themeColors.text },
-                            grid: { color: themeColors.grid, drawBorder: false }
-                        },
-                        y: {
-                            beginAtZero: true,
-                            ticks: { color: themeColors.text },
-                            grid: { color: themeColors.grid, drawBorder: false }
-                        }
+        function enableDragScroll(plot) {
+            const updateCursor = () => plot.toggleAttribute('data-scrollable', plot.scrollWidth > plot.clientWidth);
+            updateCursor();
+            if (typeof ResizeObserver !== 'undefined') {
+                new ResizeObserver(updateCursor).observe(plot);
+            }
+
+            plot.addEventListener('pointerdown', event => {
+                if (event.pointerType !== 'mouse' || event.button !== 0 || plot.scrollWidth <= plot.clientWidth) return;
+                const startX = event.clientX;
+                const startScroll = plot.scrollLeft;
+                plot.setPointerCapture(event.pointerId);
+
+                function drag(move) {
+                    if (move.pointerId === event.pointerId) {
+                        plot.scrollLeft = startScroll + startX - move.clientX;
                     }
                 }
+
+                plot.addEventListener('pointermove', drag);
+                plot.addEventListener('lostpointercapture', () => {
+                    plot.removeEventListener('pointermove', drag);
+                }, { once: true });
             });
         }
 
-        function renderRatingHistogram(ratingCounts) {
-            if (!els.ratingCanvas || typeof Chart === 'undefined') {
-                return;
-            }
-            const labels = ['10', '9', '8', '7', '6', '5', '4', '3', '2', '1', '0', 'Unrated'];
-            const data = labels.map((label) => ratingCounts[label] || 0);
-            const total = data.reduce((sum, val) => sum + val, 0);
-            if (total === 0) {
-                els.ratingCanvas.replaceWith(createEmptyState('ratings'));
-                return;
-            }
+        function renderBars(plot, entries, fill, formatLabel = name => name) {
+            const area = plot.querySelector('.mako-chart-area');
+            const axis = plot.querySelector('.mako-chart-xaxis');
+            const maximum = Math.max(...entries.map(([, count]) => count));
+            entries.forEach(([name, count]) => {
+                const column = document.createElement('div');
+                column.className = 'mako-chart-col';
+                column.setAttribute('role', 'listitem');
+                column.title = `${name}: ${count}`;
+                column.setAttribute('aria-label', column.title);
 
-            charts.rating = new Chart(els.ratingCanvas, {
-                type: 'bar',
-                data: {
-                    labels,
-                    datasets: [{
-                        label: 'Games',
-                        data,
-                        backgroundColor: themeColors.accentSoft,
-                        borderColor: themeColors.accent,
-                        borderWidth: 1.5,
-                        borderRadius: 4
-                    }]
-                },
-                options: {
-                    responsive: true,
-                    plugins: { legend: { display: false } },
-                    scales: {
-                        x: {
-                            ticks: { color: themeColors.text },
-                            grid: { color: themeColors.grid, drawBorder: false }
-                        },
-                        y: {
-                            beginAtZero: true,
-                            ticks: { color: themeColors.text },
-                            grid: { color: themeColors.grid, drawBorder: false }
-                        }
-                    }
+                const value = document.createElement('span');
+                value.className = 'mako-chart-value';
+                value.textContent = count;
+                column.appendChild(value);
+                if (count) {
+                    const bar = document.createElement('span');
+                    bar.className = `mako-chart-bar mako-chart-fill--${fill}`;
+                    bar.style.height = `${85 * count / maximum}%`;
+                    column.appendChild(bar);
                 }
+                area.appendChild(column);
+
+                const label = document.createElement('span');
+                label.className = 'mako-chart-label';
+                label.textContent = formatLabel(name);
+                label.title = name;
+                axis.appendChild(label);
             });
+            enableDragScroll(plot);
+        }
+
+        function renderRatingHistogram(ratingCounts) {
+            if (!els.ratingPlot) return;
+            const labels = ['10', '9', '8', '7', '6', '5', '4', '3', '2', '1', '0', 'Unrated'];
+            const entries = labels.map(label => [label, ratingCounts[label] || 0]);
+            if (!entries.some(([, count]) => count)) {
+                els.ratingPlot.replaceChildren(createEmptyState('ratings'));
+                return;
+            }
+            renderBars(els.ratingPlot, entries, 'mp');
         }
 
         function renderGenreComparison(genreCounts, genreHours) {
@@ -599,55 +398,59 @@
             });
         }
 
-        function renderRecentCompletions(entries) {
-            if (!els.recentList) {
+        function renderCompletions(list, entries, emptyMessage, { showDate = false } = {}) {
+            if (!list) {
                 return;
             }
-            els.recentList.replaceChildren();
+            list.replaceChildren();
             if (!entries.length) {
-                els.recentList.appendChild(createEmptyMessage('No recent completions logged.'));
+                const item = document.createElement('li');
+                item.appendChild(createEmptyMessage(emptyMessage));
+                list.appendChild(item);
                 return;
             }
 
             entries.forEach((entry) => {
-                const row = document.createElement('div');
-                row.className = 'stats-list__item stats-list__item--recent';
+                const row = document.createElement('li');
+                row.className = 'mako-list-item';
 
-                const coverEl = document.createElement('span');
-                coverEl.className = 'stats-list__cover';
+                const coverEl = document.createElement(entry.cover && entry.permalink ? 'a' : 'span');
+                if (entry.cover && entry.permalink) {
+                    coverEl.href = entry.permalink;
+                    coverEl.tabIndex = -1;
+                }
+                coverEl.className = 'stats-list__cover mako-avatar mako-avatar--sm';
                 if (entry.cover) {
                     const img = document.createElement('img');
+                    img.className = 'mako-avatar-image';
                     img.src = entry.cover;
                     img.alt = `Cover art for ${entry.name}`;
                     img.loading = 'lazy';
                     img.decoding = 'async';
                     coverEl.appendChild(img);
                 } else {
-                    coverEl.classList.add('stats-list__cover--placeholder');
+                    coverEl.classList.add('stats-list__cover--placeholder', 'mako-avatar-fallback');
                     coverEl.textContent = (entry.name || '?').charAt(0).toUpperCase();
                     coverEl.setAttribute('aria-hidden', 'true');
                 }
 
-                const dateEl = document.createElement('span');
-                dateEl.className = 'stats-list__date';
-                dateEl.textContent = entry.displayDate;
-
-                const gameEl = document.createElement('strong');
-                gameEl.className = 'stats-list__game';
-                const link = document.createElement('a');
-                if (entry.permalink) {
-                    link.href = entry.permalink;
-                } else {
-                    link.setAttribute('aria-disabled', 'true');
-                    link.href = 'javascript:void(0)';
+                row.append(coverEl, createGameLink(entry));
+                if (showDate) {
+                    const dateEl = document.createElement('time');
+                    dateEl.dateTime = entry.completedAt.toISOString();
+                    dateEl.textContent = entry.displayDate;
+                    row.appendChild(dateEl);
                 }
-                link.textContent = entry.name;
-                link.className = 'stats-list__game-link';
-                gameEl.appendChild(link);
-
-                row.append(coverEl, gameEl, dateEl);
-                els.recentList.appendChild(row);
+                list.appendChild(row);
             });
+        }
+
+        function createGameLink({ name, permalink }) {
+            const game = document.createElement(permalink ? 'a' : 'span');
+            if (permalink) game.href = permalink;
+            game.textContent = name;
+            game.className = 'stats-list__game-link';
+            return game;
         }
 
         function renderTopGames(topGamesByGenre) {
@@ -660,36 +463,20 @@
                 return diff !== 0 ? diff : genreA.localeCompare(genreB);
             });
             if (!entries.length) {
-                els.topList.appendChild(createEmptyMessage('No genre data yet.'));
+                const cell = els.topList.insertRow().insertCell();
+                cell.colSpan = 3;
+                cell.appendChild(createEmptyMessage('No genre data yet.'));
                 return;
             }
             entries.forEach(([genre, info]) => {
-                const row = document.createElement('div');
-                row.className = 'stats-list__item';
-
-                const genreEl = document.createElement('span');
+                const row = els.topList.insertRow();
+                const genreEl = row.insertCell();
                 genreEl.className = 'stats-list__genre';
                 genreEl.textContent = genre;
-
-                const gameEl = document.createElement('strong');
-                gameEl.className = 'stats-list__game';
-                const link = document.createElement('a');
-                link.className = 'stats-list__game-link';
-                if (info.permalink) {
-                    link.href = info.permalink;
-                } else {
-                    link.setAttribute('aria-disabled', 'true');
-                    link.href = 'javascript:void(0)';
-                }
-                link.textContent = info.name;
-                gameEl.appendChild(link);
-
-                const hoursEl = document.createElement('span');
-                hoursEl.className = 'stats-list__hours';
-                hoursEl.textContent = `${numberFormatter.format(info.hours)} h`;
-
-                row.append(genreEl, gameEl, hoursEl);
-                els.topList.appendChild(row);
+                row.insertCell().appendChild(createGameLink(info));
+                const hoursEl = row.insertCell();
+                hoursEl.className = 'stats-list__hours mako-table-num';
+                hoursEl.textContent = formatHours(info.hours);
             });
         }
 
@@ -734,8 +521,6 @@
                     if (Number.isNaN(date.getTime())) {
                         return;
                     }
-                    const year = date.getFullYear();
-                    const month = date.getMonth();
                     const hoursPlayed = Number(completionInfo.hours_played) || 0;
                     const gameName = gameInfo.name || 'Unknown game';
 
@@ -743,21 +528,22 @@
                     if (!earliestDate || date < earliestDate) earliestDate = date;
                     if (!latestDate || date > latestDate) latestDate = date;
 
-                    gamesByYearMonth[year] = gamesByYearMonth[year] || {};
-                    gamesByYearMonth[year][month] = gamesByYearMonth[year][month] || [];
-                    gamesByYearMonth[year][month].push({ name: gameName, hours: hoursPlayed });
                     const gamePermalink = gameInfo.slug ? `${gamesBaseUrl}${gameInfo.slug}/` : null;
-                    recentCompletions.push({
+                    const game = {
                         name: gameName,
                         slug: gameInfo.slug,
                         completedAt: date,
                         cover: gameInfo.cover?.url || null,
                         displayDate: date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }),
                         permalink: gamePermalink
-                    });
+                    };
+                    recentCompletions.push(game);
 
                     (completionInfo.played_platforms || []).forEach((platform) => {
-                        const name = platform?.name || 'Unknown platform';
+                        const name = platform?.name
+                            ?.replace(/^pc \(microsoft windows\)$/i, 'PC')
+                            .replace(/^super nintendo entertainment system$/i, 'SNES')
+                            .replace(/^nintendo entertainment system$/i, 'NES') || 'Unknown platform';
                         platformCounts[name] = (platformCounts[name] || 0) + 1;
                     });
 
@@ -782,10 +568,15 @@
                     totalHours += hoursPlayed;
                 });
 
-                const latestFive = recentCompletions
-                    .filter((item) => item.completedAt instanceof Date && !Number.isNaN(item.completedAt.getTime()))
-                    .sort((a, b) => b.completedAt - a.completedAt)
-                    .slice(0, 5);
+                recentCompletions.sort((a, b) => b.completedAt - a.completedAt);
+                for (const game of recentCompletions) {
+                    const year = game.completedAt.getFullYear();
+                    const month = game.completedAt.getMonth();
+                    gamesByYearMonth[year] ??= {};
+                    gamesByYearMonth[year][month] ??= [];
+                    gamesByYearMonth[year][month].push(game);
+                }
+                const latestFive = recentCompletions.slice(0, 5);
 
                 // Compute months covered (inclusive)
                 let monthsCovered = 0;
@@ -798,17 +589,17 @@
                 }
                 const avgGamesPerMonth = monthsCovered > 0 ? (completions.length / monthsCovered) : 0;
 
-                renderRecentCompletions(latestFive);
+                renderCompletions(els.recentList, latestFive, 'No recent completions logged.', { showDate: true });
                 updateTotals(totalHours, completions.length, monthsCovered, avgGamesPerMonth, periodLabel);
-                renderYearTabs(gamesByYearMonth);
+                initYearControls(gamesByYearMonth);
                 renderPlatformHistogram(platformCounts);
                 renderRatingHistogram(ratingCounts);
                 renderGenreComparison(genreCounts, genreHoursCounts);
                 renderTopGames(topGamesByGenre);
             } catch (error) {
                 console.error(error);
-                if (els.monthDetail) {
-                    els.monthDetail.textContent = 'Unable to load statistics right now.';
+                if (els.heatmap) {
+                    els.heatmap.textContent = 'Unable to load statistics right now.';
                 }
                 if (els.total && els.rangeEl) {
                     els.total.textContent = '';
@@ -817,9 +608,6 @@
             }
         }
 
-        // The site ships a single always-dark theme (no runtime switching),
-        // so the heatmap cell foregrounds are picked once from the :root
-        // palette at load time.
         loadStats();
     }
 

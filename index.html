@@ -8,22 +8,20 @@
 <script src="&#x2F;iplayed&#x2F;js&#x2F;frame-bust.js?h=5e66256fac84b28a9f59"></script>
         <title>Home | iPlayed</title>
 
-        <link rel="preload" href="&#x2F;iplayed&#x2F;fonts&#x2F;FiraCode-Regular.woff2" as="font"
-            type="font/woff2" crossorigin="anonymous">
-        <link rel="preload" href="&#x2F;iplayed&#x2F;fonts&#x2F;FiraCode-Bold.woff2" as="font"
-            type="font/woff2" crossorigin="anonymous">
         <link rel="preload" href="&#x2F;iplayed&#x2F;css&#x2F;mako&#x2F;fonts&#x2F;Reactor7.woff" as="font"
             type="font/woff" crossorigin="anonymous">
         <link rel="stylesheet" href="&#x2F;iplayed&#x2F;css&#x2F;mako&#x2F;mako.min.css?h=bfab5e98f0d94efffc16">
-        <link rel="stylesheet" href="&#x2F;iplayed&#x2F;css&#x2F;style.css?h=913279c8ee2ccf7717a2">
+        <link rel="stylesheet" href="&#x2F;iplayed&#x2F;css&#x2F;layout.css?h=c0977f8292b61d73d92d">
+        
+<link rel="stylesheet" href="&#x2F;iplayed&#x2F;css&#x2F;dashboard.css?h=7f31d9c7b4605754be2b">
+
         <link rel="icon" type="image/png" href="&#x2F;iplayed&#x2F;favicon.png">
         <link rel="apple-touch-icon" href="https://gregorysholl.github.io/iplayed/processed_images/favicon.4119a09971c41e0b.png">
-        <script src="&#x2F;iplayed&#x2F;js&#x2F;auto-close-popover-on-resize.js?h=fd779ec30174373ca8c9" defer></script>
         <script src="&#x2F;iplayed&#x2F;js&#x2F;copy-code-to-clipboard.js?h=6aac77c47d552a0ac847" defer></script>
 
         <link rel="canonical" href="https://gregorysholl.github.io/iplayed/">
         
-<meta name="description" content="Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.">
+        <meta name="description" content="Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.">
         <meta name="robots" content="index, follow">
         <meta name="theme-color" content="#000000">
         <meta name="color-scheme" content="dark">
@@ -40,128 +38,150 @@
         <meta name="twitter:image:alt" content="The iPlayed logo: a retro handheld console with a checklist on its screen, on a dark background">
         <meta property="og:url" content="https://gregorysholl.github.io/iplayed/">
         <meta property="og:description" content="Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker."><meta property="og:site_name" content="iPlayed">
-        <meta property="og:updated_time" content="2026-12-14T22:43:51.512463251+00:00">
+        <meta property="og:updated_time" content="2026-12-15T22:23:54.948362620+00:00">
     </head>
 
-    <body class="mako-root layout-center">
-        <header class="header"><div class="header-container mako-window mako-window--compact">
-    <span class="header-logo-container">
-        <a href="https://gregorysholl.github.io/iplayed/">
-    <span class="logo mako-label">iPlayed</span>
+    <body class="mako-root">
+        <header><div class="mako-window">
+    <a class="mako-banner" href="https://gregorysholl.github.io/iplayed/">
+    iPlayed
 </a>
 
-    </span>
 </div>
-<nav class="main-menu" aria-label="Main Menu">
-    <a class="skip-to-content" href="#main">Skip to main content</a><button class="main-menu-dropdown-button mako-button mako-button--sm" popovertarget="nav-menu" aria-controls="nav-menu" aria-expanded="false">Menu</button>
-    <ul id="nav-menu" class="main-menu-items mako-list mako-list--horizontal mako-window mako-window--compact mako-navmenu-panel" aria-label="Site Navigation" popover>
-        <li><a href="https://gregorysholl.github.io/iplayed/">Stats</a></li>
-        <li><a href="https://gregorysholl.github.io/iplayed/games/">Games</a></li>
-        <li><a href="https://gregorysholl.github.io/iplayed/platforms/">Platforms</a></li>
-        <li><a href="https://gregorysholl.github.io/iplayed/genres/">Genres</a></li>
-        <li><a href="https://gregorysholl.github.io/iplayed/flags/">Flags</a></li>
-    </ul>
+
+<div class="mako-window">
+    <nav aria-label="Main">
+    <div class="mako-button-group">
+        
+            
+                
+                
+            
+            <a class="mako-button mako-button--sm" href="https://gregorysholl.github.io/iplayed/"
+                aria-current="page"
+                >Stats</a>
+        
+            
+                
+                
+            
+            <a class="mako-button mako-button--sm" href="https://gregorysholl.github.io/iplayed/games/"
+                
+                >Games</a>
+        
+            
+                
+                
+            
+            <a class="mako-button mako-button--sm" href="https://gregorysholl.github.io/iplayed/platforms/"
+                
+                >Platforms</a>
+        
+            
+                
+                
+            
+            <a class="mako-button mako-button--sm" href="https://gregorysholl.github.io/iplayed/genres/"
+                
+                >Genres</a>
+        
+            
+                
+                
+            
+            <a class="mako-button mako-button--sm" href="https://gregorysholl.github.io/iplayed/flags/"
+                
+                >Flags</a>
+        
+    </div>
 </nav>
+
+</div>
 
 </header>
         <main id="main">
-            <header class="content">
-    <h1>iPlayed</h1>
-</header>
-<section class="stats content" data-stats-root data-completions-url="/iplayed/completions.json"
-    data-games-base-url="/iplayed/games/">
-    
-    <p>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</p>
-
-    
-
-    <div class="stats-dashboard">
-
-        <article class="stats-card stats-card--highlight mako-window">
-            <header>
-                <h2 class="mako-label">Time played <span id="hoursPlayedRange" class="stats-card__range"></span></h2>
-            </header>
-            <div id="hoursPlayedDisplay" class="stats-total-grid" aria-live="polite" role="group"
-                aria-label="Hours played and derived stats">
-
-                <div class="stats-conversions" aria-hidden="false">
-                    <div class="stats-conversion">
-                        <span class="stats-conversion__label">Total time played</span>
-                        <span class="stats-conversion__value" id="hoursCell">—</span>
-                    </div>
-                    <div class="stats-conversion">
-                        <span class="stats-conversion__label">Games</span>
-                        <span class="stats-conversion__value" id="gamesMonthsCell">—</span>
-                    </div>
-                    <div class="stats-conversion">
-                        <span class="stats-conversion__label">Avg games per month</span>
-                        <span class="stats-conversion__value" id="avgPerMonthCell">—</span>
-                    </div>
-                </div>
+            
+<h1>iPlayed</h1>
+<p>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</p>
 
 
+<div data-stats-root
+    data-completions-url="&#x2F;iplayed&#x2F;completions.json"
+    data-games-base-url="&#x2F;iplayed&#x2F;games&#x2F;">
+    <section class="mako-window" aria-labelledby="timePlayed">
+        <h2 class="mako-label" id="timePlayed">Time played <span id="hoursPlayedRange"></span></h2>
+        <table class="mako-table" aria-labelledby="timePlayed">
+            <thead>
+                <tr>
+                    <th scope="col">Total time played</th>
+                    <th scope="col">Games</th>
+                    <th scope="col">Average games per month</th>
+                </tr>
+            </thead>
+            <tbody id="hoursPlayedDisplay" aria-live="polite">
+                <tr>
+                    <td id="hoursCell">—</td>
+                    <td id="gamesMonthsCell">—</td>
+                    <td id="avgPerMonthCell">—</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
 
-                <p class="sr-only" id="hoursPlayedDesc">Total hours played and derived conversions. Values are derived
-                    from the same base total.</p>
-            </div>
-        </article>
-        <article class="stats-card mako-window">
-            <header>
-                <h2 class="mako-label">Recent Completions</h2>
-            </header>
-            <div id="recentCompletions" class="stats-list mako-list" aria-live="polite"></div>
-        </article>
+    <section class="mako-window" aria-labelledby="recentTitle">
+        <h2 class="mako-chart-title" id="recentTitle">Recent completions</h2>
+        <ul class="mako-list completion-list" id="recentCompletions" aria-live="polite"></ul>
+    </section>
 
+    <section class="mako-window" aria-labelledby="monthlyTitle">
+        <h2 class="mako-chart-title" id="monthlyTitle">Completions per month</h2>
+        <div class="mako-button-group" id="year-controls" role="group" aria-label="Completion year" hidden>
+            <button type="button" class="mako-button" id="previous-year" aria-label="Previous year">◀</button>
+            <output class="mako-button" id="completion-year"></output>
+            <button type="button" class="mako-button" id="next-year" aria-label="Next year">▶</button>
+        </div>
+        <div id="monthly-heatmap"></div>
+        <dialog id="month-detail" class="mako-window mako-drawer-content" data-side="bottom"
+            aria-labelledby="month-title">
+            <h3 class="mako-drawer-title" id="month-title" tabindex="-1" autofocus></h3>
+            <ul class="mako-list completion-list" id="month-games"></ul>
+        </dialog>
+    </section>
 
-        <article class="stats-card mako-window">
-            <header class="stats-card__header">
-                <div>
-                    <h2 class="mako-label">Completions per Month</h2>
-                    <p class="stats-card__subtitle">Select a month to see the games you wrapped up.</p>
-                </div>
-                <div id="year-tabs" class="stats-tabs mako-tabs-list" role="tablist" aria-label="Years"></div>
-            </header>
-            <div id="monthly-heatmap" class="stats-heatmap" role="grid" aria-live="polite"></div>
-            <div id="month-detail" class="stats-heatmap__detail" aria-live="polite">
-                Select a month to view completions.
-            </div>
-        </article>
+    <section class="mako-window mako-chart" aria-labelledby="platformTitle">
+        <h2 class="mako-chart-title" id="platformTitle">Completions per platform</h2>
+        <div class="mako-chart-plot" id="platformHistogram" tabindex="0" role="group"
+            aria-labelledby="platformTitle">
+            <div class="mako-chart-area" role="list"></div>
+            <div class="mako-chart-xaxis" aria-hidden="true"></div>
+        </div>
+    </section>
 
-        <article class="stats-card mako-window">
-            <header>
-                <h2 class="mako-label">Completions per Platform</h2>
-            </header>
-            <canvas id="platformHistogram" class="mako-chart" width="420" height="320" aria-label="Completions per platform"></canvas>
-            <a href="https://gregorysholl.github.io/iplayed/platforms/" class="stats-link">Browse platforms</a>
-        </article>
+    <section class="mako-window mako-chart" aria-labelledby="ratingTitle">
+        <h2 class="mako-chart-title" id="ratingTitle">Distribution of ratings across games</h2>
+        <div class="mako-chart-plot" id="ratingHistogram" tabindex="0" role="group"
+            aria-labelledby="ratingTitle">
+            <div class="mako-chart-area" role="list"></div>
+            <div class="mako-chart-xaxis" aria-hidden="true"></div>
+        </div>
+    </section>
 
-        <article class="stats-card mako-window">
-            <header>
-                <h2 class="mako-label">Distribution of ratings across games</h2>
-                <p class="stats-card__subtitle">Ratings skew high — I buy games I already expect to enjoy.</p>
-            </header>
-            <canvas id="ratingHistogram" class="mako-chart" width="420" height="320" aria-label="Ratings histogram"></canvas>
-        </article>
+    <section class="mako-window" aria-labelledby="topGamesTitle">
+        <h2 class="mako-chart-title" id="topGamesTitle">Most played by genre</h2>
+        <table class="mako-table" aria-labelledby="topGamesTitle">
+            <thead>
+                <tr>
+                    <th scope="col">Genre</th>
+                    <th scope="col">Game</th>
+                    <th scope="col">Hours played</th>
+                </tr>
+            </thead>
+            <tbody id="topGamesByGenre"></tbody>
+        </table>
+    </section>
+</div>
+<script src="&#x2F;iplayed&#x2F;js&#x2F;stats-dashboard.js?h=c85772b6820aa6b605e8" defer></script>
 
-        <article class="stats-card mako-window">
-            <header>
-                <h2 class="mako-label">Hours and completions per genre</h2>
-            </header>
-            <canvas id="genreComparison" class="mako-chart" width="420" height="320" aria-label="Genre completion comparison"></canvas>
-        </article>
-
-        <article class="stats-card mako-window">
-            <header>
-                <h2 class="mako-label">Top Played Game by Genre</h2>
-            </header>
-            <div id="topGamesByGenre" class="stats-list mako-list" aria-live="polite"></div>
-            <a href="https://gregorysholl.github.io/iplayed/genres/" class="stats-link">Explore genres</a>
-        </article>
-    </div>
-</section><script src="&#x2F;iplayed&#x2F;js&#x2F;chart.umd.min.js?h=3f288f4f26882c26b589"
-    integrity="sha384-wFIO1nJgUOP2XDesMi2Xqyej8+jLnzOfBrJbdvz7Pp+UI88xOiL08fKFupi2KqR0"
-    crossorigin="anonymous" defer></script>
-<script src="&#x2F;iplayed&#x2F;js&#x2F;stats-dashboard.js?h=636c36f0fe7d1192d44e" defer></script>
         </main>
     </body>
 

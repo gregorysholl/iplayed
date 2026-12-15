@@ -8,17 +8,13 @@
 <script src="&#x2F;iplayed&#x2F;js&#x2F;frame-bust.js?h=5e66256fac84b28a9f59"></script>
         <title>Genres | iPlayed</title>
 
-        <link rel="preload" href="&#x2F;iplayed&#x2F;fonts&#x2F;FiraCode-Regular.woff2" as="font"
-            type="font/woff2" crossorigin="anonymous">
-        <link rel="preload" href="&#x2F;iplayed&#x2F;fonts&#x2F;FiraCode-Bold.woff2" as="font"
-            type="font/woff2" crossorigin="anonymous">
         <link rel="preload" href="&#x2F;iplayed&#x2F;css&#x2F;mako&#x2F;fonts&#x2F;Reactor7.woff" as="font"
             type="font/woff" crossorigin="anonymous">
         <link rel="stylesheet" href="&#x2F;iplayed&#x2F;css&#x2F;mako&#x2F;mako.min.css?h=bfab5e98f0d94efffc16">
-        <link rel="stylesheet" href="&#x2F;iplayed&#x2F;css&#x2F;style.css?h=913279c8ee2ccf7717a2">
+        <link rel="stylesheet" href="&#x2F;iplayed&#x2F;css&#x2F;layout.css?h=c0977f8292b61d73d92d">
+        
         <link rel="icon" type="image/png" href="&#x2F;iplayed&#x2F;favicon.png">
         <link rel="apple-touch-icon" href="https://gregorysholl.github.io/iplayed/processed_images/favicon.4119a09971c41e0b.png">
-        <script src="&#x2F;iplayed&#x2F;js&#x2F;auto-close-popover-on-resize.js?h=fd779ec30174373ca8c9" defer></script>
         <script src="&#x2F;iplayed&#x2F;js&#x2F;copy-code-to-clipboard.js?h=6aac77c47d552a0ac847" defer></script>
 
         <link rel="canonical" href="https://gregorysholl.github.io/iplayed/genres/">
@@ -40,177 +36,197 @@
         <meta name="twitter:image:alt" content="The iPlayed logo: a retro handheld console with a checklist on its screen, on a dark background">
         <meta property="og:url" content="https://gregorysholl.github.io/iplayed/genres/">
         <meta property="og:description" content="Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker."><meta property="og:site_name" content="iPlayed">
-        <meta property="og:updated_time" content="2026-12-14T22:43:51.642999332+00:00">
+        <meta property="og:updated_time" content="2026-12-15T22:23:55.172014126+00:00">
     </head>
 
-    <body class="mako-root layout-center">
-        <header class="header"><div class="header-container mako-window mako-window--compact">
-    <span class="header-logo-container">
-        <a href="https://gregorysholl.github.io/iplayed/">
-    <span class="logo mako-label">iPlayed</span>
+    <body class="mako-root">
+        <header><div class="mako-window">
+    <a class="mako-banner" href="https://gregorysholl.github.io/iplayed/">
+    iPlayed
 </a>
 
-    </span>
 </div>
-<nav class="main-menu" aria-label="Main Menu">
-    <a class="skip-to-content" href="#main">Skip to main content</a><button class="main-menu-dropdown-button mako-button mako-button--sm" popovertarget="nav-menu" aria-controls="nav-menu" aria-expanded="false">Menu</button>
-    <ul id="nav-menu" class="main-menu-items mako-list mako-list--horizontal mako-window mako-window--compact mako-navmenu-panel" aria-label="Site Navigation" popover>
-        <li><a href="https://gregorysholl.github.io/iplayed/">Stats</a></li>
-        <li><a href="https://gregorysholl.github.io/iplayed/games/">Games</a></li>
-        <li><a href="https://gregorysholl.github.io/iplayed/platforms/">Platforms</a></li>
-        <li><a href="https://gregorysholl.github.io/iplayed/genres/">Genres</a></li>
-        <li><a href="https://gregorysholl.github.io/iplayed/flags/">Flags</a></li>
-    </ul>
+
+<div class="mako-window">
+    <nav aria-label="Main">
+    <div class="mako-button-group">
+        
+            
+                
+                
+            
+            <a class="mako-button mako-button--sm" href="https://gregorysholl.github.io/iplayed/"
+                
+                >Stats</a>
+        
+            
+                
+                
+            
+            <a class="mako-button mako-button--sm" href="https://gregorysholl.github.io/iplayed/games/"
+                
+                >Games</a>
+        
+            
+                
+                
+            
+            <a class="mako-button mako-button--sm" href="https://gregorysholl.github.io/iplayed/platforms/"
+                
+                >Platforms</a>
+        
+            
+                
+                
+            
+            <a class="mako-button mako-button--sm" href="https://gregorysholl.github.io/iplayed/genres/"
+                aria-current="page"
+                >Genres</a>
+        
+            
+                
+                
+            
+            <a class="mako-button mako-button--sm" href="https://gregorysholl.github.io/iplayed/flags/"
+                
+                >Flags</a>
+        
+    </div>
 </nav>
+
+</div>
 
 </header>
         <main id="main">
-            <section class="taxonomy content">
-    <header class="taxonomy-header">
-        <h1>Genres</h1>
-        <p class="taxonomy-subtitle">Select a genre to explore all
-            completions.</p>
-    </header>
+            
+<div class="games-toolbar">
+    <h1 class="mako-banner">Genres</h1>
+    
+    <div class="mako-toggle-group" role="group" aria-label="Layout" data-layout-switch>
+    <button type="button" class="mako-toggle" data-columns="1" aria-pressed="true" data-pressed>List</button>
+    <button type="button" class="mako-toggle" data-columns="2" aria-pressed="false">Cards</button>
+</div>
+<script src="&#x2F;iplayed&#x2F;js&#x2F;layout-switch.js?h=e42ea0ab9f56fdd1c8e3" defer></script>
 
     
-    <div class="taxonomy-grid" data-taxonomy-list>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="adventure">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/adventure/">
-                <span class="taxonomy-card__name">adventure</span>
-                <span class="taxonomy-card__count">250 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="arcade">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/arcade/">
-                <span class="taxonomy-card__name">arcade</span>
-                <span class="taxonomy-card__count">33 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="card &amp;amp; board game">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/card & board game/">
-                <span class="taxonomy-card__name">card &amp; board game</span>
-                <span class="taxonomy-card__count">17 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="fighting">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/fighting/">
-                <span class="taxonomy-card__name">fighting</span>
-                <span class="taxonomy-card__count">13 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="hack and slash&amp;#x2F;beat &amp;#x27;em up">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/hack and slashbeat 'em up/">
-                <span class="taxonomy-card__name">hack and slash&#x2F;beat &#x27;em up</span>
-                <span class="taxonomy-card__count">47 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="indie">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/indie/">
-                <span class="taxonomy-card__name">indie</span>
-                <span class="taxonomy-card__count">111 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="moba">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/moba/">
-                <span class="taxonomy-card__name">moba</span>
-                <span class="taxonomy-card__count">2 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="music">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/music/">
-                <span class="taxonomy-card__name">music</span>
-                <span class="taxonomy-card__count">3 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="pinball">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/pinball/">
-                <span class="taxonomy-card__name">pinball</span>
-                <span class="taxonomy-card__count">1 game</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="platform">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/platform/">
-                <span class="taxonomy-card__name">platform</span>
-                <span class="taxonomy-card__count">82 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="point-and-click">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/point-and-click/">
-                <span class="taxonomy-card__name">point-and-click</span>
-                <span class="taxonomy-card__count">10 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="puzzle">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/puzzle/">
-                <span class="taxonomy-card__name">puzzle</span>
-                <span class="taxonomy-card__count">75 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="quiz&amp;#x2F;trivia">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/quiztrivia/">
-                <span class="taxonomy-card__name">quiz&#x2F;trivia</span>
-                <span class="taxonomy-card__count">1 game</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="racing">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/racing/">
-                <span class="taxonomy-card__name">racing</span>
-                <span class="taxonomy-card__count">29 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="real time strategy (rts)">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/real time strategy (rts)/">
-                <span class="taxonomy-card__name">real time strategy (rts)</span>
-                <span class="taxonomy-card__count">14 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="role-playing (rpg)">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/role-playing (rpg)/">
-                <span class="taxonomy-card__name">role-playing (rpg)</span>
-                <span class="taxonomy-card__count">133 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="shooter">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/shooter/">
-                <span class="taxonomy-card__name">shooter</span>
-                <span class="taxonomy-card__count">155 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="simulator">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/simulator/">
-                <span class="taxonomy-card__name">simulator</span>
-                <span class="taxonomy-card__count">69 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="sport">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/sport/">
-                <span class="taxonomy-card__name">sport</span>
-                <span class="taxonomy-card__count">13 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="strategy">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/strategy/">
-                <span class="taxonomy-card__name">strategy</span>
-                <span class="taxonomy-card__count">99 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="tactical">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/tactical/">
-                <span class="taxonomy-card__name">tactical</span>
-                <span class="taxonomy-card__count">17 games</span>
-            </a>
-        </article>
-        <article class="taxonomy-card mako-window mako-window--compact" data-taxonomy-card data-search-text="turn-based strategy (tbs)">
-            <a class="taxonomy-card__link" href="https://gregorysholl.github.io/iplayed/genres/turn-based strategy (tbs)/">
-                <span class="taxonomy-card__name">turn-based strategy (tbs)</span>
-                <span class="taxonomy-card__count">30 games</span>
-            </a>
-        </article>
-    </div>
-    
-</section>
+</div>
 
-<script src="&#x2F;iplayed&#x2F;js&#x2F;taxonomy-search.js?h=68f276b07505294b60c0" defer></script>
+
+<div class="mako-window mako-list" data-taxonomy-list>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/adventure/">
+        <span>Adventure</span>
+        <span class="mako-badge" aria-label="250 games">250</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/arcade/">
+        <span>Arcade</span>
+        <span class="mako-badge" aria-label="33 games">33</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/card & board game/">
+        <span>Card &amp; Board Game</span>
+        <span class="mako-badge" aria-label="17 games">17</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/fighting/">
+        <span>Fighting</span>
+        <span class="mako-badge" aria-label="13 games">13</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/hack and slashbeat 'em up/">
+        <span>Hack And Slash&#x2F;Beat &#x27;Em Up</span>
+        <span class="mako-badge" aria-label="47 games">47</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/indie/">
+        <span>Indie</span>
+        <span class="mako-badge" aria-label="111 games">111</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/moba/">
+        <span>MOBA</span>
+        <span class="mako-badge" aria-label="2 games">2</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/music/">
+        <span>Music</span>
+        <span class="mako-badge" aria-label="3 games">3</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/pinball/">
+        <span>Pinball</span>
+        <span class="mako-badge" aria-label="1 game">1</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/platform/">
+        <span>Platform</span>
+        <span class="mako-badge" aria-label="82 games">82</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/point-and-click/">
+        <span>Point-And-Click</span>
+        <span class="mako-badge" aria-label="10 games">10</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/puzzle/">
+        <span>Puzzle</span>
+        <span class="mako-badge" aria-label="75 games">75</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/quiztrivia/">
+        <span>Quiz&#x2F;Trivia</span>
+        <span class="mako-badge" aria-label="1 game">1</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/racing/">
+        <span>Racing</span>
+        <span class="mako-badge" aria-label="29 games">29</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/real time strategy (rts)/">
+        <span>Real Time Strategy (RTS)</span>
+        <span class="mako-badge" aria-label="14 games">14</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/role-playing (rpg)/">
+        <span>Role-Playing (RPG)</span>
+        <span class="mako-badge" aria-label="133 games">133</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/shooter/">
+        <span>Shooter</span>
+        <span class="mako-badge" aria-label="155 games">155</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/simulator/">
+        <span>Simulator</span>
+        <span class="mako-badge" aria-label="69 games">69</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/sport/">
+        <span>Sport</span>
+        <span class="mako-badge" aria-label="13 games">13</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/strategy/">
+        <span>Strategy</span>
+        <span class="mako-badge" aria-label="99 games">99</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/tactical/">
+        <span>Tactical</span>
+        <span class="mako-badge" aria-label="17 games">17</span>
+    </a>
+    
+    <a class="taxonomy-link mako-list-item" href="https://gregorysholl.github.io/iplayed/genres/turn-based strategy (tbs)/">
+        <span>Turn-Based Strategy (TBS)</span>
+        <span class="mako-badge" aria-label="30 games">30</span>
+    </a>
+    
+</div>
+
+
         </main>
     </body>
 
