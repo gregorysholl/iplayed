@@ -66,7 +66,7 @@
             if (!els.hoursCell || !els.gamesMonthsCell || !els.avgPerMonthCell || !els.rangeEl) return;
 
             const totalDays = totalHours / 24;
-            const hoursInThousands = totalHours >= 1000 ? numberFormatter.format(totalHours / 1000) + 'k' : formatHours(totalHours);
+            const hoursInThousands = totalHours >= 1000 ? numberFormatter.format(totalHours / 1000) + 'k' : numberFormatter.format(totalHours);
 
             // Cell 1: hours and equivalent in days
             els.hoursCell.textContent = `${hoursInThousands} hours (${numberFormatter.format(totalDays)} days)`;
@@ -148,7 +148,7 @@
             if (!els.yearControls || !els.heatmap) return;
             const years = Object.keys(gamesByYearMonth).sort();
             if (!years.length) {
-                els.heatmap.textContent = 'No completion data available yet.';
+                els.heatmap.replaceChildren(createEmptyMessage('No completion data available yet.'));
                 return;
             }
             initDrawer(els.monthDetail);

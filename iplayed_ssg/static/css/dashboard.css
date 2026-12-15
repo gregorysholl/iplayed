@@ -4,8 +4,22 @@
     gap: 1rem;
 }
 
+#recentCompletions .stats-empty,
+#monthly-heatmap .stats-empty,
+.mako-chart-plot > .stats-empty {
+    margin-block: 0;
+    padding-block: 1em;
+}
+
+.mako-chart:has(.stats-empty) {
+    row-gap: 0;
+}
+
 .mako-chart-plot {
     overflow-x: auto;
+}
+
+.mako-chart-plot:has(.mako-chart-area) {
     padding-block: 0.5rem;
 }
 
@@ -72,7 +86,7 @@
     pointer-events: none;
 }
 
-#monthly-heatmap {
+#monthly-heatmap:has(button) {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 0.75rem;
@@ -107,7 +121,7 @@
         font-size: 0.8em;
     }
 
-    #monthly-heatmap {
+    #monthly-heatmap:has(button) {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }

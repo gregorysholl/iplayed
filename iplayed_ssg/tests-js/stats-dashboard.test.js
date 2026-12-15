@@ -118,7 +118,7 @@ describe('stats-dashboard.js', () => {
   it('aggregates totals, average per month and the period label into the range element', async () => {
     const { hoursCell, gamesMonthsCell, avgPerMonthCell, rangeEl } = await setup();
     // 10 + 5 + 3 + 20 = 38 h; 38 / 24 = 1.5833... -> "1.6" days
-    expect(hoursCell.textContent).toBe('38 h hours (1.6 days)');
+    expect(hoursCell.textContent).toBe('38 hours (1.6 days)');
     expect(gamesMonthsCell.textContent).toBe('4');
     // Jan 2024 .. Mar 2025 -> 15 months covered; 4 / 15 = 0.2666 -> "0.27"
     expect(avgPerMonthCell.textContent).toBe('0.27');
@@ -236,13 +236,13 @@ describe('stats-dashboard.js', () => {
     delete window.Chart;
     const { heatmap, hoursCell } = await setup();
     expect(heatmap.children.length).toBe(12);
-    expect(hoursCell.textContent).toBe('38 h hours (1.6 days)');
+    expect(hoursCell.textContent).toBe('38 hours (1.6 days)');
   });
 
   it('handles an empty completions payload', async () => {
     const { heatmap, hoursCell, gamesMonthsCell, avgPerMonthCell, rangeEl } = await setup({ payload: [] });
     expect(heatmap.textContent).toBe('No completion data available yet.');
-    expect(hoursCell.textContent).toBe('0 h hours (0 days)');
+    expect(hoursCell.textContent).toBe('0 hours (0 days)');
     expect(gamesMonthsCell.textContent).toBe('0');
     expect(avgPerMonthCell.textContent).toBe('0');
     expect(rangeEl.textContent).toBe('');
