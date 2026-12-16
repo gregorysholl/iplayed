@@ -6,7 +6,7 @@ the HowLongToBeat client is monkeypatched in the importing module
 (``widgets.hours_played_input``), as recommended for this codebase.
 """
 
-from datetime import datetime
+from datetime import date
 
 from textual.app import App, ComposeResult
 from textual.coordinate import Coordinate
@@ -27,7 +27,7 @@ class WidgetApp(App):
     def __init__(self, widget):
         super().__init__()
         self._widget = widget
-        self.selected_ratings: list[int] = []
+        self.selected_ratings: list[int | None] = []
 
     def compose(self) -> ComposeResult:
         yield self._widget
@@ -45,9 +45,9 @@ class TestStarRating:
         app = WidgetApp(StarRating("Rate this", rating=None, max_stars=5))
         async with app.run_test() as pilot:
             widget = app.query_one(StarRating)
-            assert widget.rating == 0
+            assert widget.rating is None
             assert widget.cursor_index == 0
-            assert widget.value == 0
+            assert widget.value is None
             assert not any(star.has_class("selected") for star in _stars(widget))
 
     async def test_initial_state_with_rating(self):
@@ -60,7 +60,7 @@ class TestStarRating:
             selected = [star for star in _stars(widget) if star.has_class("selected")]
             assert len(selected) == 3
 
-    async def test_left_clamps_at_zero(self):
+    async def test_left_past_one_clears_rating(self):
         app = WidgetApp(StarRating("Rate this", rating=2, max_stars=5))
         async with app.run_test() as pilot:
             widget = app.query_one(StarRating)
@@ -68,7 +68,9 @@ class TestStarRating:
             await pilot.pause()
             await pilot.press("left", "left", "left", "left")
             assert widget.cursor_index == 0
-            assert widget.value == 0
+            assert widget.value is None
+            await pilot.press("enter")
+            assert app.selected_ratings == [None]
 
     async def test_right_clamps_at_max_stars(self):
         app = WidgetApp(StarRating("Rate this", rating=None, max_stars=3))
@@ -207,6 +209,17 @@ class TestHoursPlayedInput:
 
 
 class TestDatePicker:
+    async def test_optional_date_can_be_cleared_but_not_partial(self):
+        app = WidgetApp(DatePicker("Release date", date(2024, 2, 29), required=False))
+        async with app.run_test():
+            widget = app.query_one(DatePicker)
+            widget.query_one("#year", Input).value = ""
+            assert widget.error() is not None
+            for field in widget.query(Input):
+                field.value = ""
+            assert widget.error() is None
+            assert widget.value is None
+
     async def test_none_default_yields_none_value(self):
         app = WidgetApp(DatePicker("Completion date", default_date=None))
         async with app.run_test() as pilot:
@@ -215,15 +228,25 @@ class TestDatePicker:
             assert widget.query_one("#month", Input).value == ""
             assert widget.query_one("#year", Input).value == ""
             assert widget.value is None
+            assert widget.error() is not None
+
+    async def test_completion_year_bounds(self):
+        app = WidgetApp(DatePicker("Completion date", default_date=date(1970, 1, 1)))
+        async with app.run_test():
+            widget = app.query_one(DatePicker)
+            current = date.today().year
+            for year in (1969, 1970, current, current + 1):
+                widget.query_one("#year", Input).value = str(year)
+                assert (widget.error() is None) == (1970 <= year <= current)
 
     async def test_default_date_prefills_inputs(self):
-        app = WidgetApp(DatePicker("Completion date", default_date=datetime(2024, 3, 9)))
+        app = WidgetApp(DatePicker("Completion date", default_date=date(2024, 3, 9)))
         async with app.run_test() as pilot:
             widget = app.query_one(DatePicker)
             assert widget.query_one("#day", Input).value == "9"
             assert widget.query_one("#month", Input).value == "3"
             assert widget.query_one("#year", Input).value == "2024"
-            assert widget.value == datetime(2024, 3, 9)
+            assert widget.value == date(2024, 3, 9)
 
     async def test_value_is_assembled_from_day_month_year_inputs(self):
         app = WidgetApp(DatePicker("Completion date", default_date=None))
@@ -232,7 +255,7 @@ class TestDatePicker:
             widget.query_one("#day", Input).value = "15"
             widget.query_one("#month", Input).value = "6"
             widget.query_one("#year", Input).value = "2023"
-            assert widget.value == datetime(2023, 6, 15)
+            assert widget.value == date(2023, 6, 15)
 
     async def test_incomplete_date_returns_none(self):
         app = WidgetApp(DatePicker("Completion date", default_date=None))
@@ -281,19 +304,19 @@ def _sortable_entries(data_entry_factory) -> list:
             game_id=1,
             slug="zelda",
             name="Zelda",
-            completion_kwargs={"rating": 9.0, "hours_played": 10.0, "completed_at": datetime(2024, 1, 1)},
+            completion_kwargs={"rating": 9, "hours_played": 10.0, "completed_at": date(2024, 1, 1)},
         ),
         data_entry_factory(
             game_id=2,
             slug="mario",
             name="Mario",
-            completion_kwargs={"rating": 5.0, "hours_played": 50.0, "completed_at": datetime(2023, 6, 15)},
+            completion_kwargs={"rating": 5, "hours_played": 50.0, "completed_at": date(2023, 6, 15)},
         ),
         data_entry_factory(
             game_id=3,
             slug="asteroids",
             name="asteroids",
-            completion_kwargs={"rating": None, "hours_played": 30.0, "completed_at": datetime(2022, 12, 31)},
+            completion_kwargs={"rating": None, "hours_played": 30.0, "completed_at": date(2022, 12, 31)},
         ),
     ]
 
@@ -306,6 +329,17 @@ def _row_keys(table: CompletionsTable) -> list:
 
 
 class TestGameDataTableSorting:
+    async def test_sort_by_release_date(self, data_entry_factory):
+        app = WidgetApp(CompletionsTable(id="completions"))
+        async with app.run_test():
+            table = app.query_one(CompletionsTable)
+            entries = _sortable_entries(data_entry_factory)
+            entries[0].game.released_at = date(1999, 1, 1)
+            entries[2].game.released_at = date(2020, 1, 1)
+            table.load(entries)
+            table.action_sort_by_release_date()
+            assert _row_keys(table) == [3, 1, 2]
+
     async def test_sort_by_name_and_reverse_toggle(self, data_entry_factory):
         app = WidgetApp(CompletionsTable(id="completions"))
         async with app.run_test() as pilot:

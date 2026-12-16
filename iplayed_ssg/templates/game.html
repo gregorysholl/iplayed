@@ -16,15 +16,22 @@
 <h1 class="mako-banner">{{ page.title }}</h1>
 
 {% set cover = page.extra.url_cover_big | default(value=page.extra.url_cover_small | default(value="")) %}
+{% set released = page.extra.released_at | default(value="") %}
 {% set completed = page.extra.completed_at | default(value=page.date) %}
 {% set playtime = page.extra.playtime | default(value="") %}
 {% set ratings = page.taxonomies.rating | default(value=[]) %}
 <section class="mako-window mako-card game-details" aria-label="Game details"
-    data-rating="{% if ratings %}{{ ratings | first | float | int }}{% endif %}">
+    data-rating="{% if ratings %}{{ ratings | first }}{% endif %}">
     {% if cover %}
     <img src="{{ cover }}" alt="{{ page.title }} cover" width="264" height="374" decoding="async">
     {% endif %}
     <div class="mako-card-content">
+        {% if page.extra.developers %}
+        <div class="game-stat">
+            <span class="mako-label--regular">Developer{% if page.extra.developers | length > 1 %}s{% endif %}</span>
+            <span>{{ page.extra.developers | join(sep=", ") }}</span>
+        </div>
+        {% endif %}
         {% include "partials/game_stats.html" %}
         {% for kind in ["platforms", "genres", "flags"] %}
         {% set terms = page.taxonomies[kind] | default(value=[]) %}
@@ -37,8 +44,6 @@
                 {% if term == "all achievements unlocked" %}
                 <a class="mako-badge mako-badge--yellow" rel="tag" href="{{ url | safe }}"
                     aria-label="All achievements unlocked" title="All achievements unlocked">MSTR</a>
-                {% elif term == "backseat mode" %}
-                <a class="mako-badge mako-badge--cyan" rel="tag" href="{{ url | safe }}">Backseat Gaming</a>
                 {% else %}
                 <a class="mako-badge" rel="tag" href="{{ url | safe }}">{{ labels::term(name=term) }}</a>
                 {% endif %}
@@ -48,12 +53,9 @@
         {% endif %}
         {% endfor %}
 
-        {% if page.extra.blurb %}
+        {% if page.extra.review %}
         <figure class="game-quote">
-            <textarea class="mako-textarea" readonly aria-label="Critic quote">{{ page.extra.blurb }}</textarea>
-            {% if page.extra.blurb_author %}
-            <figcaption>— <cite>{{ page.extra.blurb_author }}</cite></figcaption>
-            {% endif %}
+            <textarea class="mako-textarea" readonly aria-label="Review">{{ page.extra.review }}</textarea>
         </figure>
         {% endif %}
 

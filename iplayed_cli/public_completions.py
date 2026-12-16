@@ -15,6 +15,7 @@ Emitted shape per entry (the dashboard consumes exactly these fields)::
         "name": ...,
         "cover": {"image_id": ..., "url": ...} | null,
         "genres": [{"name": ...}, ...],
+        "released_at": ...,
       },
       "completion": {
         "completed_at": ...,
@@ -22,9 +23,7 @@ Emitted shape per entry (the dashboard consumes exactly these fields)::
         "rating": ...,
         "played_platforms": [{"name": ...}, ...],
         "all_achievements_unlocked": ...,
-        "backseat_gaming": ...,
-        "blurb": ...,
-        "blurb_author": ...,
+        "review": ...,
       },
     }
 """
@@ -53,16 +52,15 @@ def project_entry(entry: DataEntry) -> dict:
             "name": game["name"],
             "cover": {"image_id": cover["image_id"], "url": cover["url"]} if cover else None,
             "genres": [{"name": genre["name"]} for genre in game.get("genres") or []],
+            "released_at": game["released_at"],
         },
         "completion": {
-            "completed_at": completion.get("completed_at"),
+            "completed_at": completion["completed_at"],
             "hours_played": completion.get("hours_played"),
             "rating": completion.get("rating"),
             "played_platforms": [{"name": platform["name"]} for platform in completion.get("played_platforms") or []],
             "all_achievements_unlocked": completion.get("all_achievements_unlocked", False),
-            "backseat_gaming": completion.get("backseat_gaming", False),
-            "blurb": completion.get("blurb", ""),
-            "blurb_author": completion.get("blurb_author", ""),
+            "review": completion["review"],
         },
     }
 

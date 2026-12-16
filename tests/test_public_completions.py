@@ -11,7 +11,7 @@ import gzip
 import json
 import runpy
 import sys
-from datetime import datetime
+from datetime import date
 from pathlib import Path
 
 import pytest
@@ -23,7 +23,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 COMPLETIONS_JSON = REPO_ROOT / "iplayed_cli" / "data" / "completions.json"
 
 # Keys the dashboard and games list actually consume; nothing else may ship.
-PUBLIC_GAME_KEYS = {"slug", "name", "cover", "genres"}
+PUBLIC_GAME_KEYS = {"slug", "name", "cover", "genres", "released_at"}
 PUBLIC_COVER_KEYS = {"image_id", "url"}
 PUBLIC_GENRE_KEYS = {"name"}
 PUBLIC_COMPLETION_KEYS = {
@@ -32,9 +32,7 @@ PUBLIC_COMPLETION_KEYS = {
     "rating",
     "played_platforms",
     "all_achievements_unlocked",
-    "backseat_gaming",
-    "blurb",
-    "blurb_author",
+    "review",
 }
 PUBLIC_PLATFORM_KEYS = {"name"}
 
@@ -62,7 +60,7 @@ PRIVATE_GAME_KEYS = {
     "total_rating_count",
     "first_release_date",
 }
-PRIVATE_COMPLETION_KEYS = {"played_dlcs", "is_favorite", "comments"}
+PRIVATE_COMPLETION_KEYS = {"played_dlcs", "is_favorite"}
 
 
 def make_cover(image_id: str = "codaac") -> BaseIGDBAsset:
@@ -121,40 +119,35 @@ class TestProjectEntry:
     def test_completion_values_are_preserved(self, data_entry_factory):
         entry = data_entry_factory(
             completion_kwargs={
-                "completed_at": datetime(2024, 1, 15, 12, 0, 0),
+                "completed_at": date(2024, 1, 15),
                 "hours_played": 10.5,
-                "rating": 9.0,
+                "rating": 9,
                 "played_platforms": [BaseIGDBReference(_id=6, name="PC (Microsoft Windows)"), BaseIGDBReference(_id=130, name="Switch")],
                 "played_dlcs": [BaseIGDBReference(_id=99, name="Some DLC")],
                 "is_favorite": True,
-                "comments": "private notes",
                 "all_achievements_unlocked": True,
-                "backseat_gaming": False,
-                "blurb": "A short blurb.",
-                "blurb_author": "Someone Else",
+                "review": "A short review.",
             },
         )
         completion = pc.project_entry(entry)["completion"]
-        assert completion["completed_at"] == "2024-01-15T12:00:00"
+        assert completion["completed_at"] == "2024-01-15"
         assert completion["hours_played"] == 10.5
-        assert completion["rating"] == 9.0
+        assert completion["rating"] == 9
         assert completion["played_platforms"] == [{"name": "PC (Microsoft Windows)"}, {"name": "Switch"}]
         assert all(set(p) == PUBLIC_PLATFORM_KEYS for p in completion["played_platforms"])
         assert completion["all_achievements_unlocked"] is True
-        assert completion["backseat_gaming"] is False
-        assert completion["blurb"] == "A short blurb."
-        assert completion["blurb_author"] == "Someone Else"
+        assert completion["review"] == "A short review."
 
     def test_private_fields_are_dropped(self, data_entry_factory):
         entry = data_entry_factory(
             game_kwargs=full_game_kwargs(),
-            completion_kwargs={"played_dlcs": [BaseIGDBReference(_id=99, name="DLC")], "is_favorite": True, "comments": "secret"},
+            completion_kwargs={"played_dlcs": [BaseIGDBReference(_id=99, name="DLC")], "is_favorite": True},
         )
         projected = pc.project_entry(entry)
         assert PRIVATE_GAME_KEYS.isdisjoint(projected["game"])
         assert PRIVATE_COMPLETION_KEYS.isdisjoint(projected["completion"])
         blob = json.dumps(projected)
-        for needle in ("motorsports", "A long IGDB summary", "secret", "Some DLC", "is_favorite", "keywords", "artworks"):
+        for needle in ("motorsports", "A long IGDB summary", "Some DLC", "is_favorite", "keywords", "artworks"):
             assert needle not in blob
 
     def test_missing_cover_projects_to_null(self, data_entry_factory):
@@ -172,10 +165,9 @@ class TestProjectEntry:
 
     def test_null_completion_fields_survive(self, data_entry_factory):
         entry = data_entry_factory(
-            completion_kwargs={"completed_at": None, "hours_played": None, "rating": None}
+            completion_kwargs={"hours_played": None, "rating": None}
         )
         completion = pc.project_entry(entry)["completion"]
-        assert completion["completed_at"] is None
         assert completion["hours_played"] is None
         assert completion["rating"] is None
 
@@ -252,11 +244,11 @@ def real_projected(real_entries):
 
 
 class TestRealCompletionsProjection:
-    """The projection of the real 478-game dataset must stay dashboard-complete
+    """The projection of the real dataset must stay dashboard-complete
     and small."""
 
-    def test_every_entry_projects_with_exact_public_keys(self, real_projected):
-        assert len(real_projected) == 478
+    def test_every_entry_projects_with_exact_public_keys(self, real_entries, real_projected):
+        assert len(real_projected) == len(real_entries)
         for entry in real_projected:
             assert set(entry) == {"game", "completion"}
             assert set(entry["game"]) == PUBLIC_GAME_KEYS
@@ -280,6 +272,7 @@ class TestRealCompletionsProjection:
             else:
                 assert projected["game"]["cover"] is None
             assert projected["game"]["genres"] == [{"name": g["name"]} for g in raw["game"]["genres"]]
+            assert projected["game"]["released_at"] == raw["game"]["released_at"]
             assert projected["completion"]["completed_at"] == raw["completion"]["completed_at"]
             assert projected["completion"]["hours_played"] == raw["completion"]["hours_played"]
             assert projected["completion"]["rating"] == raw["completion"]["rating"]
@@ -287,11 +280,9 @@ class TestRealCompletionsProjection:
                 {"name": p["name"]} for p in raw["completion"]["played_platforms"]
             ]
             assert projected["completion"]["all_achievements_unlocked"] == raw["completion"]["all_achievements_unlocked"]
-            assert projected["completion"]["backseat_gaming"] == raw["completion"]["backseat_gaming"]
-            assert projected["completion"]["blurb"] == raw["completion"]["blurb"]
-            assert projected["completion"]["blurb_author"] == raw["completion"]["blurb_author"]
+            assert projected["completion"]["review"] == raw["completion"]["review"]
             # every field stats-dashboard.js reads is present and non-missing
-            datetime.fromisoformat(projected["completion"]["completed_at"])
+            date.fromisoformat(projected["completion"]["completed_at"])
             assert isinstance(projected["game"]["genres"], list)
             assert isinstance(projected["completion"]["played_platforms"], list)
             assert "hours_played" in projected["completion"]

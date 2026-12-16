@@ -30,7 +30,7 @@ import re
 import shutil
 import subprocess
 import tomllib
-from datetime import datetime
+from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -104,7 +104,7 @@ def _zola_build(site_dir: Path) -> None:
     )
 
 
-def _game_entry(game_id: int, slug: str, name: str, platform: str, rating: float | None) -> DataEntry:
+def _game_entry(game_id: int, slug: str, name: str, platform: str, rating: int | None) -> DataEntry:
     game = BaseIGDBGame(
         _id=game_id,
         slug=slug,
@@ -123,7 +123,7 @@ def _game_entry(game_id: int, slug: str, name: str, platform: str, rating: float
         ],
     )
     completion = PersonalCompletion(
-        completed_at=datetime(2024, 1, game_id, 12, 0, 0),
+        completed_at=date(2024, 1, game_id),
         hours_played=float(game_id),
         played_platforms=[BaseIGDBReference(_id=1, name=platform)],
         rating=rating,
@@ -148,7 +148,7 @@ def built_site(tmp_path_factory) -> Path:
     shutil.rmtree(site_dir / "public", ignore_errors=True)
 
     entries = [
-        _game_entry(1, "alpha-game", "Alpha Game", "PC (Microsoft Windows)", 9.0),
+        _game_entry(1, "alpha-game", "Alpha Game", "PC (Microsoft Windows)", 9),
         _game_entry(2, "beta-game", "Beta Game", "PlayStation 5", None),
     ]
     completions_path = site_dir.parent / "completions.json"

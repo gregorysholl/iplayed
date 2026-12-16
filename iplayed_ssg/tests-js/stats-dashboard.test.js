@@ -54,19 +54,19 @@ function statsFixture({ completionsUrl = '/completions.json', gamesBaseUrl = '/g
 const COMPLETIONS = [
   {
     game: { slug: 'celeste', name: 'Celeste', cover: { url: 'https://img.test/celeste.jpg' }, genres: [{ name: 'Platformer' }] },
-    completion: { completed_at: '2024-01-15T12:00:00', hours_played: 10, rating: 9, played_platforms: [{ name: 'PC' }] },
+    completion: { completed_at: '2024-01-15', hours_played: 10, rating: 9, played_platforms: [{ name: 'PC' }] },
   },
   {
     game: { slug: 'hollow-knight', name: 'Hollow Knight', genres: [{ name: 'Metroidvania' }] },
-    completion: { completed_at: '2024-01-20T12:00:00', hours_played: 5, rating: null, played_platforms: [{ name: 'PC' }, { name: 'Switch' }] },
+    completion: { completed_at: '2024-01-20', hours_played: 5, rating: null, played_platforms: [{ name: 'PC' }, { name: 'Switch' }] },
   },
   {
     game: { slug: 'mario-odyssey', name: 'Super Mario Odyssey', genres: [{ name: 'Platformer' }] },
-    completion: { completed_at: '2024-02-05T12:00:00', hours_played: 3, rating: 10, played_platforms: [{ name: 'Switch' }] },
+    completion: { completed_at: '2024-02-05', hours_played: 3, rating: 10, played_platforms: [{ name: 'Switch' }] },
   },
   {
     game: { slug: 'zelda-totk', name: 'Zelda: Tears of the Kingdom', genres: [{ name: 'Adventure' }] },
-    completion: { completed_at: '2025-03-10T12:00:00', hours_played: 20, rating: 7.6, played_platforms: [{ name: 'Switch' }] },
+    completion: { completed_at: '2025-03-10', hours_played: 20, rating: 8, played_platforms: [{ name: 'Switch' }] },
   },
 ];
 
@@ -128,8 +128,8 @@ describe('stats-dashboard.js', () => {
 
   it('renders "since YEAR" when all completions are in one year', async () => {
     const payload = [
-      { game: { slug: 'a', name: 'A', genres: [{ name: 'RPG' }] }, completion: { completed_at: '2024-06-01T12:00:00', hours_played: 4, rating: 5, played_platforms: [{ name: 'PC' }] } },
-      { game: { slug: 'b', name: 'B', genres: [{ name: 'RPG' }] }, completion: { completed_at: '2024-08-01T12:00:00', hours_played: 6, rating: null, played_platforms: [{ name: 'PC' }] } },
+      { game: { slug: 'a', name: 'A', genres: [{ name: 'RPG' }] }, completion: { completed_at: '2024-06-01', hours_played: 4, rating: 5, played_platforms: [{ name: 'PC' }] } },
+      { game: { slug: 'b', name: 'B', genres: [{ name: 'RPG' }] }, completion: { completed_at: '2024-08-01', hours_played: 6, rating: null, played_platforms: [{ name: 'PC' }] } },
     ];
     const { rangeEl, avgPerMonthCell } = await setup({ payload });
     expect(rangeEl.textContent).toBe('since 2024');
@@ -212,14 +212,14 @@ describe('stats-dashboard.js', () => {
     expect([...plot.querySelectorAll('.mako-chart-value')].map(el => el.textContent)).toEqual(['3', '2']);
   });
 
-  it('shows ratings from 10 to 0 and Unrated, with green bars only for nonzero counts', async () => {
+  it('shows ratings from 10 to 1 and Unrated, with green bars only for nonzero counts', async () => {
     delete window.Chart;
     await setup();
     const plot = document.getElementById('ratingHistogram');
     expect([...plot.querySelectorAll('.mako-chart-label')].map(el => el.textContent))
-      .toEqual(['10', '9', '8', '7', '6', '5', '4', '3', '2', '1', '0', 'Unrated']);
+      .toEqual(['10', '9', '8', '7', '6', '5', '4', '3', '2', '1', 'Unrated']);
     expect([...plot.querySelectorAll('.mako-chart-value')].map(el => Number(el.textContent)))
-      .toEqual([1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1]);
+      .toEqual([1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1]);
     expect(plot.querySelectorAll('.mako-chart-fill--mp')).toHaveLength(4);
   });
 
@@ -292,7 +292,7 @@ describe('stats-dashboard.js', () => {
           cover: { url: 'https://img.test/evil.jpg' },
           genres: [{ name: XSS_GENRE }],
         },
-        completion: { completed_at: '2024-05-10T12:00:00', hours_played: 2, rating: 8, played_platforms: [{ name: 'PC' }] },
+        completion: { completed_at: '2024-05-10', hours_played: 2, rating: 8, played_platforms: [{ name: 'PC' }] },
       },
     ];
 
@@ -341,7 +341,7 @@ describe('stats-dashboard.js', () => {
       const payload = [
         {
           game: { slug: 'javascript:alert(1)', name: 'Sneaky', genres: [{ name: 'RPG' }] },
-          completion: { completed_at: '2024-05-10T12:00:00', hours_played: 1, rating: null, played_platforms: [{ name: 'PC' }] },
+          completion: { completed_at: '2024-05-10', hours_played: 1, rating: null, played_platforms: [{ name: 'PC' }] },
         },
       ];
       const { recentList, topList } = await setup({ payload });

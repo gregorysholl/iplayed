@@ -35,7 +35,7 @@ import shutil
 import struct
 import subprocess
 import tomllib
-from datetime import datetime
+from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -144,12 +144,11 @@ def built_site(tmp_path_factory) -> Path:
         ],
     )
     completion = PersonalCompletion(
-        completed_at=datetime(2024, 1, 1, 12, 0, 0),
+        completed_at=date(2024, 1, 1),
         hours_played=2.0,
         played_platforms=[BaseIGDBReference(_id=1, name="PC (Microsoft Windows)")],
         all_achievements_unlocked=True,
-        backseat_gaming=True,
-        rating=4.0,
+        rating=4,
     )
     entry = DataEntry(game=game, completion=completion)
 

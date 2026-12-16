@@ -6,13 +6,11 @@ from screens.confirm_screen import ConfirmScreen
 from textual.binding import Binding
 from textual.containers import Horizontal, Vertical, VerticalScroll
 from textual.screen import Screen
-from textual.widgets import Button, Footer, Header, Input, SelectionList, Static
-from widgets.blurb_widget import BlurbWidget
+from textual.widgets import Button, Footer, Header, Input, SelectionList, Static, TextArea
 from widgets.date_picker import DatePicker
 from widgets.hours_played_input import HoursPlayedInput
 from widgets.platform_picker import CheckboxInput
 from widgets.star_rating_bar import StarRating
-from widgets.text_input import TextInput
 
 
 class CheckboxOption(NamedTuple):
@@ -23,11 +21,10 @@ class CheckboxOption(NamedTuple):
 
 DETAILS = [
     CheckboxOption(1, "All achievements unlocked", "all_achievements_unlocked"),
-    CheckboxOption(2, "Backseat gaming", "backseat_gaming"),
 ]
 SHORTCUTS = {
     "p": "platforms-list", "d": "details-list", "l": "dlcs-list", "t": "day",
-    "r": "rating", "c": "comments-input", "h": "hours_played-input",
+    "y": "release-day", "r": "rating", "h": "hours_played-input",
 }
 
 
@@ -57,10 +54,15 @@ class DataEntryScreen(Screen):
                 yield CheckboxInput("Details (D)", DETAILS, selected, id="details")
                 if game.dlcs:
                     yield CheckboxInput("Additional content (L)", game.dlcs, completion.played_dlcs, id="dlcs")
+                yield DatePicker(
+                    "Release date (Y) · DD / MM / YYYY", game.released_at,
+                    id="release_date", required=False, prefix="release-",
+                )
                 yield DatePicker("Completion date (T) · DD / MM / YYYY", completion.completed_at, id="completion_date")
                 yield StarRating("Rating (R) · ← / → or click", completion.rating, id="rating")
-                yield TextInput(completion.comments, title="Comments (C)", id="comments")
-                yield BlurbWidget(completion.blurb, completion.blurb_author)
+                review = TextArea(completion.review or "", id="review")
+                review.border_title = "Review"
+                yield review
                 yield HoursPlayedInput(default=completion.hours_played, game_name=game.name, title="Hours played (H)")
         yield Static("", id="error", markup=False)
         with Horizontal(id="actions"):
@@ -91,7 +93,7 @@ class DataEntryScreen(Screen):
 
     def check_action(self, action, parameters):
         if action == "jump":
-            return not isinstance(self.focused, Input) and bool(self.query(f"#{parameters[0]}"))
+            return not isinstance(self.focused, (Input, TextArea)) and bool(self.query(f"#{parameters[0]}"))
         return True
 
     def action_jump(self, target):
@@ -121,10 +123,11 @@ class DataEntryScreen(Screen):
         self.query_one("#error", Static).update("")
 
     def action_save_and_close(self):
-        date = self.query_one(DatePicker)
+        release = self.query_one("#release_date", DatePicker)
+        completion = self.query_one("#completion_date", DatePicker)
         hours = self.query_one(HoursPlayedInput)
         field = hours.query_one(Input)
-        error = date.error()
+        error = release.error() or completion.error()
         result = field.validate(field.value)
         if not error and result and not result.is_valid:
             error = field, result.failure_descriptions[0]
@@ -135,25 +138,22 @@ class DataEntryScreen(Screen):
             return
 
         details = self.query_one("#details", CheckboxInput).selected
-        rating = self.query_one(StarRating).value
-        completed_at = date.value
-        original = self.data.completion.completed_at
-        if completed_at and original and completed_at.date() == original.date():
-            completed_at = original
         changes = {
             **{opt.store_field: opt.name in details for opt in DETAILS},
-            **self.query_one(BlurbWidget).value,
-            "completed_at": completed_at,
+            "review": self.query_one("#review", TextArea).text.strip() or None,
+            "completed_at": completion.value,
             "hours_played": hours.value if field.value else None,
-            "rating": rating if rating or self.data.completion.rating is not None else None,
-            "comments": self.query_one("#comments", TextInput).value,
+            "rating": self.query_one(StarRating).value,
         }
         for name in ("platforms", "dlcs"):
             options = getattr(self.data.game, name)
             if options:
                 selected = self.query_one(f"#{name}", CheckboxInput).selected
                 changes[f"played_{name}"] = self.data.selection_refs(options, selected)
-        entry = DataEntry(game=self.data.game, completion=self.data.completion.model_copy(update=changes))
+        entry = DataEntry(
+            game=self.data.game.model_copy(update={"released_at": release.value}),
+            completion=self.data.completion.model_copy(update=changes),
+        )
         try:
             completions_db.add_or_update_completion(entry)
         except OSError as exc:

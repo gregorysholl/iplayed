@@ -3,6 +3,7 @@
 import os
 import runpy
 import sys
+import tomllib
 from pathlib import Path
 
 import pytest
@@ -24,6 +25,13 @@ def make_platform_ref(pid: int, name: str) -> BaseIGDBReference:
 def make_genre(gid: int, name: str) -> BaseIGDBNamedEntity:
     slug = name.lower().replace(" ", "-")
     return BaseIGDBNamedEntity(_id=gid, name=name, slug=slug, url=f"https://www.igdb.com/genres/{slug}", updated_at=1, created_at=1)
+
+
+def test_multiline_review_round_trip(data_entry_factory):
+    review = 'First "line"\n\nSecond line with a \\ and 🎮'
+    entry = data_entry_factory(completion_kwargs={"review": review})
+    frontmatter = ctm.completion_to_frontmatter(entry).split("+++", 2)[1]
+    assert tomllib.loads(frontmatter)["extra"]["review"] == review
 
 
 class TestRenderValue:
@@ -85,9 +93,8 @@ class TestCompletionToFrontmatter:
             completion_kwargs={
                 "hours_played": 2.5,
                 "played_platforms": [make_platform_ref(6, "PC (Microsoft Windows)")],
-                "rating": 4.5,
+                "rating": 4,
                 "all_achievements_unlocked": True,
-                "backseat_gaming": True,
             },
         )
         text = ctm.completion_to_frontmatter(entry)
@@ -103,13 +110,12 @@ class TestCompletionToFrontmatter:
         assert "[taxonomies]" in text
         assert "platforms = ['pc (microsoft windows)']" in text
         assert "genres = ['racing']" in text
-        assert "rating = ['4.5']" in text
-        assert "flags = ['all achievements unlocked', 'backseat mode']" in text
+        assert "rating = ['4']" in text
+        assert "flags = ['all achievements unlocked']" in text
         # cover urls come from sized_url
         assert 'url_cover_small = "https://images.igdb.com/igdb/image/upload/t_cover_small/codaac.jpg"' in text
         assert 'url_cover_big = "https://images.igdb.com/igdb/image/upload/t_cover_big/codaac.jpg"' in text
         assert "all_achievements_unlocked = true" in text
-        assert "backseat_gaming = true" in text
 
     def test_whole_hours_playtime_omits_minutes(self, data_entry_factory):
         entry = data_entry_factory(
@@ -140,31 +146,25 @@ class TestCompletionToFrontmatter:
         assert 'playtime = ""' in text
         assert 'description = ""' in text
 
-    def test_rating_taxonomy_empty_when_falsy(self, data_entry_factory):
-        for falsy_rating in (None, 0, 0.0):
-            entry = data_entry_factory(completion_kwargs={"rating": falsy_rating})
-            text = ctm.completion_to_frontmatter(entry)
-            assert "rating = []" in text
+    def test_rating_taxonomy_empty_when_unrated(self, data_entry_factory):
+        entry = data_entry_factory(completion_kwargs={"rating": None})
+        assert "rating = []" in ctm.completion_to_frontmatter(entry)
 
     def test_rating_taxonomy_from_truthy_rating(self, data_entry_factory):
-        entry = data_entry_factory(completion_kwargs={"rating": 4.5})
-        assert "rating = ['4.5']" in ctm.completion_to_frontmatter(entry)
+        entry = data_entry_factory(completion_kwargs={"rating": 10})
+        assert "rating = ['10']" in ctm.completion_to_frontmatter(entry)
 
-    def test_flags_empty_when_neither_flag_set(self, data_entry_factory):
+    def test_flags_empty_when_no_flag_set(self, data_entry_factory):
         entry = data_entry_factory(
-            completion_kwargs={"all_achievements_unlocked": False, "backseat_gaming": False}
+            completion_kwargs={"all_achievements_unlocked": False}
         )
         text = ctm.completion_to_frontmatter(entry)
         assert "flags = []" in text
         assert "all_achievements_unlocked = false" in text
-        assert "backseat_gaming = false" in text
 
     def test_individual_flags(self, data_entry_factory):
         entry = data_entry_factory(completion_kwargs={"all_achievements_unlocked": True})
         assert "flags = ['all achievements unlocked']" in ctm.completion_to_frontmatter(entry)
-
-        entry = data_entry_factory(completion_kwargs={"backseat_gaming": True})
-        assert "flags = ['backseat mode']" in ctm.completion_to_frontmatter(entry)
 
     def test_cover_urls_none_without_cover(self, data_entry_factory):
         entry = data_entry_factory()  # no cover

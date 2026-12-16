@@ -259,10 +259,6 @@ main h1.mako-banner {
     resize: none;
 }
 
-.game-quote figcaption {
-    text-align: end;
-}
-
 .game-addons {
     margin-top: 1rem;
     overflow-wrap: anywhere;

@@ -34,7 +34,7 @@ import re
 import shutil
 import subprocess
 import tomllib
-from datetime import datetime
+from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -143,12 +143,11 @@ def built_site(tmp_path_factory) -> Path:
         ],
     )
     completion = PersonalCompletion(
-        completed_at=datetime(2024, 1, 1, 12, 0, 0),
+        completed_at=date(2024, 1, 1),
         hours_played=2.0,
         played_platforms=[BaseIGDBReference(_id=1, name="PC (Microsoft Windows)")],
         all_achievements_unlocked=True,
-        backseat_gaming=True,
-        rating=4.0,
+        rating=4,
     )
     entry = DataEntry(game=game, completion=completion)
 
@@ -263,13 +262,6 @@ class TestBuiltSite:
         )
         assert h1_text(term_page.read_text(encoding="utf-8")) == "Flag: all achievements unlocked", (
             "the flag detail page <h1> must be 'Flag: all achievements unlocked'"
-        )
-
-    def test_second_flag_detail_page_heads_with_singular(self, built_site):
-        term_page = built_site / "public" / "flags" / "backseat mode" / "index.html"
-        assert term_page.is_file(), "zola build must generate public/flags/backseat mode/index.html"
-        assert h1_text(term_page.read_text(encoding="utf-8")) == "Flag: backseat mode", (
-            "the flag detail page <h1> must be 'Flag: backseat mode'"
         )
 
     def test_other_taxonomy_term_pages_keep_singular_headings(self, built_site):

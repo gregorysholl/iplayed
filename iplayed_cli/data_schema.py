@@ -1,9 +1,9 @@
-from datetime import datetime
+from datetime import UTC, date, datetime
 from enum import Enum
 from typing import List
 
 import pydantic
-from pydantic import BaseModel, Field, field_serializer
+from pydantic import BaseModel, Field, field_serializer, field_validator
 
 
 class BaseIGDBAssetSize(Enum):
@@ -105,6 +105,11 @@ class BaseIGDBGameStatus(Enum):
     delisted = BaseIGDBReference(_id=8, name="Delisted")
 
 
+def _default_release_date(data: dict) -> date | None:
+    timestamp = data["first_release_date"]
+    return datetime.fromtimestamp(timestamp, UTC).date() if timestamp is not None else None
+
+
 class BaseIGDBGame(BaseModel):
     id: int = Field(alias="_id")
     slug: str
@@ -131,6 +136,9 @@ class BaseIGDBGame(BaseModel):
     total_rating: float | None = None
     total_rating_count: int | None = None
     first_release_date: int | None = None
+    released_at: date | None = Field(default_factory=_default_release_date)
+    developers: List[BaseIGDBReference] = Field(default_factory=list)
+    publishers: List[BaseIGDBReference] = Field(default_factory=list)
 
     class Config:
         populate_by_name = True
@@ -143,17 +151,22 @@ class BaseIGDBSearchResults(BaseModel):
 
 
 class PersonalCompletion(BaseModel):
-    completed_at: datetime | None = None
+    completed_at: date = Field(default_factory=date.today)
     hours_played: float | None = None
     played_platforms: List[BaseIGDBReference] = Field(default_factory=list)
     played_dlcs: List[BaseIGDBReference] = Field(default_factory=list)
     is_favorite: bool = False
     all_achievements_unlocked: bool = False
-    backseat_gaming: bool = False
-    comments: str = ""
-    blurb: str = ""
-    blurb_author: str = "N. Moya"
-    rating: float | None = None
+    review: str | None = None
+    rating: int | None = Field(default=None, ge=1, le=10, strict=True)
+
+    @field_validator("completed_at", mode="before")
+    @classmethod
+    def read_legacy_completion_date(cls, value):
+        # Preserve the local calendar day of legacy timestamps.
+        if isinstance(value, str) and "T" in value:
+            return datetime.fromisoformat(value).date()
+        return value
 
     @property
     def played_platforms_names(self) -> List[str]:
@@ -166,17 +179,7 @@ class DataEntry(pydantic.BaseModel):
 
     @staticmethod
     def from_base_igdb_game(game: BaseIGDBGame) -> "DataEntry":
-        return DataEntry(
-            game=game,
-            completion=PersonalCompletion(
-                completed_at=datetime.now(),
-                hours_played=None,
-                played_platforms=[],
-                played_dlcs=[],
-                is_favorite=False,
-                rating=0,
-            ),
-        )
+        return DataEntry(game=game, completion=PersonalCompletion())
 
     def selection_refs(self, options, selections: List[str]) -> List[BaseIGDBReference]:
         return [BaseIGDBReference(_id=option.id, name=option.name) for option in options if option.name in selections]
@@ -292,12 +295,13 @@ class DataEntry(pydantic.BaseModel):
 #         "total_rating": 71.40076527448345,
 #         "total_rating_count": 13,
 #         "first_release_date": null,
+#         "released_at": null,
 #         "category": 0,
 #         "status": null,
 #         "version_parent": null,
 #     },
 #     "completion": {
-#         "completed_at": "2023-03-18T20:17:17.463Z",
+#         "completed_at": "2023-03-18",
 #         "hours_played": null,
 #         "played_platforms": ["Android"],
 #         "is_favorite": false,

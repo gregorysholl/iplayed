@@ -8,7 +8,7 @@ from completions_to_markdown import completion_to_markdown, markdown_filename
 from data_schema import DataEntry
 from igdb import get_igdb_game_by_id
 from public_completions import dump_public_completions
-from utils import read_and_validate_json, to_naive_datetime
+from utils import read_and_validate_json
 
 
 PENDING_DEPLOY_FILE = "./iplayed_cli/data/.pending_deploy"
@@ -85,7 +85,7 @@ class CompletionsDatabase:
 
     def commit(self) -> None:
         by_completion_date = sorted(
-            self.completions, key=lambda c: to_naive_datetime(c.completion.completed_at), reverse=True
+            self.completions, key=lambda c: c.completion.completed_at, reverse=True
         )
         completions_json = [entry.model_dump(mode="json") for entry in by_completion_date]
         with open(self.completions_filepath, "w") as f:
@@ -118,7 +118,8 @@ class CompletionsDatabase:
             try:
                 refreshed = get_igdb_game_by_id(data.game.id)
                 if refreshed:
-                    data.game = refreshed
+                    # Preserve the user's release date, including an explicitly cleared date.
+                    data.game = refreshed.model_copy(update={"released_at": data.game.released_at})
                     self.add_or_update_completion(data)
                     message = data.game.name
                 else:

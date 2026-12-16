@@ -1,3 +1,4 @@
+import json
 import math
 import os
 
@@ -31,7 +32,7 @@ def render_value(key: str, value, prefix: str = ""):
         return render_list_value(key, value, prefix=prefix)
     if isinstance(value, bool):
         return render_boolean_value(key, value)
-    return f'{key} = "{value}"'
+    return f"{key} = {json.dumps(str(value), ensure_ascii=False)}"
 
 
 def dict_to_frontmatter(data: dict, prefix: str = ""):
@@ -53,6 +54,7 @@ def dict_to_frontmatter(data: dict, prefix: str = ""):
 
 
 def completion_to_frontmatter(data: DataEntry):
+    completion_date = data.completion.completed_at.isoformat()
     if data.completion.hours_played:
         hours = math.floor(data.completion.hours_played)
         minutes = math.floor((data.completion.hours_played - hours) * 60)
@@ -70,34 +72,31 @@ def completion_to_frontmatter(data: DataEntry):
     frontmatter = {
         "title": data.game.name,
         "description": subtitle,
-        "date": data.completion.completed_at.strftime("%Y-%m-%d"),
-        "updated": data.completion.completed_at.strftime("%Y-%m-%d"),
+        "date": completion_date,
+        "updated": completion_date,
         "in_search_index": True,
         "taxonomies": {
             "platforms": [s.lower() for s in data.completion.played_platforms_names],
-            "rating": [str(data.completion.rating)] if data.completion.rating else [],
+            "rating": [str(data.completion.rating)] if data.completion.rating is not None else [],
             "genres": [g.name.lower() for g in data.game.genres],
             "flags": [],
         },
         "extra": {
             "subtitle": subtitle,
             "playtime": playtime,
-            "completed_at": data.completion.completed_at.strftime("%Y-%m-%d"),
+            "developers": [developer.name for developer in data.game.developers],
+            "released_at": data.game.released_at.isoformat() if data.game.released_at else "",
+            "completed_at": completion_date,
             "url_cover_small": data.game.cover.sized_url("t_cover_small") if data.game.cover else None,
             "url_cover_big": data.game.cover.sized_url("t_cover_big") if data.game.cover else None,
             "all_achievements_unlocked": data.completion.all_achievements_unlocked,
-            "backseat_gaming": data.completion.backseat_gaming,
-            "comments": data.completion.comments,
-            "blurb": data.completion.blurb,
-            "blurb_author": data.completion.blurb_author,
+            "review": data.completion.review or "",
         },
     }
 
     flags = []
     if data.completion.all_achievements_unlocked:
         flags.append("all achievements unlocked")
-    if data.completion.backseat_gaming:
-        flags.append("backseat mode")
     frontmatter["taxonomies"]["flags"] = flags
 
     played_dlc_ids = {d.id for d in data.completion.played_dlcs}

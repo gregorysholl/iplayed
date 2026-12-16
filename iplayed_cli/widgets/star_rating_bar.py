@@ -7,7 +7,7 @@ from textual.widgets import Static
 
 class StarRating(Widget, can_focus=True):
     class RatingSelected(Message):
-        def __init__(self, rating: int):
+        def __init__(self, rating: int | None):
             super().__init__()
             self.rating = rating
 
@@ -19,15 +19,15 @@ class StarRating(Widget, can_focus=True):
     StarRating .selected { color: $warning; }
     StarRating .hovered { text-style: bold; color: $accent; }
     StarRating .star:hover { background: $boost; }
-    StarRating #score { width: 6; }
+    StarRating #score { width: 7; }
     """
 
-    def __init__(self, title: str, rating: float | None, max_stars: int = 10, id: str = "star_rating"):
+    def __init__(self, title: str, rating: int | None, max_stars: int = 10, id: str = "star_rating"):
         super().__init__(id=id)
         self.title = title
         self.max_stars = max_stars
-        self.rating = rating or 0
-        self.cursor_index = self.rating
+        self.rating = rating
+        self.cursor_index = rating or 0
 
     def compose(self):
         yield Static(self.title)
@@ -38,10 +38,11 @@ class StarRating(Widget, can_focus=True):
 
     def update_stars(self):
         for i, star in enumerate(self.query(".star"), start=1):
-            star.set_class(i <= self.rating, "selected")
+            star.set_class(i <= (self.rating or 0), "selected")
             star.set_class(self.has_focus and i <= self.cursor_index, "hovered")
             star.update("★" if i <= self.cursor_index else "☆")
-        self.query_one("#score", Static).update(f"{self.cursor_index:g}/{self.max_stars}")
+        score = f"{self.cursor_index}/{self.max_stars}" if self.cursor_index else "Unrated"
+        self.query_one("#score", Static).update(score)
 
     on_mount = on_focus = on_blur = update_stars
 
@@ -65,9 +66,9 @@ class StarRating(Widget, can_focus=True):
             self.update_stars()
 
     def confirm(self):
-        self.rating = self.cursor_index
+        self.rating = self.value
         self.post_message(self.RatingSelected(self.rating))
 
     @property
-    def value(self):
-        return self.cursor_index
+    def value(self) -> int | None:
+        return self.cursor_index or None

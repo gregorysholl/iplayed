@@ -8,7 +8,7 @@ vars and relative paths at import time) is loaded.
 import json
 import os
 import sys
-from datetime import datetime
+from datetime import date
 from pathlib import Path
 
 import pytest
@@ -61,7 +61,7 @@ def data_entry_factory():
             **game_kwargs,
         )
         completion_kwargs = {
-            "completed_at": datetime(2024, 1, 1, 12, 0, 0),
+            "completed_at": date(2024, 1, 1),
             "hours_played": 1.0,
             **(completion_kwargs or {}),
         }

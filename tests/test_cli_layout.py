@@ -54,17 +54,17 @@ async def test_live_resize_and_keyboard_navigation(cli, data_entry_factory):
         await pilot.pause(0.3)
         await pilot.click("#star-7")
         assert cli.screen.query_one("#rating").value == 7
-        await pilot.press("c", *"pdltrch")
+        await pilot.press("r", "tab", *"pdltrh")
         for size in [(80, 24), (120, 40), (160, 50), (48, 16), (40, 15)]:
             await pilot.resize_terminal(*size)
             await pilot.pause()
-            assert cli.focused.id == "comments-input"
-            assert cli.focused.value == "pdltrch"
+            assert cli.focused.id == "review"
+            assert cli.focused.text == "pdltrh"
             assert_visible(cli, cli.focused)
             for button in cli.screen.query("#actions Button"):
                 assert button.region.height == 3
                 assert_visible(cli, button)
-        await pilot.press("tab", "tab", "tab", "tab")
+        await pilot.press("tab", "tab")
         await pilot.pause(0.3)
         assert cli.focused.id == "default_hours"
         assert_visible(cli, cli.focused)
@@ -75,7 +75,7 @@ async def test_live_resize_and_keyboard_navigation(cli, data_entry_factory):
 async def test_save_validates_and_preserves_favorite(cli, data_entry_factory, completions_db, monkeypatch):
     save = Mock()
     monkeypatch.setattr(completions_db, "add_or_update_completion", save)
-    entry = data_entry_factory(completion_kwargs={"is_favorite": True, "rating": 7.5})
+    entry = data_entry_factory(completion_kwargs={"is_favorite": True, "rating": 7})
     async with cli.run_test(size=(40, 15)) as pilot:
         await cli.push_screen(DataEntryScreen(entry))
         screen = cli.screen
@@ -92,16 +92,16 @@ async def test_save_validates_and_preserves_favorite(cli, data_entry_factory, co
         cli.focused.value = "2.5"
         await pilot.press("ctrl+s")
         saved = save.call_args.args[0].completion
-        assert saved.is_favorite and saved.rating == 7.5 and saved.hours_played == 2.5
+        assert saved.is_favorite and saved.rating == 7 and saved.hours_played == 2.5
 
 
 async def test_table_round_trip_and_delete(cli, data_entry_factory, completions_db):
     completions_db.completions = [data_entry_factory(i, name=f"Game {i}") for i in range(3)]
     async with cli.run_test() as pilot:
-        await pilot.press("1", "down", "enter", "c", "a", "ctrl+s")
+        await pilot.press("1", "down", "enter", "r", "tab", "a", "enter", "b", "ctrl+s")
         table = cli.screen.local
         assert cli.focused is table.table
-        assert table.get_selected_entry().completion.comments == "a"
+        assert table.get_selected_entry().completion.review == "a\nb"
         assert table.table.cursor_row == 1
         await pilot.press("x", "escape")
         assert len(table.data) == 3

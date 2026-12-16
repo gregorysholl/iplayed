@@ -8,7 +8,7 @@
 
 {%- macro term(name, kind="") -%}
     {%- set label = name | lower -%}
-    {%- if kind == "rating" -%}{{ name | trim_end_matches(pat=".0") }}/10
+    {%- if kind == "rating" -%}{{ name }}/10
     {%- elif label == "pc (microsoft windows)" -%}PC
     {%- elif label == "nintendo entertainment system" -%}NES
     {%- elif label == "super nintendo entertainment system" -%}SNES

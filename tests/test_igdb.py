@@ -276,6 +276,27 @@ class TestClientEndpoints:
                 assert "expansions.name" in body and "expansions.id" in body
                 assert "standalone_expansions" not in body
 
+    async def test_company_roles_in_search_and_refresh(self, mock_igdb_http):
+        studio = {"id": 10, "name": "Studio"}
+        publisher = {"id": 20, "name": "Publisher"}
+        credits = [
+            {"id": 1, "company": studio, "developer": True, "publisher": True},
+            {"id": 2, "company": studio, "developer": True},
+            {"id": 3, "company": publisher, "publisher": True},
+            {"id": 4, "company": {"id": 30, "name": "Support"}, "supporting": True},
+        ]
+        seen = mock_igdb_http([{**GAME_ALPHA, "involved_companies": credits}, GAME_BETA])
+        client = igdb.IGDBClient("cid", "secret")
+        results = await client.game_search("Test Game")
+        for game in (results.results[0], client.game_by_id(123)):
+            assert game.model_dump()["developers"] == [studio]
+            assert game.model_dump()["publishers"] == [studio, publisher]
+        assert results.results[1].developers == results.results[1].publishers == []
+        for request in seen:
+            if request.url.path == "/v4/games":
+                for field in ("company.id", "company.name", "developer", "publisher"):
+                    assert f"involved_companies.{field}" in request.content.decode()
+
     async def test_game_search_validates_and_sorts_results(self, mock_igdb_http):
         seen = mock_igdb_http([GAME_BETA, GAME_ALPHA])  # exact match listed second on purpose
         client = igdb.IGDBClient("test-client-id", "test-client-secret")

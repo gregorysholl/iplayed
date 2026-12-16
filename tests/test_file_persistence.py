@@ -2,7 +2,7 @@
 
 import json
 import shutil
-from datetime import datetime, timedelta, timezone
+from datetime import date
 from pathlib import Path
 
 import pytest
@@ -113,7 +113,7 @@ class TestAddOrUpdateCompletion:
             game_id=1,
             slug="new-slug",
             name="New Name",
-            completion_kwargs={"completed_at": datetime(2025, 5, 5, 10, 0, 0)},
+            completion_kwargs={"completed_at": date(2025, 5, 5)},
         )
         completions_db.add_or_update_completion(second)
 
@@ -176,20 +176,17 @@ class TestGetAndDelete:
 
 
 class TestCommit:
-    def test_sorts_by_completed_at_descending_with_none_last(self, completions_db, data_entry_factory):
-        aware = data_entry_factory(
-            game_id=1,
-            slug="aware",
-            completion_kwargs={"completed_at": datetime(2024, 6, 1, 12, 0, tzinfo=timezone(timedelta(hours=2)))},
-        )
-        naive = data_entry_factory(game_id=2, slug="naive", completion_kwargs={"completed_at": datetime(2024, 3, 1, 9, 0)})
-        no_date = data_entry_factory(game_id=3, slug="no-date", completion_kwargs={"completed_at": None})
-        completions_db.completions = [no_date, naive, aware]
+    def test_sorts_by_completion_date_descending(self, completions_db, data_entry_factory):
+        completions_db.completions = [
+            data_entry_factory(game_id=i, completion_kwargs={"completed_at": day})
+            for i, day in [(3, date(1970, 1, 1)), (1, date(2024, 6, 1)), (2, date(2024, 3, 1))]
+        ]
 
         completions_db.commit()
 
         on_disk = json.loads(Path(completions_db.completions_filepath).read_text(encoding="utf-8"))
         assert [e["game"]["id"] for e in on_disk] == [1, 2, 3]
+        assert on_disk[0]["completion"]["completed_at"] == "2024-06-01"
 
     def test_writes_indent_4_ensure_ascii_json(self, completions_db, data_entry_factory):
         completions_db.completions = [data_entry_factory(game_id=1, slug="pokemon", name="Pokémon")]
@@ -218,24 +215,22 @@ class TestCommit:
         ) + "\n"
         projected = json.loads(synced.read_text(encoding="utf-8"))
         assert projected == public_completions.project_completions(completions_db.completions)
-        assert set(projected[0]["game"]) == {"slug", "name", "cover", "genres"}
+        assert set(projected[0]["game"]) == {"slug", "name", "cover", "genres", "released_at"}
         assert set(projected[0]["completion"]) == {
             "completed_at",
             "hours_played",
             "rating",
             "played_platforms",
             "all_achievements_unlocked",
-            "backseat_gaming",
-            "blurb",
-            "blurb_author",
+            "review",
         }
         assert synced.read_text(encoding="utf-8") != Path(completions_db.completions_filepath).read_text(encoding="utf-8")
 
 
 class TestGenerateMarkdownFiles:
     def test_clears_content_dir_writes_one_md_per_entry_syncs_and_reports_progress(self, completions_db, data_entry_factory):
-        first = data_entry_factory(game_id=1, slug="first-game", name="First Game", completion_kwargs={"completed_at": datetime(2024, 1, 2)})
-        second = data_entry_factory(game_id=2, slug="second-game", name="Second Game", completion_kwargs={"completed_at": datetime(2024, 2, 3)})
+        first = data_entry_factory(game_id=1, slug="first-game", name="First Game", completion_kwargs={"completed_at": date(2024, 1, 2)})
+        second = data_entry_factory(game_id=2, slug="second-game", name="Second Game", completion_kwargs={"completed_at": date(2024, 2, 3)})
         completions_db.completions = [first, second]
         completions_db.commit()
 
@@ -272,12 +267,14 @@ class TestGenerateMarkdownFiles:
 class TestRefreshAllIgdbGames:
     def test_refreshed_not_found_and_error_progress_messages(self, completions_db, data_entry_factory, monkeypatch):
         one = data_entry_factory(game_id=1, slug="slug-one", name="Original One")
+        one.game.released_at = date(1998, 6, 12)
         two = data_entry_factory(game_id=2, slug="slug-two", name="Original Two")
         three = data_entry_factory(game_id=3, slug="slug-three", name="Original Three")
         completions_db.completions = [one, two, three]
 
         refreshed = BaseIGDBGame(
-            _id=1, slug="slug-one", name="Refreshed One", game_type=0, url="https://www.igdb.com/games/slug-one"
+            _id=1, slug="slug-one", name="Refreshed One", game_type=0, first_release_date=1708387200,
+            url="https://www.igdb.com/games/slug-one"
         )
 
         def fake_get_igdb_game_by_id(game_id):
@@ -302,6 +299,7 @@ class TestRefreshAllIgdbGames:
         ]
 
         assert completions_db.get_game_by_id(1).game.name == "Refreshed One"
+        assert completions_db.get_game_by_id(1).game.released_at == date(1998, 6, 12)
         assert (Path(config.SSG_CONTENT_DIRECTORY) / "slug-one.md").is_file()
         on_disk = json.loads(Path(completions_db.completions_filepath).read_text(encoding="utf-8"))
         names = {e["game"]["id"]: e["game"]["name"] for e in on_disk}

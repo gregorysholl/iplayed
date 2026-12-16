@@ -1,4 +1,4 @@
-import datetime as dt
+from datetime import date
 from enum import Enum
 
 import humanize
@@ -17,6 +17,7 @@ class SortType(Enum):
     NAME = "name"
     RATING = "rating"
     COMPLETION_DATE = "completion_date"
+    RELEASE_DATE = "release_date"
     HOURS_PLAYED = "hours_played"
 
 
@@ -24,9 +25,8 @@ SORT_KEYS = {
     SortType.NAME: lambda entry: entry.game.name.casefold(),
     SortType.RATING: lambda entry: entry.completion.rating or 0,
     SortType.HOURS_PLAYED: lambda entry: entry.completion.hours_played or 0,
-    SortType.COMPLETION_DATE: lambda entry: (
-        entry.completion.completed_at.date() if entry.completion.completed_at else dt.date.min
-    ),
+    SortType.COMPLETION_DATE: lambda entry: entry.completion.completed_at,
+    SortType.RELEASE_DATE: lambda entry: entry.game.released_at or date.min,
 }
 
 
@@ -138,12 +138,13 @@ class GameDataTableBase(Widget):
 
 class CompletionsTable(GameDataTableBase):
     title = "Completions"
-    columns = ("Game (N)", "Hours (W)", "Completed (Q)", "Rating (R)", "Platforms")
-    sort_types = (SortType.NAME, SortType.HOURS_PLAYED, SortType.COMPLETION_DATE, SortType.RATING)
+    columns = ("Game (N)", "Hours (W)", "Released (Y)", "Completed (Q)", "Rating (R)", "Platforms")
+    sort_types = (SortType.NAME, SortType.HOURS_PLAYED, SortType.RELEASE_DATE, SortType.COMPLETION_DATE, SortType.RATING)
     BINDINGS = [
         ("x", "delete", "Del"),
         Binding("n", "sort_by_name", show=False),
         Binding("w", "sort_by_hours_played", show=False),
+        Binding("y", "sort_by_release_date", show=False),
         Binding("q", "sort_by_completion_date", show=False),
         Binding("r", "sort_by_rating", show=False),
     ]
@@ -153,8 +154,9 @@ class CompletionsTable(GameDataTableBase):
         return (
             Text(entry.game.name),
             f"{completion.hours_played:g}" if completion.hours_played is not None else "—",
-            humanize.naturaldate(completion.completed_at) if completion.completed_at else "—",
-            f"{completion.rating:.1f}" if completion.rating else "—",
+            entry.game.released_at.isoformat() if entry.game.released_at else "—",
+            humanize.naturaldate(completion.completed_at),
+            str(completion.rating) if completion.rating is not None else "—",
             Text(", ".join(completion.played_platforms_names) or "—"),
         )
 
@@ -163,6 +165,9 @@ class CompletionsTable(GameDataTableBase):
 
     def action_sort_by_completion_date(self):
         self.sort(SortType.COMPLETION_DATE)
+
+    def action_sort_by_release_date(self):
+        self.sort(SortType.RELEASE_DATE)
 
     def action_sort_by_rating(self):
         self.sort(SortType.RATING)

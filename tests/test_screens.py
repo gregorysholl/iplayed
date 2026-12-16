@@ -8,12 +8,12 @@ monkeypatching the names in the importing modules
 """
 
 import asyncio
-from datetime import datetime
+from datetime import date
 from unittest.mock import MagicMock
 
 from textual.app import App
 from textual.containers import VerticalScroll
-from textual.widgets import Input, SelectionList
+from textual.widgets import Input, SelectionList, TextArea
 
 import screens.data_entry_screen as data_entry_screen_module
 import screens.main_menu_screen as main_menu_screen_module
@@ -27,7 +27,6 @@ from screens.main_menu_screen import MainMenuScreen
 from widgets.hours_played_input import HoursPlayedInput
 from widgets.platform_picker import CheckboxInput
 from widgets.star_rating_bar import StarRating
-from widgets.text_input import TextInput
 
 
 class MenuApp(App):
@@ -108,15 +107,12 @@ def _entry_with_content(data_entry_factory):
         name="Test Game",
         game_kwargs={"platforms": platforms, "dlcs": dlcs},
         completion_kwargs={
-            "completed_at": datetime(2024, 5, 10, 20, 30),
+            "completed_at": date(2024, 5, 10),
             "hours_played": 12.0,
             "played_platforms": [BaseIGDBReference(_id=6, name="PC (Microsoft Windows)")],
             "played_dlcs": [BaseIGDBReference(_id=101, name="DLC One")],
             "all_achievements_unlocked": True,
-            "backseat_gaming": False,
-            "comments": "original comment",
-            "blurb": "original blurb",
-            "blurb_author": "Original Author",
+            "review": "original review",
             "rating": 4,
         },
     )
@@ -149,10 +145,10 @@ class TestDataEntryScreen:
             platforms_list = screen.query_one("#platforms", CheckboxInput).query_one(SelectionList)
             platforms_list.focus()
             await pilot.press("down", "space")
-            # toggle Backseat Gaming on in the details list
+            # Toggle the achievements flag off.
             details_list = screen.query_one("#details", CheckboxInput).query_one(SelectionList)
             details_list.focus()
-            await pilot.press("down", "space")
+            await pilot.press("space")
             # toggle DLC Two on in the DLCs list
             dlcs_list = screen.query_one("#dlcs", CheckboxInput).query_one(SelectionList)
             dlcs_list.focus()
@@ -161,13 +157,14 @@ class TestDataEntryScreen:
             await pilot.press("r", "right", "right", "right", "enter")
 
             # edit the remaining widgets
+            screen.query_one("#release-day", Input).value = "4"
+            screen.query_one("#release-month", Input).value = "7"
+            screen.query_one("#release-year", Input).value = "2025"
             screen.query_one("#day", Input).value = "3"
             screen.query_one("#month", Input).value = "7"
             screen.query_one("#year", Input).value = "2025"
             screen.query_one("#hours_played", HoursPlayedInput).query_one(Input).value = "42.5"
-            screen.query_one("#comments", TextInput).query_one(Input).value = "updated comment"
-            screen.query_one("#blurb-blurb", TextInput).query_one(Input).value = "new blurb"
-            screen.query_one("#blurb-author", TextInput).query_one(Input).value = "New Author"
+            screen.query_one("#review", TextArea).text = " \n "
 
             # scroll the form so the button row is visible, then click Save
             screen.query_one(VerticalScroll).scroll_end(animate=False)
@@ -177,7 +174,7 @@ class TestDataEntryScreen:
 
             db.add_or_update_completion.assert_called_once()
             saved = db.add_or_update_completion.call_args.args[0]
-            assert saved.game == entry.game
+            assert saved.game == entry.game.model_copy(update={"released_at": date(2025, 7, 4)})
             completion = saved.completion
             assert completion.played_platforms == [
                 BaseIGDBReference(_id=6, name="PC (Microsoft Windows)"),
@@ -187,14 +184,11 @@ class TestDataEntryScreen:
                 BaseIGDBReference(_id=101, name="DLC One"),
                 BaseIGDBReference(_id=102, name="DLC Two"),
             ]
-            assert completion.all_achievements_unlocked is True
-            assert completion.backseat_gaming is True
-            assert completion.completed_at == datetime(2025, 7, 3)
+            assert completion.all_achievements_unlocked is False
+            assert completion.completed_at == date(2025, 7, 3)
             assert completion.hours_played == 42.5
             assert completion.rating == 7
-            assert completion.comments == "updated comment"
-            assert completion.blurb == "new blurb"
-            assert completion.blurb_author == "New Author"
+            assert completion.review is None
             assert completion.is_favorite is False
             # the screen dismisses with the saved entry
             assert app.dismissed == [saved]
@@ -235,13 +229,10 @@ class TestDataEntryScreen:
             assert completion.played_platforms == [BaseIGDBReference(_id=6, name="PC (Microsoft Windows)")]
             assert completion.played_dlcs == [BaseIGDBReference(_id=101, name="DLC One")]
             assert completion.all_achievements_unlocked is True
-            assert completion.backseat_gaming is False
-            assert completion.completed_at == datetime(2024, 5, 10, 20, 30)
+            assert completion.completed_at == date(2024, 5, 10)
             assert completion.hours_played == 12.0
             assert completion.rating == 4
-            assert completion.comments == "original comment"
-            assert completion.blurb == "original blurb"
-            assert completion.blurb_author == "Original Author"
+            assert completion.review == "original review"
             assert app.dismissed == [saved]
 
     async def test_focus_shortcuts_move_focus_between_widgets(self, data_entry_factory):
@@ -262,19 +253,19 @@ class TestDataEntryScreen:
             await pilot.pause()
             assert screen.query_one("#dlcs-list", SelectionList).has_focus
 
-    async def test_focus_shortcuts_are_ignored_while_comments_input_has_focus(self, data_entry_factory):
+    async def test_focus_shortcuts_are_ignored_while_review_has_focus(self, data_entry_factory):
         app = EntryApp(_entry_with_content(data_entry_factory))
         async with app.run_test() as pilot:
             await pilot.pause()
             screen = app.screen
-            comments_input = screen.query_one("#comments", TextInput).query_one(Input)
-            comments_input.focus()
+            review = screen.query_one("#review", TextArea)
+            review.text = ""
+            review.focus()
             await pilot.pause()
-            assert comments_input.has_focus
-            for key in ("p", "d", "l", "t", "r", "c", "h"):
+            assert review.has_focus
+            for key in ("p", "d", "l", "t", "r", "h"):
                 await pilot.press(key)
                 await pilot.pause()
-                assert comments_input.has_focus
-                assert app.focused is comments_input
-            # the keys were typed into the comments input instead of triggering shortcuts
-            assert comments_input.value == "pdltrch"
+                assert review.has_focus
+                assert app.focused is review
+            assert review.text == "pdltrh"

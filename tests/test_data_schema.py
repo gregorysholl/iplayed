@@ -1,7 +1,7 @@
 """Unit tests for the pydantic models in iplayed_cli/data_schema.py."""
 
 import json
-from datetime import datetime
+from datetime import date
 from pathlib import Path
 
 import pytest
@@ -112,22 +112,47 @@ class TestPersonalCompletion:
     def test_played_platforms_names_empty_by_default(self):
         assert PersonalCompletion().played_platforms_names == []
 
+    @pytest.mark.parametrize("rating", [0, -1, 11, 4.5, True, "8"])
+    def test_invalid_personal_rating(self, rating):
+        with pytest.raises(ValueError, match="rating"):
+            PersonalCompletion(rating=rating)
+
+    def test_completion_date_rejects_null(self):
+        with pytest.raises(ValueError, match="completed_at"):
+            PersonalCompletion(completed_at=None)
+
+    def test_legacy_timestamp_keeps_local_day(self):
+        completion = PersonalCompletion.model_validate({"completed_at": "2024-01-01T00:15:00+09:00"})
+        saved = completion.model_dump(mode="json")
+        assert saved["completed_at"] == "2024-01-01"
+        assert "completion_date" not in saved
+
 
 class TestDataEntry:
+    @pytest.mark.parametrize("timestamp, expected", [
+        (None, None), (0, date(1970, 1, 1)), (1708387200, date(2024, 2, 20)),
+    ])
+    def test_initial_release_date_from_igdb(self, timestamp, expected):
+        entry = DataEntry.from_base_igdb_game(make_game(first_release_date=timestamp))
+        assert entry.game.released_at == expected
+        assert "released_at" not in entry.completion.model_dump()
+
+    def test_explicitly_cleared_release_date_survives_reload(self):
+        game = make_game(first_release_date=1708387200, released_at=None)
+        assert BaseIGDBGame.model_validate_json(game.model_dump_json()).released_at is None
+
     def test_from_base_igdb_game_defaults(self):
         game = make_game()
-        before = datetime.now()
+        before = date.today()
         entry = DataEntry.from_base_igdb_game(game)
-        after = datetime.now()
+        after = date.today()
 
         assert entry.game is game
-        assert entry.completion.rating == 0
+        assert entry.completion.rating is None
         assert entry.completion.hours_played is None
         assert entry.completion.played_platforms == []
         assert entry.completion.played_dlcs == []
         assert entry.completion.is_favorite is False
-        # completed_at is stamped with "now" by the factory.
-        assert entry.completion.completed_at is not None
         assert before <= entry.completion.completed_at <= after
 
     def test_selection_refs_filters_options_by_selected_names(self):

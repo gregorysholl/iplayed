@@ -256,7 +256,7 @@
 
         function renderRatingHistogram(ratingCounts) {
             if (!els.ratingPlot) return;
-            const labels = ['10', '9', '8', '7', '6', '5', '4', '3', '2', '1', '0', 'Unrated'];
+            const labels = ['10', '9', '8', '7', '6', '5', '4', '3', '2', '1', 'Unrated'];
             const entries = labels.map(label => [label, ratingCounts[label] || 0]);
             if (!entries.some(([, count]) => count)) {
                 els.ratingPlot.replaceChildren(createEmptyState('ratings'));
@@ -518,7 +518,8 @@
                     if (!completionInfo || !gameInfo) {
                         return;
                     }
-                    const date = new Date(completionInfo.completed_at);
+                    // Parse as local time so UTC offsets cannot shift the calendar day.
+                    const date = new Date(`${completionInfo.completed_at}T00:00:00`);
                     if (Number.isNaN(date.getTime())) {
                         return;
                     }
@@ -549,13 +550,9 @@
                     });
 
                     const rawRating = completionInfo.rating;
-                    if (Number.isFinite(rawRating)) {
-                        const rounded = Math.round(rawRating);
-                        const bucket = Math.min(10, Math.max(0, rounded)).toString();
-                        ratingCounts[bucket] = (ratingCounts[bucket] || 0) + 1;
-                    } else {
-                        ratingCounts['Unrated'] = (ratingCounts['Unrated'] || 0) + 1;
-                    }
+                    const bucket = Number.isInteger(rawRating) && rawRating >= 1 && rawRating <= 10
+                        ? rawRating : 'Unrated';
+                    ratingCounts[bucket] = (ratingCounts[bucket] || 0) + 1;
 
                     (gameInfo.genres || []).forEach((genre) => {
                         const genreName = genre?.name || 'Unknown';

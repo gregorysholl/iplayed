@@ -14,7 +14,10 @@ DataEntryScreen #fields {
     height: auto;
     max-width: 80;
 }
-DataEntryScreen #fields > *, DataEntryScreen BlurbWidget TextInput {
+DataEntryScreen #review {
+    height: 6;
+}
+DataEntryScreen #fields > * {
     margin-bottom: 1;
 }
 DataEntryScreen #actions {

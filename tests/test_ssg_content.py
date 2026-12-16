@@ -26,7 +26,7 @@ module. Run from the repo root::
 import json
 import re
 import tomllib
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 
 import pytest
@@ -50,22 +50,21 @@ TAXONOMY_NAMES = {"platforms", "genres", "rating", "flags"}
 # page.extra keys read by the game templates (game.html, partials/games_list.html,
 # ...); completion_to_frontmatter must emit every one of them.
 GAME_EXTRA_KEYS = {
+    "developers",
     "subtitle",
     "playtime",
+    "released_at",
     "completed_at",
     "url_cover_small",
     "url_cover_big",
     "all_achievements_unlocked",
-    "backseat_gaming",
-    "comments",
-    "blurb",
-    "blurb_author",
+    "review",
     "additional_content",
 }
 
 # page.extra keys that templates only read behind a `| default(...)` or
 # `is defined` guard, so the generator is not required to emit them.
-GUARDED_PAGE_EXTRA_KEYS = {"backseat_mode", "copy_button", "social_media_image", "stylesheets"}
+GUARDED_PAGE_EXTRA_KEYS = {"copy_button", "social_media_image", "stylesheets"}
 
 # Templates that render game pages / taxonomy terms and therefore drive which
 # page.extra keys and taxonomy kinds the generated frontmatter must provide.
@@ -101,7 +100,7 @@ def completion_date(entry: dict) -> str:
     """The %Y-%m-%d completion date of a raw completions.json entry."""
     completed_at = entry["completion"]["completed_at"]
     assert completed_at, f"completion.completed_at missing for game {entry['game']['slug']!r}"
-    return datetime.fromisoformat(completed_at).strftime("%Y-%m-%d")
+    return date.fromisoformat(completed_at).isoformat()
 
 
 def _completion_slugs() -> list[str]:
@@ -199,17 +198,14 @@ class TestFrontmatterContract:
         missing = GAME_EXTRA_KEYS - set(extra)
         assert not missing, f"{slug}.md: extra is missing keys read by the templates: {sorted(missing)}"
         # type contract for the keys game.html / games_list.html render
-        for key in ("all_achievements_unlocked", "backseat_gaming"):
-            assert isinstance(extra[key], bool), f"{slug}.md: extra.{key} must be a boolean"
+        assert isinstance(extra["all_achievements_unlocked"], bool)
         for key in (
             "subtitle",
             "playtime",
             "completed_at",
             "url_cover_small",
             "url_cover_big",
-            "comments",
-            "blurb",
-            "blurb_author",
+            "review",
         ):
             assert isinstance(extra[key], str), f"{slug}.md: extra.{key} must be a string"
         assert isinstance(extra["additional_content"], list), f"{slug}.md: extra.additional_content must be a list"
@@ -238,6 +234,9 @@ class TestCompletionsCorrespondence:
         assert frontmatter["date"] == expected_date, f"{slug}.md: date != completion date {expected_date}"
         assert frontmatter["updated"] == expected_date, f"{slug}.md: updated != completion date {expected_date}"
         assert frontmatter["extra"]["completed_at"] == expected_date
+        assert frontmatter["extra"]["released_at"] == (game["released_at"] or "")
+        assert frontmatter["extra"]["developers"] == [dev["name"] for dev in game["developers"]]
+        assert "publishers" not in frontmatter["extra"]
 
         expected_platforms = [p["name"].lower() for p in completion["played_platforms"]]
         assert (
@@ -247,7 +246,7 @@ class TestCompletionsCorrespondence:
         assert (
             frontmatter["taxonomies"]["genres"] == expected_genres
         ), f"{slug}.md: taxonomies.genres != lowercased game genres"
-        expected_rating = [str(float(completion["rating"]))] if completion["rating"] else []
+        expected_rating = [str(completion["rating"])] if completion["rating"] is not None else []
         assert (
             frontmatter["taxonomies"]["rating"] == expected_rating
         ), f"{slug}.md: taxonomies.rating != completion rating"
@@ -350,7 +349,7 @@ class TestCompletionsJsonShape:
             assert isinstance(game["genres"], list)
             for genre in game["genres"]:
                 assert genre["name"], f"game {game['slug']!r} has a genre without a name"
-            datetime.fromisoformat(completion["completed_at"])  # dashboard does new Date(completed_at)
+            completion_date(entry)
             assert "hours_played" in completion
             assert isinstance(completion["played_platforms"], list)
             for platform in completion["played_platforms"]:

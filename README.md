@@ -59,8 +59,10 @@ The CLI requires all four `.env` variables, even for screens that do not make an
 Use **Tab** / **Shift+Tab** to move between controls and **Esc** to go back.
 
 - **Completions:** **F** opens the filter. Enter a name and press **Enter** to search locally, falling back to IGDB if there are no matches. **G** searches IGDB for the submitted name even when local matches exist. **Esc** clears the search.
-- **Tables:** **Enter** or **E** opens the selected game. **X** prompts before deleting a completion. Sort local games by name (**N**), hours (**W**), date (**Q**) or rating (**R**). Repeat to reverse the order.
-- **Editor:** Outside input fields, jump to platforms (**P**), details (**D**), DLC (**L**), date (**T**), rating (**R**), comments (**C**) or hours (**H**). Use **Space** to toggle list items and **←** / **→** to adjust the rating. **Ctrl+S** saves; **Esc** cancels.
+- **Tables:** **Enter** or **E** opens the selected game. **X** prompts before deleting a completion. Sort local games by name (**N**), hours (**W**), release date (**Y**), completion date (**Q**) or rating (**R**). Repeat to reverse the order.
+- **Editor:** Outside input fields, jump to platforms (**P**), details (**D**), DLC (**L**), release date (**Y**), completion date (**T**), rating (**R**) or hours (**H**). Use **Space** to toggle list items and **←** / **→** to adjust the rating. **Ctrl+S** saves; **Esc** cancels.
+- **Release date:** `game.released_at` defaults to the UTC date of IGDB's `game.first_release_date` timestamp when available. Edit it or clear all three fields to leave it unknown. Refreshing IGDB metadata preserves the saved date.
+- **Company credits:** IGDB searches and refreshes populate `game.developers` and `game.publishers` with company IDs and names. Each list contains one entry per company and defaults to `[]` when IGDB has no credits for that role.
 
 ## Build the site
 
@@ -75,7 +77,7 @@ uv run python iplayed_cli/public_completions.py \
   --output ./iplayed_ssg/static/completions.json
 ```
 
-`iplayed_cli/data/completions.json` is the full-fidelity store (complete IGDB records) and stays private to the CLI. `public_completions.py` projects it down to the few fields `templates/index.html` + `static/js/stats-dashboard.js` render per game (slug, name, cover, completion date, hours, rating, played platforms, genres, flags, blurb/author) before anything is copied into `iplayed_ssg/static/`.
+`iplayed_cli/data/completions.json` is the full-fidelity store (complete IGDB records) and stays private to the CLI. `public_completions.py` exports only the public fields for each game (slug, name, cover, release and completion dates, hours, rating, played platforms, genres, flags, review) to `iplayed_ssg/static/`.
 
 Serve the site locally:
 

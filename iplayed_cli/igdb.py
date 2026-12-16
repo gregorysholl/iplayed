@@ -68,9 +68,24 @@ def compare(query: str, game1: BaseIGDBGame, game2: BaseIGDBGame) -> int:
     return 0
 
 
+def _companies_for_role(credits: list[dict], role: str) -> list[dict]:
+    companies = {}
+    for credit in credits:
+        company = credit.get("company")
+        if credit.get(role) and company:
+            companies[company["id"]] = company
+    return list(companies.values())
+
+
 def _parse_game(data: dict) -> BaseIGDBGame:
     dlcs = data.get("dlcs", []) + data.get("expansions", [])
-    game = BaseIGDBGame.model_validate({**data, "dlcs": dlcs})
+    credits = data.get("involved_companies") or []
+    game = BaseIGDBGame.model_validate({
+        **data,
+        "dlcs": dlcs,
+        "developers": _companies_for_role(credits, "developer"),
+        "publishers": _companies_for_role(credits, "publisher"),
+    })
     game.dlcs = list({dlc.id: dlc for dlc in game.dlcs}.values())
     return game
 
@@ -88,6 +103,8 @@ class IGDBClient:
     keywords.*,
     game_modes.*,
     genres.*,
+    involved_companies.company.id, involved_companies.company.name,
+    involved_companies.developer, involved_companies.publisher,
     parent_game.id, parent_game.name,
     version_parent.id, version_parent.name,
     themes.*,
