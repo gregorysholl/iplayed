@@ -14,7 +14,9 @@
 {% endblock %}
 
 {% block main %}
-<h1 class="mako-banner">{{ taxonomy.name | trim_end_matches(pat="s") | capitalize }}: {{ labels::term(name=term.name, kind=taxonomy.name) }}</h1>
+{% set breadcrumb_parent = taxonomy.name %}
+{% set breadcrumb_title = labels::term(name=term.name, kind=taxonomy.name) %}
+{% include "partials/breadcrumb.html" %}
 
 {% set games = term.pages %}
 {% set enable_search = true %}

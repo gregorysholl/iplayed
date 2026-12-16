@@ -10,6 +10,8 @@
             placeholder="Type a title, platform, or genre…" autocomplete="off" data-games-search-input>
     </div>
 
+    <div class="mako-separator" data-orientation="horizontal" role="separator"></div>
+
     <div class="mako-tabs">
         <span class="mako-field-label" id="rating-label">Rating</span>
         <div class="mako-tabs-list" role="group" aria-labelledby="rating-label" data-games-rating-chips>
@@ -24,11 +26,16 @@
         </div>
     </div>
 
+    <div class="mako-separator" data-orientation="horizontal" role="separator"></div>
+
     <div class="games-toolbar">
         <div class="mako-field-label" data-games-search-status aria-live="polite" aria-atomic="true">
             Matching games <span class="mako-badge" data-match-count>{{ games_list | length }}</span>
         </div>
-        {% include "partials/layout_switch.html" %}
+        <div class="games-layout-controls">
+            <div class="mako-separator" data-orientation="vertical" role="separator" aria-orientation="vertical"></div>
+            {% include "partials/layout_switch.html" %}
+        </div>
     </div>
 </section>
 {% endif %}

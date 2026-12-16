@@ -3,16 +3,13 @@
 {% block title %}{{ taxonomy.name | title }} | {{ config.title }}{% endblock %}
 
 {% block main %}
-<div class="games-toolbar">
-    <h1 class="mako-banner">{{ taxonomy.name | title }}</h1>
-    {% if terms %}
+{% if terms %}
+<div class="taxonomy-toolbar">
     <div class="mako-window">
         {% include "partials/layout_switch.html" %}
     </div>
-    {% endif %}
 </div>
 
-{% if terms %}
 <div class="mako-window mako-list" data-taxonomy-list>
     {% for term in terms %}
     <a class="taxonomy-link mako-list-item" href="{{ term.permalink | safe }}">

@@ -13,7 +13,9 @@
 {% endblock %}
 
 {% block main %}
-<h1 class="mako-banner">{{ page.title }}</h1>
+{% set breadcrumb_parent = "games" %}
+{% set breadcrumb_title = page.title %}
+{% include "partials/breadcrumb.html" %}
 
 {% set cover = page.extra.url_cover_big | default(value=page.extra.url_cover_small | default(value="")) %}
 {% set released = page.extra.released_at | default(value="") %}
@@ -26,13 +28,17 @@
     <img src="{{ cover }}" alt="{{ page.title }} cover" width="264" height="374" decoding="async">
     {% endif %}
     <div class="mako-card-content">
+        {% include "partials/game_stats.html" %}
         {% if page.extra.developers %}
-        <div class="game-stat">
+        <div class="game-stat game-developers">
             <span class="mako-label--regular">Developer{% if page.extra.developers | length > 1 %}s{% endif %}</span>
-            <span>{{ page.extra.developers | join(sep=", ") }}</span>
+            <div>
+                {% for developer in page.extra.developers %}
+                <div>{{ developer }}</div>
+                {% endfor %}
+            </div>
         </div>
         {% endif %}
-        {% include "partials/game_stats.html" %}
         {% for kind in ["platforms", "genres", "flags"] %}
         {% set terms = page.taxonomies[kind] | default(value=[]) %}
         {% if terms %}
@@ -53,14 +59,15 @@
         {% endif %}
         {% endfor %}
 
-        {% if page.extra.review %}
-        <figure class="game-quote">
-            <textarea class="mako-textarea" readonly aria-label="Review">{{ page.extra.review }}</textarea>
-        </figure>
-        {% endif %}
-
     </div>
 </section>
+
+{% if page.extra.review %}
+<section class="mako-window game-quote" aria-labelledby="review-title">
+    <label class="mako-label--regular" id="review-title" for="game-review">Review</label>
+    <textarea class="mako-textarea" id="game-review" readonly>{{ page.extra.review }}</textarea>
+</section>
+{% endif %}
 
 {% if page.extra.additional_content %}
 <section class="mako-window game-addons" aria-labelledby="addons-title">

@@ -1,15 +1,4 @@
-{% if released %}
-<div class="game-stat">
-    <span class="mako-label--regular">Released</span>
-    <time datetime="{{ released }}">{{ released | date(format="%d %b %Y") }}</time>
-</div>
-{% endif %}
-{% if completed %}
-<div class="game-stat">
-    <span class="mako-label--regular">Completed</span>
-    <time datetime="{{ completed }}">{{ completed | date(format="%d %b %Y") }}</time>
-</div>
-{% endif %}
+{% import "macros/labels.html" as labels %}
 {% if playtime %}
 <div class="game-stat">
     <span class="mako-label--regular">Playtime</span>
@@ -32,3 +21,5 @@
     <span>Unrated</span>
     {% endif %}
 </div>
+{{ labels::game_date(label="Completed", value=completed) }}
+{{ labels::game_date(label="Released", value=released) }}

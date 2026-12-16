@@ -11,8 +11,6 @@
 {% endblock %}
 
 {% block main %}
-<h1 class="mako-banner">{{ section.title | default(value="Games") }}</h1>
-
 {% set games = paginator.pages | default(value=section.pages) %}
 {% set enable_search = true %}
 {% include "partials/games_list.html" %}
