@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>iPlayed - hack and slash&#x2F;beat &#x27;em up</title>
+    <subtitle>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://gregorysholl.github.io/iplayed/genres/hack and slashbeat 'em up/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2026-10-29T00:00:00+00:00</updated>
+    <id>https://gregorysholl.github.io/iplayed/genres/hack and slashbeat 'em up/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Nioh 3</title>
+        <published>2026-10-29T00:00:00+00:00</published>
+        <updated>2026-10-29T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/nioh-3/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/nioh-3/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/nioh-3/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Marvel&#x27;s Spider-Man 2</title>
+        <published>2025-12-04T00:00:00+00:00</published>
+        <updated>2025-12-04T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/marvels-spider-man-2/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/marvels-spider-man-2/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/marvels-spider-man-2/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Stellar Blade</title>
+        <published>2025-06-25T00:00:00+00:00</published>
+        <updated>2025-06-25T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/stellar-blade/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/stellar-blade/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/stellar-blade/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Elden Ring Nightreign</title>
+        <published>2025-06-15T00:00:00+00:00</published>
+        <updated>2025-06-15T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/elden-ring-nightreign/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/elden-ring-nightreign/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/elden-ring-nightreign/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Black Myth: Wukong</title>
+        <published>2024-10-13T00:00:00+00:00</published>
+        <updated>2024-10-13T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/black-myth-wukong/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/black-myth-wukong/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/black-myth-wukong/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Marvel&#x27;s Spider-Man: Miles Morales</title>
+        <published>2024-01-03T00:00:00+00:00</published>
+        <updated>2024-01-03T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/marvels-spider-man-miles-morales/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/marvels-spider-man-miles-morales/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/marvels-spider-man-miles-morales/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Nioh 2: The Complete Edition</title>
+        <published>2023-08-01T00:00:00+00:00</published>
+        <updated>2023-08-01T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/nioh-2-the-complete-edition/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/nioh-2-the-complete-edition/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/nioh-2-the-complete-edition/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Nier Replicant ver.1.22474487139...</title>
+        <published>2021-08-28T00:00:00+00:00</published>
+        <updated>2021-08-28T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/nier-replicant-ver-dot-1-22474487139-dot-dot-dot/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/nier-replicant-ver-dot-1-22474487139-dot-dot-dot/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/nier-replicant-ver-dot-1-22474487139-dot-dot-dot/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Kingdom Hearts III</title>
+        <published>2019-02-14T00:00:00+00:00</published>
+        <updated>2019-02-14T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/kingdom-hearts-iii/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/kingdom-hearts-iii/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/kingdom-hearts-iii/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Marvel&#x27;s Spider-Man</title>
+        <published>2018-10-16T00:00:00+00:00</published>
+        <updated>2018-10-16T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/marvels-spider-man/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/marvels-spider-man/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/marvels-spider-man/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>God of War</title>
+        <published>2018-04-29T00:00:00+00:00</published>
+        <updated>2018-04-29T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/god-of-war--1/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/god-of-war--1/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/god-of-war--1/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>NieR:Automata</title>
+        <published>2017-03-17T00:00:00+00:00</published>
+        <updated>2017-03-17T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/nier-automata/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/nier-automata/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/nier-automata/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Final Fantasy XV</title>
+        <published>2017-01-21T00:00:00+00:00</published>
+        <updated>2017-01-21T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/final-fantasy-xv/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/final-fantasy-xv/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/final-fantasy-xv/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Batman: Arkham City - Game of the Year Edition</title>
+        <published>2012-07-16T00:00:00+00:00</published>
+        <updated>2012-07-16T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/batman-arkham-city-game-of-the-year-edition/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/batman-arkham-city-game-of-the-year-edition/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/batman-arkham-city-game-of-the-year-edition/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Batman: Arkham Asylum - Game of the Year Edition</title>
+        <published>2010-07-23T00:00:00+00:00</published>
+        <updated>2010-07-23T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/batman-arkham-asylum-game-of-the-year-edition/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/batman-arkham-asylum-game-of-the-year-edition/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/batman-arkham-asylum-game-of-the-year-edition/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Bayonetta</title>
+        <published>2010-06-16T00:00:00+00:00</published>
+        <updated>2010-06-16T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/bayonetta/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/bayonetta/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/bayonetta/"></content>
+        
+    </entry>
+</feed>

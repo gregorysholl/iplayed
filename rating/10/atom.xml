@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>iPlayed - 10</title>
+    <subtitle>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://gregorysholl.github.io/iplayed/rating/10/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2026-12-13T00:00:00+00:00</updated>
+    <id>https://gregorysholl.github.io/iplayed/rating/10/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Final Fantasy</title>
+        <published>2026-12-13T00:00:00+00:00</published>
+        <updated>2026-12-13T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/final-fantasy--3/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/final-fantasy--3/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/final-fantasy--3/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Pragmata</title>
+        <published>2026-12-08T00:00:00+00:00</published>
+        <updated>2026-12-08T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/pragmata/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/pragmata/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/pragmata/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>The Legend of Zelda: Ocarina of Time</title>
+        <published>2026-11-09T00:00:00+00:00</published>
+        <updated>2026-11-09T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/the-legend-of-zelda-ocarina-of-time--1/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/the-legend-of-zelda-ocarina-of-time--1/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/the-legend-of-zelda-ocarina-of-time--1/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Final Fantasy VII</title>
+        <published>2026-03-18T00:00:00+00:00</published>
+        <updated>2026-03-18T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/final-fantasy-vii--11/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/final-fantasy-vii--11/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/final-fantasy-vii--11/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Ender Magnolia: Bloom in the Mist</title>
+        <published>2025-03-28T00:00:00+00:00</published>
+        <updated>2025-03-28T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/ender-magnolia-bloom-in-the-mist/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/ender-magnolia-bloom-in-the-mist/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/ender-magnolia-bloom-in-the-mist/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Balatro</title>
+        <published>2025-02-25T00:00:00+00:00</published>
+        <updated>2025-02-25T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/balatro/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/balatro/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/balatro/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>HoloCure: Save the Fans!</title>
+        <published>2025-01-20T00:00:00+00:00</published>
+        <updated>2025-01-20T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/holocure-save-the-fans--1/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/holocure-save-the-fans--1/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/holocure-save-the-fans--1/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Cuphead</title>
+        <published>2022-08-22T00:00:00+00:00</published>
+        <updated>2022-08-22T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/cuphead/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/cuphead/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/cuphead/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Elden Ring</title>
+        <published>2022-04-03T00:00:00+00:00</published>
+        <updated>2022-04-03T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/elden-ring/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/elden-ring/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/elden-ring/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Final Fantasy X&#x2F;X-2 HD Remaster</title>
+        <published>2021-11-27T00:00:00+00:00</published>
+        <updated>2021-11-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/final-fantasy-x-slash-x-2-hd-remaster/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/final-fantasy-x-slash-x-2-hd-remaster/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/final-fantasy-x-slash-x-2-hd-remaster/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Final Fantasy IX</title>
+        <published>2021-10-28T00:00:00+00:00</published>
+        <updated>2021-10-28T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/final-fantasy-ix--3/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/final-fantasy-ix--3/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/final-fantasy-ix--3/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Dark Souls: Remastered</title>
+        <published>2020-08-27T00:00:00+00:00</published>
+        <updated>2020-08-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/dark-souls-remastered/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/dark-souls-remastered/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/dark-souls-remastered/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>The Witness</title>
+        <published>2020-07-18T00:00:00+00:00</published>
+        <updated>2020-07-18T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/the-witness/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/the-witness/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/the-witness/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Sekiro: Shadows Die Twice</title>
+        <published>2019-05-19T00:00:00+00:00</published>
+        <updated>2019-05-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/sekiro-shadows-die-twice/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/sekiro-shadows-die-twice/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/sekiro-shadows-die-twice/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>NieR:Automata</title>
+        <published>2017-03-17T00:00:00+00:00</published>
+        <updated>2017-03-17T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/nier-automata/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/nier-automata/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/nier-automata/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Bloodborne</title>
+        <published>2017-01-26T00:00:00+00:00</published>
+        <updated>2017-01-26T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/bloodborne/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/bloodborne/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/bloodborne/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Batman: Arkham City - Game of the Year Edition</title>
+        <published>2012-07-16T00:00:00+00:00</published>
+        <updated>2012-07-16T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/batman-arkham-city-game-of-the-year-edition/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/batman-arkham-city-game-of-the-year-edition/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/batman-arkham-city-game-of-the-year-edition/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Kingdom Hearts II Final Mix+</title>
+        <published>2008-11-16T00:00:00+00:00</published>
+        <updated>2008-11-16T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/kingdom-hearts-ii-final-mix-plus/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/kingdom-hearts-ii-final-mix-plus/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/kingdom-hearts-ii-final-mix-plus/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Kingdom Hearts II</title>
+        <published>2006-06-29T00:00:00+00:00</published>
+        <updated>2006-06-29T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/kingdom-hearts-ii/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/kingdom-hearts-ii/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/kingdom-hearts-ii/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Final Fantasy X</title>
+        <published>2004-04-05T00:00:00+00:00</published>
+        <updated>2004-04-05T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/final-fantasy-x/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/final-fantasy-x/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/final-fantasy-x/"></content>
+        
+    </entry>
+</feed>

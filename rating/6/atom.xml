@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>iPlayed - 6</title>
+    <subtitle>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://gregorysholl.github.io/iplayed/rating/6/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2026-07-10T00:00:00+00:00</updated>
+    <id>https://gregorysholl.github.io/iplayed/rating/6/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Bento Blocks</title>
+        <published>2026-07-10T00:00:00+00:00</published>
+        <updated>2026-07-10T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/bento-blocks/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/bento-blocks/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/bento-blocks/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Marvel&#x27;s Spider-Man 2</title>
+        <published>2025-12-04T00:00:00+00:00</published>
+        <updated>2025-12-04T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/marvels-spider-man-2/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/marvels-spider-man-2/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/marvels-spider-man-2/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Elden Ring Nightreign</title>
+        <published>2025-06-15T00:00:00+00:00</published>
+        <updated>2025-06-15T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/elden-ring-nightreign/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/elden-ring-nightreign/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/elden-ring-nightreign/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Final Fantasy XV</title>
+        <published>2017-01-21T00:00:00+00:00</published>
+        <updated>2017-01-21T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/final-fantasy-xv/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/final-fantasy-xv/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/final-fantasy-xv/"></content>
+        
+    </entry>
+</feed>

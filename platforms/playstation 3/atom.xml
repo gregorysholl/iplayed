@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>iPlayed - playstation 3</title>
+    <subtitle>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://gregorysholl.github.io/iplayed/platforms/playstation 3/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2019-12-16T00:00:00+00:00</updated>
+    <id>https://gregorysholl.github.io/iplayed/platforms/playstation 3/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Dark Souls II: Scholar of the First Sin</title>
+        <published>2019-12-16T00:00:00+00:00</published>
+        <updated>2019-12-16T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/dark-souls-ii-scholar-of-the-first-sin/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/dark-souls-ii-scholar-of-the-first-sin/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/dark-souls-ii-scholar-of-the-first-sin/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Kingdom Hearts Re:Chain of Memories</title>
+        <published>2015-05-01T00:00:00+00:00</published>
+        <updated>2015-05-01T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/kingdom-hearts-re-chain-of-memories--1/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/kingdom-hearts-re-chain-of-memories--1/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/kingdom-hearts-re-chain-of-memories--1/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Dark Souls</title>
+        <published>2012-10-14T00:00:00+00:00</published>
+        <updated>2012-10-14T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/dark-souls/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/dark-souls/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/dark-souls/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Batman: Arkham City - Game of the Year Edition</title>
+        <published>2012-07-16T00:00:00+00:00</published>
+        <updated>2012-07-16T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/batman-arkham-city-game-of-the-year-edition/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/batman-arkham-city-game-of-the-year-edition/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/batman-arkham-city-game-of-the-year-edition/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Batman: Arkham Asylum - Game of the Year Edition</title>
+        <published>2010-07-23T00:00:00+00:00</published>
+        <updated>2010-07-23T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/batman-arkham-asylum-game-of-the-year-edition/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/batman-arkham-asylum-game-of-the-year-edition/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/batman-arkham-asylum-game-of-the-year-edition/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Bayonetta</title>
+        <published>2010-06-16T00:00:00+00:00</published>
+        <updated>2010-06-16T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/bayonetta/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/bayonetta/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/bayonetta/"></content>
+        
+    </entry>
+</feed>

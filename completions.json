@@ -1,1 +1,2009 @@
-[]
+[
+  {
+    "game": {
+      "slug": "final-fantasy--3",
+      "name": "Final Fantasy",
+      "cover": {
+        "image_id": "co6pl8",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6pl8.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2021-07-28"
+    },
+    "completion": {
+      "completed_at": "2026-12-13",
+      "hours_played": 10.2,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "pragmata",
+      "name": "Pragmata",
+      "cover": {
+        "image_id": "cobxnx",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxnx.jpg"
+      },
+      "genres": [
+        {
+          "name": "Shooter"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2026-04-17"
+    },
+    "completion": {
+      "completed_at": "2026-12-08",
+      "hours_played": 28.5,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "order-of-the-sinking-star",
+      "name": "Order of the Sinking Star",
+      "cover": {
+        "image_id": "coc954",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc954.jpg"
+      },
+      "genres": [
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2026-10-08"
+    },
+    "completion": {
+      "completed_at": "2026-11-21",
+      "hours_played": 23.5,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "the-legend-of-zelda-ocarina-of-time--1",
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "cover": {
+        "image_id": "cocv5r",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv5r.jpg"
+      },
+      "genres": [
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2026-11-05"
+    },
+    "completion": {
+      "completed_at": "2026-11-09",
+      "hours_played": 30.0,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "Nintendo Switch 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "nioh-3",
+      "name": "Nioh 3",
+      "cover": {
+        "image_id": "cobf3x",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobf3x.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2026-02-06"
+    },
+    "completion": {
+      "completed_at": "2026-10-29",
+      "hours_played": 58.0,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PlayStation 5"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "crimson-desert-enhanced--1",
+      "name": "Crimson Desert Enhanced",
+      "cover": {
+        "image_id": "cocyjx",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyjx.jpg"
+      },
+      "genres": [
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2026-03-19"
+    },
+    "completion": {
+      "completed_at": "2026-10-02",
+      "hours_played": 103.2,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "the-artisan-of-glimmith",
+      "name": "The Artisan of Glimmith",
+      "cover": {
+        "image_id": "cob5k9",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob5k9.jpg"
+      },
+      "genres": [
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2026-03-17"
+    },
+    "completion": {
+      "completed_at": "2026-08-29",
+      "hours_played": 29.6,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "barony",
+      "name": "Barony",
+      "cover": {
+        "image_id": "co5ums",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ums.jpg"
+      },
+      "genres": [
+        {
+          "name": "Fighting"
+        },
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2015-06-23"
+    },
+    "completion": {
+      "completed_at": "2026-07-24",
+      "hours_played": 10.7,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "bento-blocks",
+      "name": "Bento Blocks",
+      "cover": {
+        "image_id": "coazoq",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coazoq.jpg"
+      },
+      "genres": [
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2026-01-29"
+    },
+    "completion": {
+      "completed_at": "2026-07-10",
+      "hours_played": 6.8,
+      "rating": 6,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "split-fiction",
+      "name": "Split Fiction",
+      "cover": {
+        "image_id": "co95gf",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co95gf.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2025-03-06"
+    },
+    "completion": {
+      "completed_at": "2026-06-20",
+      "hours_played": 13.7,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "slay-the-spire-ii",
+      "name": "Slay the Spire II",
+      "cover": {
+        "image_id": "cocle0",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocle0.jpg"
+      },
+      "genres": [
+        {
+          "name": "Strategy"
+        },
+        {
+          "name": "Indie"
+        },
+        {
+          "name": "Card & Board Game"
+        }
+      ],
+      "released_at": "2026-03-05"
+    },
+    "completion": {
+      "completed_at": "2026-06-16",
+      "hours_played": 143.2,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "hollow-knight-silksong",
+      "name": "Hollow Knight: Silksong",
+      "cover": {
+        "image_id": "cobebu",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobebu.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2025-09-04"
+    },
+    "completion": {
+      "completed_at": "2026-04-19",
+      "hours_played": 54.8,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "final-fantasy-vii--11",
+      "name": "Final Fantasy VII",
+      "cover": {
+        "image_id": "cobnm9",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobnm9.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Turn-based strategy (TBS)"
+        }
+      ],
+      "released_at": "2012-08-14"
+    },
+    "completion": {
+      "completed_at": "2026-03-18",
+      "hours_played": 74.5,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "final-fantasy-vii-rebirth",
+      "name": "Final Fantasy VII Rebirth",
+      "cover": {
+        "image_id": "cob9k6",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9k6.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Strategy"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2024-02-29"
+    },
+    "completion": {
+      "completed_at": "2026-02-13",
+      "hours_played": 181.2,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "final-fantasy-vii-remake-intergrade",
+      "name": "Final Fantasy VII Remake Intergrade",
+      "cover": {
+        "image_id": "cob9hh",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9hh.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2021-06-10"
+    },
+    "completion": {
+      "completed_at": "2026-01-06",
+      "hours_played": 145.5,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "marvels-spider-man-2",
+      "name": "Marvel's Spider-Man 2",
+      "cover": {
+        "image_id": "cobg1k",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobg1k.jpg"
+      },
+      "genres": [
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2023-10-20"
+    },
+    "completion": {
+      "completed_at": "2025-12-04",
+      "hours_played": 22.0,
+      "rating": 6,
+      "played_platforms": [
+        {
+          "name": "PlayStation 5"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "clair-obscur-expedition-33",
+      "name": "Clair Obscur: Expedition 33",
+      "cover": {
+        "image_id": "co9gam",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9gam.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Turn-based strategy (TBS)"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2025-04-24"
+    },
+    "completion": {
+      "completed_at": "2025-08-03",
+      "hours_played": 63.3,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "stellar-blade",
+      "name": "Stellar Blade",
+      "cover": {
+        "image_id": "co9s0t",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9s0t.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2024-04-26"
+    },
+    "completion": {
+      "completed_at": "2025-06-25",
+      "hours_played": 60.9,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "Nintendo Switch 2"
+        },
+        {
+          "name": "PC (Microsoft Windows)"
+        },
+        {
+          "name": "PlayStation 5"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "elden-ring-nightreign",
+      "name": "Elden Ring Nightreign",
+      "cover": {
+        "image_id": "co95gk",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co95gk.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        }
+      ],
+      "released_at": "2025-05-30"
+    },
+    "completion": {
+      "completed_at": "2025-06-15",
+      "hours_played": 73.4,
+      "rating": 6,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "ender-magnolia-bloom-in-the-mist",
+      "name": "Ender Magnolia: Bloom in the Mist",
+      "cover": {
+        "image_id": "co8gk1",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8gk1.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2025-01-22"
+    },
+    "completion": {
+      "completed_at": "2025-03-28",
+      "hours_played": 20.5,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "balatro",
+      "name": "Balatro",
+      "cover": {
+        "image_id": "co9f4g",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9f4g.jpg"
+      },
+      "genres": [
+        {
+          "name": "Strategy"
+        },
+        {
+          "name": "Turn-based strategy (TBS)"
+        },
+        {
+          "name": "Indie"
+        },
+        {
+          "name": "Card & Board Game"
+        }
+      ],
+      "released_at": "2024-02-20"
+    },
+    "completion": {
+      "completed_at": "2025-02-25",
+      "hours_played": 59.9,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "holocure-save-the-fans--1",
+      "name": "HoloCure: Save the Fans!",
+      "cover": {
+        "image_id": "co9k5v",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9k5v.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        },
+        {
+          "name": "Arcade"
+        }
+      ],
+      "released_at": "2022-06-24"
+    },
+    "completion": {
+      "completed_at": "2025-01-20",
+      "hours_played": 24.8,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "black-myth-wukong",
+      "name": "Black Myth: Wukong",
+      "cover": {
+        "image_id": "co8h3y",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8h3y.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2024-08-20"
+    },
+    "completion": {
+      "completed_at": "2024-10-13",
+      "hours_played": 42.5,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "kingdom-hearts-hd-1-dot-5-plus-2-dot-5-remix",
+      "name": "Kingdom Hearts HD 1.5 + 2.5 Remix",
+      "cover": {
+        "image_id": "cocb23",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocb23.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2017-03-09"
+    },
+    "completion": {
+      "completed_at": "2024-07-26",
+      "hours_played": 44.7,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "backpack-hero",
+      "name": "Backpack Hero",
+      "cover": {
+        "image_id": "co7dfh",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7dfh.jpg"
+      },
+      "genres": [
+        {
+          "name": "Fighting"
+        },
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Strategy"
+        },
+        {
+          "name": "Turn-based strategy (TBS)"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        },
+        {
+          "name": "Card & Board Game"
+        }
+      ],
+      "released_at": "2023-11-14"
+    },
+    "completion": {
+      "completed_at": "2024-03-06",
+      "hours_played": 45.4,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "marvels-spider-man-miles-morales",
+      "name": "Marvel's Spider-Man: Miles Morales",
+      "cover": {
+        "image_id": "cobg1j",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobg1j.jpg"
+      },
+      "genres": [
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2020-11-12"
+    },
+    "completion": {
+      "completed_at": "2024-01-03",
+      "hours_played": 20.0,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation 5"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "vampire-survivors",
+      "name": "Vampire Survivors",
+      "cover": {
+        "image_id": "co4bzv",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4bzv.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        },
+        {
+          "name": "Arcade"
+        }
+      ],
+      "released_at": "2022-02-01"
+    },
+    "completion": {
+      "completed_at": "2023-12-09",
+      "hours_played": 93.4,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "nioh-2-the-complete-edition",
+      "name": "Nioh 2: The Complete Edition",
+      "cover": {
+        "image_id": "co2kh2",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2kh2.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2021-02-05"
+    },
+    "completion": {
+      "completed_at": "2023-08-01",
+      "hours_played": 77.4,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "slay-the-spire",
+      "name": "Slay the Spire",
+      "cover": {
+        "image_id": "co1iyf",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1iyf.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Strategy"
+        },
+        {
+          "name": "Turn-based strategy (TBS)"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        },
+        {
+          "name": "Card & Board Game"
+        }
+      ],
+      "released_at": "2019-01-23"
+    },
+    "completion": {
+      "completed_at": "2023-01-24",
+      "hours_played": 50.0,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "cuphead",
+      "name": "Cuphead",
+      "cover": {
+        "image_id": "co62ao",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co62ao.jpg"
+      },
+      "genres": [
+        {
+          "name": "Shooter"
+        },
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        },
+        {
+          "name": "Arcade"
+        }
+      ],
+      "released_at": "2017-09-29"
+    },
+    "completion": {
+      "completed_at": "2022-08-22",
+      "hours_played": 17.5,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "elden-ring",
+      "name": "Elden Ring",
+      "cover": {
+        "image_id": "co4jni",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4jni.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2022-02-25"
+    },
+    "completion": {
+      "completed_at": "2022-04-03",
+      "hours_played": 370.0,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        },
+        {
+          "name": "PlayStation 5"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "final-fantasy-x-slash-x-2-hd-remaster",
+      "name": "Final Fantasy X/X-2 HD Remaster",
+      "cover": {
+        "image_id": "co2zpl",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2zpl.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        }
+      ],
+      "released_at": "2013-12-26"
+    },
+    "completion": {
+      "completed_at": "2021-11-27",
+      "hours_played": 52.5,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "final-fantasy-ix--3",
+      "name": "Final Fantasy IX",
+      "cover": {
+        "image_id": "cob2dk",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob2dk.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2016-04-14"
+    },
+    "completion": {
+      "completed_at": "2021-10-28",
+      "hours_played": 55.9,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "ender-lilies-quietus-of-the-knights",
+      "name": "Ender Lilies: Quietus of the Knights",
+      "cover": {
+        "image_id": "co9s9e",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9s9e.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2021-06-21"
+    },
+    "completion": {
+      "completed_at": "2021-09-19",
+      "hours_played": 16.6,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "nier-replicant-ver-dot-1-22474487139-dot-dot-dot",
+      "name": "Nier Replicant ver.1.22474487139...",
+      "cover": {
+        "image_id": "co5h0n",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5h0n.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2021-04-23"
+    },
+    "completion": {
+      "completed_at": "2021-08-28",
+      "hours_played": 50.2,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "subnautica",
+      "name": "Subnautica",
+      "cover": {
+        "image_id": "coa938",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa938.jpg"
+      },
+      "genres": [
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2018-01-23"
+    },
+    "completion": {
+      "completed_at": "2021-07-07",
+      "hours_played": 26.9,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "hollow-knight",
+      "name": "Hollow Knight",
+      "cover": {
+        "image_id": "cobfzp",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobfzp.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2017-02-24"
+    },
+    "completion": {
+      "completed_at": "2021-06-18",
+      "hours_played": 38.6,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PlayStation 4"
+        },
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "dark-souls-remastered",
+      "name": "Dark Souls: Remastered",
+      "cover": {
+        "image_id": "cobazz",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobazz.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2018-05-23"
+    },
+    "completion": {
+      "completed_at": "2020-08-27",
+      "hours_played": 50.8,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "the-witness",
+      "name": "The Witness",
+      "cover": {
+        "image_id": "co3hih",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3hih.jpg"
+      },
+      "genres": [
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2016-01-26"
+    },
+    "completion": {
+      "completed_at": "2020-07-18",
+      "hours_played": 24.8,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "code-vein",
+      "name": "Code Vein",
+      "cover": {
+        "image_id": "co1r69",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r69.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2019-09-26"
+    },
+    "completion": {
+      "completed_at": "2020-07-08",
+      "hours_played": 63.9,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "dark-souls-ii-scholar-of-the-first-sin",
+      "name": "Dark Souls II: Scholar of the First Sin",
+      "cover": {
+        "image_id": "cobb02",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobb02.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2015-04-02"
+    },
+    "completion": {
+      "completed_at": "2019-12-16",
+      "hours_played": 103.7,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation 3"
+        },
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "sekiro-shadows-die-twice",
+      "name": "Sekiro: Shadows Die Twice",
+      "cover": {
+        "image_id": "co2a23",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2a23.jpg"
+      },
+      "genres": [
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2019-03-22"
+    },
+    "completion": {
+      "completed_at": "2019-05-19",
+      "hours_played": 73.5,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "kingdom-hearts-iii",
+      "name": "Kingdom Hearts III",
+      "cover": {
+        "image_id": "co1tpy",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1tpy.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2019-01-25"
+    },
+    "completion": {
+      "completed_at": "2019-02-14",
+      "hours_played": 40.0,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation 4"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "marvels-spider-man",
+      "name": "Marvel's Spider-Man",
+      "cover": {
+        "image_id": "co1r77",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r77.jpg"
+      },
+      "genres": [
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2018-09-07"
+    },
+    "completion": {
+      "completed_at": "2018-10-16",
+      "hours_played": 30.0,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PlayStation 4"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "god-of-war--1",
+      "name": "God of War",
+      "cover": {
+        "image_id": "cobkt6",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobkt6.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2018-04-20"
+    },
+    "completion": {
+      "completed_at": "2018-04-29",
+      "hours_played": 50.0,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PlayStation 4"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "nier-automata",
+      "name": "NieR:Automata",
+      "cover": {
+        "image_id": "co5pcj",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5pcj.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        }
+      ],
+      "released_at": "2017-02-23"
+    },
+    "completion": {
+      "completed_at": "2017-03-17",
+      "hours_played": 85.0,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PlayStation 4"
+        },
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "bloodborne",
+      "name": "Bloodborne",
+      "cover": {
+        "image_id": "cob99l",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob99l.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2015-03-24"
+    },
+    "completion": {
+      "completed_at": "2017-01-26",
+      "hours_played": 110.0,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PlayStation 4"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "final-fantasy-xv",
+      "name": "Final Fantasy XV",
+      "cover": {
+        "image_id": "co6nz1",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6nz1.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2016-11-29"
+    },
+    "completion": {
+      "completed_at": "2017-01-21",
+      "hours_played": 50.0,
+      "rating": 6,
+      "played_platforms": [
+        {
+          "name": "PlayStation 4"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "dark-souls-iii",
+      "name": "Dark Souls III",
+      "cover": {
+        "image_id": "cob9ed",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9ed.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2016-03-24"
+    },
+    "completion": {
+      "completed_at": "2016-05-10",
+      "hours_played": 152.3,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PlayStation 4"
+        },
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "kingdom-hearts-3d-dream-drop-distance",
+      "name": "Kingdom Hearts 3D: Dream Drop Distance",
+      "cover": {
+        "image_id": "co318g",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co318g.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        }
+      ],
+      "released_at": "2012-03-29"
+    },
+    "completion": {
+      "completed_at": "2015-12-20",
+      "hours_played": 20.0,
+      "rating": 5,
+      "played_platforms": [
+        {
+          "name": "Nintendo 3DS"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "kingdom-hearts-re-chain-of-memories--1",
+      "name": "Kingdom Hearts Re:Chain of Memories",
+      "cover": {
+        "image_id": "co8m1q",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8m1q.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2013-03-14"
+    },
+    "completion": {
+      "completed_at": "2015-05-01",
+      "hours_played": 25.0,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation 3"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "dark-souls",
+      "name": "Dark Souls",
+      "cover": {
+        "image_id": "co1x78",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1x78.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2011-09-22"
+    },
+    "completion": {
+      "completed_at": "2012-10-14",
+      "hours_played": 60.0,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PlayStation 3"
+        },
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "batman-arkham-city-game-of-the-year-edition",
+      "name": "Batman: Arkham City - Game of the Year Edition",
+      "cover": {
+        "image_id": "co2kia",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2kia.jpg"
+      },
+      "genres": [
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2012-05-29"
+    },
+    "completion": {
+      "completed_at": "2012-07-16",
+      "hours_played": 54.7,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PlayStation 3"
+        },
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "batman-arkham-asylum-game-of-the-year-edition",
+      "name": "Batman: Arkham Asylum - Game of the Year Edition",
+      "cover": {
+        "image_id": "co1vok",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vok.jpg"
+      },
+      "genres": [
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2010-03-26"
+    },
+    "completion": {
+      "completed_at": "2010-07-23",
+      "hours_played": 40.2,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PlayStation 3"
+        },
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "bayonetta",
+      "name": "Bayonetta",
+      "cover": {
+        "image_id": "co8nf4",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8nf4.jpg"
+      },
+      "genres": [
+        {
+          "name": "Shooter"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2009-10-29"
+    },
+    "completion": {
+      "completed_at": "2010-06-16",
+      "hours_played": 50.1,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PlayStation 3"
+        },
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "final-fantasy-xii",
+      "name": "Final Fantasy XII",
+      "cover": {
+        "image_id": "co3rhx",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3rhx.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2006-03-16"
+    },
+    "completion": {
+      "completed_at": "2009-06-10",
+      "hours_played": 120.0,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "kingdom-hearts-ii-final-mix-plus",
+      "name": "Kingdom Hearts II Final Mix+",
+      "cover": {
+        "image_id": "co30ss",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co30ss.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2007-03-29"
+    },
+    "completion": {
+      "completed_at": "2008-11-16",
+      "hours_played": 80.0,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "kingdom-hearts-ii",
+      "name": "Kingdom Hearts II",
+      "cover": {
+        "image_id": "co30t1",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co30t1.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2005-12-22"
+    },
+    "completion": {
+      "completed_at": "2006-06-29",
+      "hours_played": 60.0,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "kingdom-hearts",
+      "name": "Kingdom Hearts",
+      "cover": {
+        "image_id": "co30zf",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co30zf.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2002-09-17"
+    },
+    "completion": {
+      "completed_at": "2004-05-16",
+      "hours_played": 60.7,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "final-fantasy-x",
+      "name": "Final Fantasy X",
+      "cover": {
+        "image_id": "co1tr1",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1tr1.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2001-07-19"
+    },
+    "completion": {
+      "completed_at": "2004-04-05",
+      "hours_played": 50.0,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  }
+]
