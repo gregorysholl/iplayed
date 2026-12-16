@@ -160,10 +160,25 @@ body > header a {
     }
 }
 
-main h1.mako-banner {
-    box-sizing: border-box;
-    max-width: 100%;
+.breadcrumb-window {
+    margin-block: 1rem;
+}
+
+.mako-breadcrumb .mako-breadcrumb-page {
+    margin: 0;
+    font: inherit;
     overflow-wrap: anywhere;
+}
+
+main > .mako-window:first-child:has([data-games-search-input]),
+.taxonomy-toolbar {
+    margin-top: 1rem;
+}
+
+.taxonomy-toolbar {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 1rem;
 }
 
 .taxonomy-grid {
@@ -206,8 +221,29 @@ main h1.mako-banner {
 .games-toolbar {
     display: flex;
     flex-wrap: wrap;
+    row-gap: 1rem;
     align-items: center;
     justify-content: space-between;
+    /* Span the grid gap above and the window padding below. */
+    margin-block: -1rem -8px;
+}
+
+.games-toolbar [data-games-search-status],
+.games-layout-controls > [data-layout-switch] {
+    margin-block: 8px;
+}
+
+.games-toolbar [data-games-search-status] {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.games-layout-controls {
+    display: flex;
+    align-self: stretch;
+    align-items: center;
+    gap: 4px;
 }
 
 [data-games-list] {
@@ -255,6 +291,7 @@ main h1.mako-banner {
 
 .game-quote .mako-textarea {
     display: block;
+    margin-top: 0.75rem;
     field-sizing: content;
     resize: none;
 }
@@ -340,6 +377,11 @@ main h1.mako-banner {
 
 .game-stat:has(.game-tags) {
     align-items: flex-start;
+}
+
+.game-developers {
+    align-items: baseline;
+    overflow-wrap: anywhere;
 }
 
 .game-tags {
