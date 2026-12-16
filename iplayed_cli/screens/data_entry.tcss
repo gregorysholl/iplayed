@@ -3,10 +3,21 @@ DataEntryScreen #game-title {
     text-overflow: ellipsis;
     text-wrap: nowrap;
     padding: 0 1;
+}
+DataEntryScreen #field-list {
+    width: 26;
+    padding: 1 1 0 1;
+}
+DataEntryScreen #game-title, DataEntryScreen #field-list .active {
     color: $accent;
     text-style: bold;
 }
+DataEntryScreen FieldLink:hover {
+    background: $boost;
+    pointer: pointer;
+}
 DataEntryScreen #form {
+    width: 1fr;
     padding: 0 1;
     align-horizontal: center;
 }

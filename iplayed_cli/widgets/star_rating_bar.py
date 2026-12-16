@@ -12,9 +12,9 @@ class StarRating(Widget, can_focus=True):
             self.rating = rating
 
     DEFAULT_CSS = """
-    StarRating { height: auto; border: tall $panel; }
-    StarRating:focus { border: tall $accent; }
-    StarRating Horizontal { height: 1; }
+    StarRating { height: auto; }
+    StarRating Horizontal { height: 3; border: tall $panel; }
+    StarRating:focus Horizontal { border: tall $accent; }
     StarRating .star { width: 1fr; text-align: center; color: $text-muted; }
     StarRating .selected { color: $warning; }
     StarRating .hovered { text-style: bold; color: $accent; }

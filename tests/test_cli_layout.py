@@ -31,6 +31,39 @@ def assert_visible(cli, widget):
             assert cli.get_widget_at(col, row)[0] is widget
 
 
+async def test_field_list_tracks_focus_and_omits_unavailable_fields(cli, data_entry_factory):
+    async with cli.run_test(size=(90, 24)) as pilot:
+        await cli.push_screen(DataEntryScreen(data_entry_factory()))
+        await pilot.pause()
+        sidebar = cli.screen.query_one("#field-list")
+        labels = list(sidebar.query(Static))
+        assert [label.content for label in labels] == [
+            "Hours played (H)", "Rating (R)", "Details (D)", "Completion date (C)", "Release date (Y)", "Review (V)",
+        ]
+        title = cli.screen.query_one("#game-title")
+        assert labels[0].region.x == title.content_region.x
+        assert labels[0].region.y == title.region.bottom + 1
+        assert labels[0].styles.color == title.styles.color
+        assert list(sidebar.query(".active")) == [labels[0]]
+        await pilot.press("tab")
+        assert list(sidebar.query(".active")) == [labels[0]]
+        await pilot.press("tab")
+        assert list(sidebar.query(".active")) == [labels[1]]
+        await pilot.press("y", "tab")
+        assert list(sidebar.query(".active")) == [labels[4]]
+        await pilot.press("tab", "tab")
+        assert list(sidebar.query(".active")) == [labels[5]]
+        await pilot.press("tab")
+        assert not sidebar.query(".active")
+        await pilot.click(labels[5])
+        assert cli.focused.id == "review"
+        assert_visible(cli, cli.focused)
+        await pilot.click(labels[0])
+        assert cli.focused.id == "hours_played-input"
+        assert_visible(cli, cli.focused)
+        assert list(sidebar.query(".active")) == [labels[0]]
+
+
 async def test_live_resize_and_keyboard_navigation(cli, data_entry_factory):
     entry = data_entry_factory(
         name="[Game] " * 40,
@@ -44,30 +77,37 @@ async def test_live_resize_and_keyboard_navigation(cli, data_entry_factory):
             assert_visible(cli, button)
         await cli.push_screen(DataEntryScreen(entry))
         await pilot.pause()
-        assert cli.focused.id == "platforms-list"
-        await pilot.press("l", "end", "space")
-        assert cli.focused.selected == ["DLC 49"]
-        await pilot.press("t", "tab", "tab", "shift+tab")
-        assert cli.focused.id == "month"
-        await pilot.press("tab", "tab")
+        assert cli.focused.id == "hours_played-input"
+        await pilot.press("tab")
+        assert cli.focused.id == "default_hours"
+        assert_visible(cli, cli.focused)
+        await pilot.press("tab")
         assert cli.focused.id == "rating"
         await pilot.pause(0.3)
         await pilot.click("#star-7")
         assert cli.screen.query_one("#rating").value == 7
-        await pilot.press("r", "tab", *"pdltrh")
+        await pilot.press("r", "tab")
+        assert cli.focused.id == "dlcs-list"
+        await pilot.press("end", "space")
+        assert cli.focused.selected == ["DLC 49"]
+        await pilot.press("tab")
+        assert cli.focused.id == "details-list"
+        await pilot.press("tab")
+        assert cli.focused.id == "platforms-list"
+        await pilot.press("tab")
+        assert cli.focused.id == "day"
+        await pilot.press("tab", "tab", "tab")
+        assert cli.focused.id == "release-day"
+        await pilot.press("tab", "tab", "tab", *"pdlcrhyv")
         for size in [(80, 24), (120, 40), (160, 50), (48, 16), (40, 15)]:
             await pilot.resize_terminal(*size)
             await pilot.pause()
             assert cli.focused.id == "review"
-            assert cli.focused.text == "pdltrh"
+            assert cli.focused.text == "pdlcrhyv"
             assert_visible(cli, cli.focused)
             for button in cli.screen.query("#actions Button"):
                 assert button.region.height == 3
                 assert_visible(cli, button)
-        await pilot.press("tab", "tab")
-        await pilot.pause(0.3)
-        assert cli.focused.id == "default_hours"
-        assert_visible(cli, cli.focused)
         await pilot.click("#cancel")
         assert cli.focused.id == "completions"
 
@@ -83,13 +123,13 @@ async def test_save_validates_and_preserves_favorite(cli, data_entry_factory, co
         screen.query_one("#month", Input).value = "2"
         screen.query_one("#hours_played-input", Input).value = "-1"
         await pilot.press("ctrl+s")
-        assert cli.focused.id == "day"
-        assert "date" in str(screen.query_one("#error", Static).content)
-        cli.focused.value = "28"
-        await pilot.press("ctrl+s")
         assert cli.focused.id == "hours_played-input"
         save.assert_not_called()
         cli.focused.value = "2.5"
+        await pilot.press("ctrl+s")
+        assert cli.focused.id == "day"
+        assert "date" in str(screen.query_one("#error", Static).content)
+        cli.focused.value = "28"
         await pilot.press("ctrl+s")
         saved = save.call_args.args[0].completion
         assert saved.is_favorite and saved.rating == 7 and saved.hours_played == 2.5
@@ -98,7 +138,7 @@ async def test_save_validates_and_preserves_favorite(cli, data_entry_factory, co
 async def test_table_round_trip_and_delete(cli, data_entry_factory, completions_db):
     completions_db.completions = [data_entry_factory(i, name=f"Game {i}") for i in range(3)]
     async with cli.run_test() as pilot:
-        await pilot.press("1", "down", "enter", "r", "tab", "a", "enter", "b", "ctrl+s")
+        await pilot.press("1", "down", "enter", "tab", "v", "a", "enter", "b", "ctrl+s")
         table = cli.screen.local
         assert cli.focused is table.table
         assert table.get_selected_entry().completion.review == "a\nb"

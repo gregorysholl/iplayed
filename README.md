@@ -60,7 +60,7 @@ Use **Tab** / **Shift+Tab** to move between controls and **Esc** to go back.
 
 - **Completions:** **F** opens the filter. Enter a name and press **Enter** to search locally, falling back to IGDB if there are no matches. **G** searches IGDB for the submitted name even when local matches exist. **Esc** clears the search.
 - **Tables:** **Enter** or **E** opens the selected game. **X** prompts before deleting a completion. Sort local games by name (**N**), hours (**W**), release date (**Y**), completion date (**Q**) or rating (**R**). Repeat to reverse the order.
-- **Editor:** Outside input fields, jump to platforms (**P**), details (**D**), DLC (**L**), release date (**Y**), completion date (**T**), rating (**R**) or hours (**H**). Use **Space** to toggle list items and **←** / **→** to adjust the rating. **Ctrl+S** saves; **Esc** cancels.
+- **Editor:** Outside input fields, jump to hours (**H**), rating (**R**), DLC (**L**), details (**D**), platforms (**P**), completion date (**C**), release date (**Y**) or review (**V**). Use **Space** to toggle list items and **←** / **→** to adjust the rating. **Ctrl+S** saves; **Esc** cancels.
 - **Release date:** `game.released_at` defaults to the UTC date of IGDB's `game.first_release_date` timestamp when available. Edit it or clear all three fields to leave it unknown. Refreshing IGDB metadata preserves the saved date.
 - **Company credits:** IGDB searches and refreshes populate `game.developers` and `game.publishers` with company IDs and names. Each list contains one entry per company and defaults to `[]` when IGDB has no credits for that role.
 

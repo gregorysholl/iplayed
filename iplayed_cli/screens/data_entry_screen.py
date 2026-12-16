@@ -4,9 +4,9 @@ from data_schema import DataEntry
 from file_persistence import completions_db
 from screens.confirm_screen import ConfirmScreen
 from textual.binding import Binding
-from textual.containers import Horizontal, Vertical, VerticalScroll
+from textual.containers import Horizontal, Vertical, VerticalGroup, VerticalScroll
 from textual.screen import Screen
-from textual.widgets import Button, Footer, Header, Input, SelectionList, Static, TextArea
+from textual.widgets import Button, Footer, Header, Input, Static, TextArea
 from widgets.date_picker import DatePicker
 from widgets.hours_played_input import HoursPlayedInput
 from widgets.platform_picker import CheckboxInput
@@ -23,13 +23,22 @@ DETAILS = [
     CheckboxOption(1, "All achievements unlocked", "all_achievements_unlocked"),
 ]
 SHORTCUTS = {
-    "p": "platforms-list", "d": "details-list", "l": "dlcs-list", "t": "day",
-    "y": "release-day", "r": "rating", "h": "hours_played-input",
+    "p": "platforms-list", "d": "details-list", "l": "dlcs-list", "c": "day",
+    "y": "release-day", "r": "rating", "h": "hours_played-input", "v": "review",
 }
 
 
+class FieldLink(Static):
+    def __init__(self, label: str, key: str):
+        super().__init__(f"{label} ({key.upper()})")
+        self.target = SHORTCUTS[key]
+
+    def on_click(self):
+        self.screen.query_one(f"#{self.target}").focus()
+
+
 class DataEntryScreen(Screen):
-    AUTO_FOCUS = ""
+    AUTO_FOCUS = "#hours_played-input"
     CSS_PATH = "data_entry.tcss"
     BINDINGS = [
         ("ctrl+s", "save_and_close", "Save"),
@@ -42,28 +51,35 @@ class DataEntryScreen(Screen):
         self.data = data
         self.existing = existing
 
-    def compose(self):
+    def editor_fields(self):
         game, completion = self.data.game, self.data.completion
+        yield FieldLink("Hours played", "h"), HoursPlayedInput(default=completion.hours_played, game_name=game.name, title="Hours played")
+        yield FieldLink("Rating", "r"), StarRating("Rating · ← / → or click", completion.rating, id="rating")
+        if game.dlcs:
+            yield FieldLink("Additional content", "l"), CheckboxInput("Additional content", game.dlcs, completion.played_dlcs, id="dlcs")
+        selected = [opt for opt in DETAILS if getattr(completion, opt.store_field)]
+        yield FieldLink("Details", "d"), CheckboxInput("Details", DETAILS, selected, id="details")
+        if game.platforms:
+            yield FieldLink("Platforms", "p"), CheckboxInput("Platforms", game.platforms, completion.played_platforms)
+        yield FieldLink("Completion date", "c"), DatePicker("Completion date · DD / MM / YYYY", completion.completed_at, id="completion_date")
+        yield FieldLink("Release date", "y"), DatePicker(
+            "Release date · DD / MM / YYYY", game.released_at,
+            id="release_date", required=False, prefix="release-",
+        )
+        yield FieldLink("Review", "v"), VerticalGroup(Static("Review"), TextArea(completion.review or "", id="review"))
+
+    def compose(self):
+        self.field_items = list(self.editor_fields())
         yield Header()
-        yield Static(game.name, markup=False, id="game-title")
-        with VerticalScroll(id="form", can_focus=False):
-            with Vertical(id="fields"):
-                if game.platforms:
-                    yield CheckboxInput("Platforms (P)", game.platforms, completion.played_platforms)
-                selected = [opt for opt in DETAILS if getattr(completion, opt.store_field)]
-                yield CheckboxInput("Details (D)", DETAILS, selected, id="details")
-                if game.dlcs:
-                    yield CheckboxInput("Additional content (L)", game.dlcs, completion.played_dlcs, id="dlcs")
-                yield DatePicker(
-                    "Release date (Y) · DD / MM / YYYY", game.released_at,
-                    id="release_date", required=False, prefix="release-",
-                )
-                yield DatePicker("Completion date (T) · DD / MM / YYYY", completion.completed_at, id="completion_date")
-                yield StarRating("Rating (R) · ← / → or click", completion.rating, id="rating")
-                review = TextArea(completion.review or "", id="review")
-                review.border_title = "Review"
-                yield review
-                yield HoursPlayedInput(default=completion.hours_played, game_name=game.name, title="Hours played (H)")
+        yield Static(self.data.game.name, markup=False, id="game-title")
+        with Horizontal(id="editor"):
+            with VerticalScroll(id="field-list", can_focus=False):
+                for label, _ in self.field_items:
+                    yield label
+            with VerticalScroll(id="form", can_focus=False):
+                with Vertical(id="fields"):
+                    for _, field in self.field_items:
+                        yield field
         yield Static("", id="error", markup=False)
         with Horizontal(id="actions"):
             yield Button("Save", id="save", variant="primary")
@@ -72,24 +88,23 @@ class DataEntryScreen(Screen):
                 yield Button("Delete", id="delete", variant="error")
         yield Footer(show_command_palette=False)
 
-    def on_mount(self):
-        self.query_one(SelectionList).focus(scroll_visible=False)
-
     def on_resize(self, event):
+        self.query_one("#field-list").display = event.size.width >= 64
         self.call_after_refresh(self.reveal_field)
 
     def on_descendant_focus(self, event):
         self.call_after_refresh(self.reveal_field)
 
     def reveal_field(self):
-        """Keep the label with its control, including after a terminal resize."""
-        target = self.focused
-        if isinstance(target, (Input, SelectionList)):
-            target = target.parent
-        if isinstance(target, Horizontal) and target.id != "actions":
-            target = target.parent
-        if target and self.query_one("#form") in target.ancestors:
-            self.scroll_to_widget(target, animate=False, immediate=True)
+        """Keep the focused field and its sidebar label visible together."""
+        sidebar = self.query_one("#field-list")
+        for label, field in self.field_items:
+            active = field.has_focus_within
+            label.set_class(active, "active")
+            if active:
+                self.query_one("#form").scroll_to_widget(field, animate=False, immediate=True)
+                if sidebar.display:
+                    sidebar.scroll_to_widget(label, animate=False, immediate=True)
 
     def check_action(self, action, parameters):
         if action == "jump":
@@ -127,10 +142,11 @@ class DataEntryScreen(Screen):
         completion = self.query_one("#completion_date", DatePicker)
         hours = self.query_one(HoursPlayedInput)
         field = hours.query_one(Input)
-        error = release.error() or completion.error()
         result = field.validate(field.value)
-        if not error and result and not result.is_valid:
+        if result and not result.is_valid:
             error = field, result.failure_descriptions[0]
+        else:
+            error = completion.error() or release.error()
         if error:
             invalid, message = error
             self.query_one("#error", Static).update(message)

@@ -138,8 +138,8 @@ class GameDataTableBase(Widget):
 
 class CompletionsTable(GameDataTableBase):
     title = "Completions"
-    columns = ("Game (N)", "Hours (W)", "Released (Y)", "Completed (Q)", "Rating (R)", "Platforms")
-    sort_types = (SortType.NAME, SortType.HOURS_PLAYED, SortType.RELEASE_DATE, SortType.COMPLETION_DATE, SortType.RATING)
+    columns = ("Game (N)", "Hours (W)", "Rating (R)", "Completed (Q)", "Released (Y)", "Platforms")
+    sort_types = (SortType.NAME, SortType.HOURS_PLAYED, SortType.RATING, SortType.COMPLETION_DATE, SortType.RELEASE_DATE)
     BINDINGS = [
         ("x", "delete", "Del"),
         Binding("n", "sort_by_name", show=False),
@@ -154,9 +154,9 @@ class CompletionsTable(GameDataTableBase):
         return (
             Text(entry.game.name),
             f"{completion.hours_played:g}" if completion.hours_played is not None else "—",
-            entry.game.released_at.isoformat() if entry.game.released_at else "—",
-            humanize.naturaldate(completion.completed_at),
             str(completion.rating) if completion.rating is not None else "—",
+            humanize.naturaldate(completion.completed_at),
+            entry.game.released_at.isoformat() if entry.game.released_at else "—",
             Text(", ".join(completion.played_platforms_names) or "—"),
         )
 

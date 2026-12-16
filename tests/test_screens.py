@@ -167,7 +167,7 @@ class TestDataEntryScreen:
             screen.query_one("#review", TextArea).text = " \n "
 
             # scroll the form so the button row is visible, then click Save
-            screen.query_one(VerticalScroll).scroll_end(animate=False)
+            screen.query_one("#form", VerticalScroll).scroll_end(animate=False)
             await pilot.pause()
             await pilot.click("#save")
             await pilot.pause()
@@ -202,7 +202,7 @@ class TestDataEntryScreen:
             await pilot.pause()
             screen = app.screen
             # scroll the form so the button row is visible, then click Delete
-            screen.query_one(VerticalScroll).scroll_end(animate=False)
+            screen.query_one("#form", VerticalScroll).scroll_end(animate=False)
             await pilot.pause()
             await pilot.click("#delete")
             await pilot.pause()
@@ -240,7 +240,7 @@ class TestDataEntryScreen:
         async with app.run_test() as pilot:
             await pilot.pause()
             screen = app.screen
-            await pilot.press("r")
+            await pilot.press("tab", "r")
             await pilot.pause()
             assert screen.query_one(StarRating).has_focus
             await pilot.press("p")
@@ -252,6 +252,8 @@ class TestDataEntryScreen:
             await pilot.press("l")
             await pilot.pause()
             assert screen.query_one("#dlcs-list", SelectionList).has_focus
+            await pilot.press("c")
+            assert screen.query_one("#day", Input).has_focus
 
     async def test_focus_shortcuts_are_ignored_while_review_has_focus(self, data_entry_factory):
         app = EntryApp(_entry_with_content(data_entry_factory))
@@ -263,9 +265,9 @@ class TestDataEntryScreen:
             review.focus()
             await pilot.pause()
             assert review.has_focus
-            for key in ("p", "d", "l", "t", "r", "h"):
+            for key in ("p", "d", "l", "c", "r", "h", "y", "v"):
                 await pilot.press(key)
                 await pilot.pause()
                 assert review.has_focus
                 assert app.focused is review
-            assert review.text == "pdltrh"
+            assert review.text == "pdlcrhyv"
