@@ -1,7 +1,6 @@
 from datetime import date
 from enum import Enum
 
-import humanize
 from data_schema import DataEntry
 from file_persistence import completions_db
 from rich.text import Text
@@ -155,7 +154,7 @@ class CompletionsTable(GameDataTableBase):
             Text(entry.game.name),
             f"{completion.hours_played:g}" if completion.hours_played is not None else "—",
             str(completion.rating) if completion.rating is not None else "—",
-            humanize.naturaldate(completion.completed_at),
+            completion.completed_at.isoformat(),
             entry.game.released_at.isoformat() if entry.game.released_at else "—",
             Text(", ".join(completion.played_platforms_names) or "—"),
         )

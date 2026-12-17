@@ -94,6 +94,7 @@ async def test_live_resize_and_keyboard_navigation(cli, data_entry_factory):
         assert cli.focused.id == "details-list"
         await pilot.press("tab")
         assert cli.focused.id == "platforms-list"
+        assert cli.focused.selected == ["PC"]
         await pilot.press("tab")
         assert cli.focused.id == "day"
         await pilot.press("tab", "tab", "tab")
