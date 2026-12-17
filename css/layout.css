@@ -276,10 +276,8 @@ main > .mako-window:first-child:has([data-games-search-input]),
     visibility: hidden;
 }
 
-@media (hover: hover) {
-    [data-game-card]:hover > .mako-cursor {
-        visibility: visible;
-    }
+[data-game-card]:hover > .mako-cursor {
+    visibility: visible;
 }
 
 .game-details {
