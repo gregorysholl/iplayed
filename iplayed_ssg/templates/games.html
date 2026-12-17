@@ -13,5 +13,7 @@
 {% block main %}
 {% set games = paginator.pages | default(value=section.pages) %}
 {% set enable_search = true %}
+{% set enable_layout_switch = true %}
+{% set show_card_cursor = true %}
 {% include "partials/games_list.html" %}
 {% endblock %}

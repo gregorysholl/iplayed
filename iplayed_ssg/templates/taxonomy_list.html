@@ -4,13 +4,7 @@
 
 {% block main %}
 {% if terms %}
-<div class="taxonomy-toolbar">
-    <div class="mako-window">
-        {% include "partials/layout_switch.html" %}
-    </div>
-</div>
-
-<div class="mako-window mako-list" data-taxonomy-list>
+<div class="mako-window mako-list taxonomy-list">
     {% for term in terms %}
     <a class="taxonomy-link mako-list-item" href="{{ term.permalink | safe }}">
         <span>{{ labels::term(name=term.name, kind=taxonomy.name) }}</span>

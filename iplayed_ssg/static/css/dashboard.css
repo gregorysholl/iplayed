@@ -94,6 +94,7 @@
 }
 
 #monthly-heatmap button {
+    --count-width: 2ch;
     justify-content: space-between;
     padding-inline-end: 6px;
 }
