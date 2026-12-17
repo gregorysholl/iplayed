@@ -129,8 +129,6 @@
                 if (count) {
                     const badge = document.createElement('span');
                     badge.className = 'mako-badge';
-                    if (count >= 6) badge.classList.add('mako-badge--yellow');
-                    else if (count >= 3) badge.classList.add('mako-badge--cyan');
                     badge.textContent = count;
                     button.appendChild(badge);
                 }
