@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "dotenv>=0.9.9",
-    "howlongtobeatpy==1.0.20",
+    "howlongtobeatpy==1.0.25",
     "httpx>=0.28.1",
     "humanize>=4.12.3",
     "pydantic>=2.11.5",
