@@ -84,6 +84,44 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Persona 5</title>
+        <published>2017-05-19T00:00:00+00:00</published>
+        <updated>2017-05-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/persona-5/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/persona-5/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/persona-5/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Nights of Azure</title>
+        <published>2017-04-04T00:00:00+00:00</published>
+        <updated>2017-04-04T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/nights-of-azure/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/nights-of-azure/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/nights-of-azure/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>NieR:Automata</title>
         <published>2017-03-17T00:00:00+00:00</published>
         <updated>2017-03-17T00:00:00+00:00</updated>
@@ -157,6 +195,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/dark-souls-iii/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/dark-souls-iii/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Grand Theft Auto V</title>
+        <published>2014-12-01T00:00:00+00:00</published>
+        <updated>2014-12-01T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-v/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/grand-theft-auto-v/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-v/"></content>
         
     </entry>
 </feed>

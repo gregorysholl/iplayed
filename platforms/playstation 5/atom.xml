@@ -102,4 +102,23 @@
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/elden-ring/"></content>
         
     </entry>
+    <entry xml:lang="en">
+        <title>God of War</title>
+        <published>2018-04-29T00:00:00+00:00</published>
+        <updated>2018-04-29T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/god-of-war--1/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/god-of-war--1/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/god-of-war--1/"></content>
+        
+    </entry>
 </feed>

@@ -5,8 +5,27 @@
     <link rel="self" type="application/atom+xml" href="https://gregorysholl.github.io/iplayed/genres/card & board game/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-06-16T00:00:00+00:00</updated>
+    <updated>2026-06-19T00:00:00+00:00</updated>
     <id>https://gregorysholl.github.io/iplayed/genres/card & board game/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Tabletop Simulator</title>
+        <published>2026-06-19T00:00:00+00:00</published>
+        <updated>2026-06-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/tabletop-simulator/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/tabletop-simulator/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/tabletop-simulator/"></content>
+        
+    </entry>
     <entry xml:lang="en">
         <title>Slay the Spire II</title>
         <published>2026-06-16T00:00:00+00:00</published>
@@ -81,6 +100,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/slay-the-spire/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/slay-the-spire/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Poy Poy</title>
+        <published>2001-02-01T00:00:00+00:00</published>
+        <updated>2001-02-01T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/poy-poy/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/poy-poy/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/poy-poy/"></content>
         
     </entry>
 </feed>

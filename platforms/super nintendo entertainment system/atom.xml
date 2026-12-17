@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>iPlayed - super nintendo entertainment system</title>
+    <subtitle>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://gregorysholl.github.io/iplayed/platforms/super nintendo entertainment system/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2001-06-16T00:00:00+00:00</updated>
+    <id>https://gregorysholl.github.io/iplayed/platforms/super nintendo entertainment system/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Disney&#x27;s Aladdin</title>
+        <published>2001-06-16T00:00:00+00:00</published>
+        <updated>2001-06-16T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/disney-s-aladdin/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/disney-s-aladdin/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/disney-s-aladdin/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Animaniacs</title>
+        <published>1998-12-02T00:00:00+00:00</published>
+        <updated>1998-12-02T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/animaniacs/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/animaniacs/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/animaniacs/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Donkey Kong Country 3: Dixie Kong&#x27;s Double Trouble!</title>
+        <published>1998-09-20T00:00:00+00:00</published>
+        <updated>1998-09-20T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/donkey-kong-country-3-dixie-kong-s-double-trouble/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/donkey-kong-country-3-dixie-kong-s-double-trouble/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/donkey-kong-country-3-dixie-kong-s-double-trouble/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Mighty Morphin Power Rangers: The Movie</title>
+        <published>1998-05-14T00:00:00+00:00</published>
+        <updated>1998-05-14T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/mighty-morphin-power-rangers-the-movie/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/mighty-morphin-power-rangers-the-movie/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/mighty-morphin-power-rangers-the-movie/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Todd McFarlane&#x27;s Spawn: The Video Game</title>
+        <published>1997-07-18T00:00:00+00:00</published>
+        <updated>1997-07-18T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/todd-mcfarlanes-spawn-the-video-game/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/todd-mcfarlanes-spawn-the-video-game/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/todd-mcfarlanes-spawn-the-video-game/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Top Gear</title>
+        <published>1997-06-07T00:00:00+00:00</published>
+        <updated>1997-06-07T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/top-gear/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/top-gear/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/top-gear/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Super Mario World</title>
+        <published>1996-08-08T00:00:00+00:00</published>
+        <updated>1996-08-08T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/super-mario-world/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/super-mario-world/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/super-mario-world/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Rock n&#x27; Roll Racing</title>
+        <published>1996-06-19T00:00:00+00:00</published>
+        <updated>1996-06-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/rock-n-roll-racing/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/rock-n-roll-racing/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/rock-n-roll-racing/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Super Mario Kart</title>
+        <published>1996-06-05T00:00:00+00:00</published>
+        <updated>1996-06-05T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/super-mario-kart/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/super-mario-kart/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/super-mario-kart/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Donkey Kong Country</title>
+        <published>1995-11-05T00:00:00+00:00</published>
+        <updated>1995-11-05T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/donkey-kong-country/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/donkey-kong-country/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/donkey-kong-country/"></content>
+        
+    </entry>
+</feed>

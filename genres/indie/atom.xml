@@ -27,6 +27,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Palworld</title>
+        <published>2026-07-26T00:00:00+00:00</published>
+        <updated>2026-07-26T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/palworld/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/palworld/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/palworld/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Barony</title>
         <published>2026-07-24T00:00:00+00:00</published>
         <updated>2026-07-24T00:00:00+00:00</updated>
@@ -46,6 +65,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>PowerWash Simulator</title>
+        <published>2026-07-19T00:00:00+00:00</published>
+        <updated>2026-07-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/powerwash-simulator/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/powerwash-simulator/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/powerwash-simulator/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Bento Blocks</title>
         <published>2026-07-10T00:00:00+00:00</published>
         <updated>2026-07-10T00:00:00+00:00</updated>
@@ -62,6 +100,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/bento-blocks/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/bento-blocks/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Tabletop Simulator</title>
+        <published>2026-06-19T00:00:00+00:00</published>
+        <updated>2026-06-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/tabletop-simulator/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/tabletop-simulator/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/tabletop-simulator/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -176,6 +233,101 @@
         <id>https://gregorysholl.github.io/iplayed/games/holocure-save-the-fans--1/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/holocure-save-the-fans--1/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Dredge</title>
+        <published>2024-11-30T00:00:00+00:00</published>
+        <updated>2024-11-30T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/dredge/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/dredge/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/dredge/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Factorio</title>
+        <published>2024-09-23T00:00:00+00:00</published>
+        <updated>2024-09-23T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/factorio/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/factorio/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/factorio/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Tetris Effect: Connected</title>
+        <published>2024-09-10T00:00:00+00:00</published>
+        <updated>2024-09-10T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/tetris-effect-connected/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/tetris-effect-connected/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/tetris-effect-connected/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Rocket League</title>
+        <published>2024-08-14T00:00:00+00:00</published>
+        <updated>2024-08-14T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/rocket-league/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/rocket-league/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/rocket-league/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>SpaceChem</title>
+        <published>2024-08-14T00:00:00+00:00</published>
+        <updated>2024-08-14T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/spacechem/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/spacechem/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/spacechem/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -328,6 +480,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/the-witness/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/the-witness/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>To the Moon</title>
+        <published>2015-07-25T00:00:00+00:00</published>
+        <updated>2015-07-25T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/to-the-moon/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/to-the-moon/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/to-the-moon/"></content>
         
     </entry>
 </feed>

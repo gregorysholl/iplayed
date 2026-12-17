@@ -26,4 +26,23 @@
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/kingdom-hearts-3d-dream-drop-distance/"></content>
         
     </entry>
+    <entry xml:lang="en">
+        <title>Grand Theft Auto: London 1969</title>
+        <published>2000-02-01T00:00:00+00:00</published>
+        <updated>2000-02-01T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-london-1969/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/grand-theft-auto-london-1969/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-london-1969/"></content>
+        
+    </entry>
 </feed>

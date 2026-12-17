@@ -27,6 +27,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Tetris Effect: Connected</title>
+        <published>2024-09-10T00:00:00+00:00</published>
+        <updated>2024-09-10T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/tetris-effect-connected/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/tetris-effect-connected/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/tetris-effect-connected/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Vampire Survivors</title>
         <published>2023-12-09T00:00:00+00:00</published>
         <updated>2023-12-09T00:00:00+00:00</updated>
@@ -62,6 +81,82 @@
         <id>https://gregorysholl.github.io/iplayed/games/cuphead/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/cuphead/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Grand Theft Auto: Vice City</title>
+        <published>2003-06-06T00:00:00+00:00</published>
+        <updated>2003-06-06T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-vice-city/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/grand-theft-auto-vice-city/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-vice-city/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Disney&#x27;s Aladdin</title>
+        <published>2001-06-16T00:00:00+00:00</published>
+        <updated>2001-06-16T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/disney-s-aladdin/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/disney-s-aladdin/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/disney-s-aladdin/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Tekken 3</title>
+        <published>2000-04-06T00:00:00+00:00</published>
+        <updated>2000-04-06T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/tekken-3--1/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/tekken-3--1/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/tekken-3--1/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Super Mario Kart</title>
+        <published>1996-06-05T00:00:00+00:00</published>
+        <updated>1996-06-05T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/super-mario-kart/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/super-mario-kart/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/super-mario-kart/"></content>
         
     </entry>
 </feed>

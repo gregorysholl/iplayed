@@ -5,8 +5,27 @@
     <link rel="self" type="application/atom+xml" href="https://gregorysholl.github.io/iplayed/platforms/playstation 2/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2009-06-10T00:00:00+00:00</updated>
+    <updated>2009-07-24T00:00:00+00:00</updated>
     <id>https://gregorysholl.github.io/iplayed/platforms/playstation 2/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Tomb Raider: Underworld</title>
+        <published>2009-07-24T00:00:00+00:00</published>
+        <updated>2009-07-24T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/tomb-raider-underworld--2/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/tomb-raider-underworld--2/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/tomb-raider-underworld--2/"></content>
+        
+    </entry>
     <entry xml:lang="en">
         <title>Final Fantasy XII</title>
         <published>2009-06-10T00:00:00+00:00</published>
@@ -24,6 +43,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/final-fantasy-xii/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/final-fantasy-xii/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Tomb Raider: Legend</title>
+        <published>2008-12-10T00:00:00+00:00</published>
+        <updated>2008-12-10T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/tomb-raider-legend--5/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/tomb-raider-legend--5/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/tomb-raider-legend--5/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -46,6 +84,139 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Naruto: Uzumaki Chronicles 2</title>
+        <published>2008-11-03T00:00:00+00:00</published>
+        <updated>2008-11-03T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/naruto-uzumaki-chronicles-2/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/naruto-uzumaki-chronicles-2/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/naruto-uzumaki-chronicles-2/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Dragon Ball Z: Budokai Tenkaichi 3</title>
+        <published>2008-09-03T00:00:00+00:00</published>
+        <updated>2008-09-03T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/dragon-ball-z-budokai-tenkaichi-3/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/dragon-ball-z-budokai-tenkaichi-3/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/dragon-ball-z-budokai-tenkaichi-3/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Naruto Shippuden: Ultimate Ninja 5</title>
+        <published>2008-05-09T00:00:00+00:00</published>
+        <updated>2008-05-09T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/naruto-shippuden-ultimate-ninja-5/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/naruto-shippuden-ultimate-ninja-5/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/naruto-shippuden-ultimate-ninja-5/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Guitar Hero III: Legends of Rock</title>
+        <published>2007-12-05T00:00:00+00:00</published>
+        <updated>2007-12-05T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/guitar-hero-iii-legends-of-rock/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/guitar-hero-iii-legends-of-rock/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/guitar-hero-iii-legends-of-rock/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Naruto: Ultimate Ninja 3</title>
+        <published>2007-10-14T00:00:00+00:00</published>
+        <updated>2007-10-14T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/naruto-ultimate-ninja-3/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/naruto-ultimate-ninja-3/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/naruto-ultimate-ninja-3/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>God of War II</title>
+        <published>2007-05-13T00:00:00+00:00</published>
+        <updated>2007-05-13T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/god-of-war-ii/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/god-of-war-ii/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/god-of-war-ii/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Naruto: Uzumaki Chronicles</title>
+        <published>2007-03-26T00:00:00+00:00</published>
+        <updated>2007-03-26T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/naruto-uzumaki-chronicles/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/naruto-uzumaki-chronicles/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/naruto-uzumaki-chronicles/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Kingdom Hearts II</title>
         <published>2006-06-29T00:00:00+00:00</published>
         <updated>2006-06-29T00:00:00+00:00</updated>
@@ -62,6 +233,234 @@
         <id>https://gregorysholl.github.io/iplayed/games/kingdom-hearts-ii/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/kingdom-hearts-ii/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>X-Men Legends II: Rise of Apocalypse</title>
+        <published>2006-04-03T00:00:00+00:00</published>
+        <updated>2006-04-03T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/x-men-legends-ii-rise-of-apocalypse/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/x-men-legends-ii-rise-of-apocalypse/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/x-men-legends-ii-rise-of-apocalypse/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Star Wars: Battlefront II</title>
+        <published>2006-03-08T00:00:00+00:00</published>
+        <updated>2006-03-08T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/star-wars-battlefront-ii/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/star-wars-battlefront-ii/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/star-wars-battlefront-ii/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Shadow of the Colossus</title>
+        <published>2005-11-29T00:00:00+00:00</published>
+        <updated>2005-11-29T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/shadow-of-the-colossus/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/shadow-of-the-colossus/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/shadow-of-the-colossus/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>X2: Wolverine&#x27;s Revenge</title>
+        <published>2005-10-27T00:00:00+00:00</published>
+        <updated>2005-10-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/x2-wolverine-s-revenge/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/x2-wolverine-s-revenge/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/x2-wolverine-s-revenge/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Star Wars: Episode III - Revenge of the Sith</title>
+        <published>2005-10-12T00:00:00+00:00</published>
+        <updated>2005-10-12T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/star-wars-episode-iii-revenge-of-the-sith/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/star-wars-episode-iii-revenge-of-the-sith/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/star-wars-episode-iii-revenge-of-the-sith/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Grand Theft Auto: San Andreas</title>
+        <published>2005-08-09T00:00:00+00:00</published>
+        <updated>2005-08-09T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-san-andreas/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/grand-theft-auto-san-andreas/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-san-andreas/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>God of War</title>
+        <published>2005-05-11T00:00:00+00:00</published>
+        <updated>2005-05-11T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/god-of-war/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/god-of-war/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/god-of-war/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Dragon Ball Z: Budokai 3</title>
+        <published>2005-05-05T00:00:00+00:00</published>
+        <updated>2005-05-05T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/dragon-ball-z-budokai-3/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/dragon-ball-z-budokai-3/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/dragon-ball-z-budokai-3/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Prince of Persia: Warrior Within</title>
+        <published>2005-02-28T00:00:00+00:00</published>
+        <updated>2005-02-28T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/prince-of-persia-warrior-within/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/prince-of-persia-warrior-within/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/prince-of-persia-warrior-within/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Metal Gear Solid 3: Snake Eater</title>
+        <published>2005-01-20T00:00:00+00:00</published>
+        <updated>2005-01-20T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/metal-gear-solid-3-snake-eater/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/metal-gear-solid-3-snake-eater/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/metal-gear-solid-3-snake-eater/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Star Wars: Battlefront</title>
+        <published>2004-11-15T00:00:00+00:00</published>
+        <updated>2004-11-15T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/star-wars-battlefront/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/star-wars-battlefront/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/star-wars-battlefront/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Half-Life</title>
+        <published>2004-09-29T00:00:00+00:00</published>
+        <updated>2004-09-29T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/half-life--2/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/half-life--2/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/half-life--2/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -84,6 +483,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Dragon Ball Z: Budokai 2</title>
+        <published>2004-04-06T00:00:00+00:00</published>
+        <updated>2004-04-06T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/dragon-ball-z-budokai-2/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/dragon-ball-z-budokai-2/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/dragon-ball-z-budokai-2/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Final Fantasy X</title>
         <published>2004-04-05T00:00:00+00:00</published>
         <updated>2004-04-05T00:00:00+00:00</updated>
@@ -100,6 +518,120 @@
         <id>https://gregorysholl.github.io/iplayed/games/final-fantasy-x/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/final-fantasy-x/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Grand Theft Auto III</title>
+        <published>2003-12-18T00:00:00+00:00</published>
+        <updated>2003-12-18T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-iii/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/grand-theft-auto-iii/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-iii/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Tony Hawk&#x27;s Underground</title>
+        <published>2003-11-30T00:00:00+00:00</published>
+        <updated>2003-11-30T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/tony-hawk-s-underground/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/tony-hawk-s-underground/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/tony-hawk-s-underground/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Star Wars: Bounty Hunter</title>
+        <published>2003-11-10T00:00:00+00:00</published>
+        <updated>2003-11-10T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/star-wars-bounty-hunter/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/star-wars-bounty-hunter/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/star-wars-bounty-hunter/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Grand Theft Auto: Vice City</title>
+        <published>2003-06-06T00:00:00+00:00</published>
+        <updated>2003-06-06T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-vice-city/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/grand-theft-auto-vice-city/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-vice-city/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Tony Hawk&#x27;s Pro Skater 3</title>
+        <published>2003-06-02T00:00:00+00:00</published>
+        <updated>2003-06-02T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/tony-hawk-s-pro-skater-3/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/tony-hawk-s-pro-skater-3/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/tony-hawk-s-pro-skater-3/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Prince of Persia: The Sands of Time</title>
+        <published>2003-01-19T00:00:00+00:00</published>
+        <updated>2003-01-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/prince-of-persia-the-sands-of-time/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/prince-of-persia-the-sands-of-time/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/prince-of-persia-the-sands-of-time/"></content>
         
     </entry>
 </feed>

@@ -141,6 +141,63 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Dredge</title>
+        <published>2024-11-30T00:00:00+00:00</published>
+        <updated>2024-11-30T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/dredge/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/dredge/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/dredge/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Tetris Effect: Connected</title>
+        <published>2024-09-10T00:00:00+00:00</published>
+        <updated>2024-09-10T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/tetris-effect-connected/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/tetris-effect-connected/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/tetris-effect-connected/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Ori and the Blind Forest: Definitive Edition</title>
+        <published>2022-09-25T00:00:00+00:00</published>
+        <updated>2022-09-25T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/ori-and-the-blind-forest-definitive-edition/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/ori-and-the-blind-forest-definitive-edition/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/ori-and-the-blind-forest-definitive-edition/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Cuphead</title>
         <published>2022-08-22T00:00:00+00:00</published>
         <updated>2022-08-22T00:00:00+00:00</updated>
@@ -157,6 +214,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/cuphead/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/cuphead/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Ori and the Will of the Wisps</title>
+        <published>2022-08-11T00:00:00+00:00</published>
+        <updated>2022-08-11T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/ori-and-the-will-of-the-wisps/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/ori-and-the-will-of-the-wisps/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/ori-and-the-will-of-the-wisps/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -274,6 +350,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Persona 5</title>
+        <published>2017-05-19T00:00:00+00:00</published>
+        <updated>2017-05-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/persona-5/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/persona-5/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/persona-5/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>NieR:Automata</title>
         <published>2017-03-17T00:00:00+00:00</published>
         <updated>2017-03-17T00:00:00+00:00</updated>
@@ -331,6 +426,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>The Beatles: Rock Band</title>
+        <published>2011-04-23T00:00:00+00:00</published>
+        <updated>2011-04-23T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/the-beatles-rock-band/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/the-beatles-rock-band/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/the-beatles-rock-band/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Kingdom Hearts II Final Mix+</title>
         <published>2008-11-16T00:00:00+00:00</published>
         <updated>2008-11-16T00:00:00+00:00</updated>
@@ -347,6 +461,82 @@
         <id>https://gregorysholl.github.io/iplayed/games/kingdom-hearts-ii-final-mix-plus/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/kingdom-hearts-ii-final-mix-plus/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Half-Life 2</title>
+        <published>2008-04-04T00:00:00+00:00</published>
+        <updated>2008-04-04T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/half-life-2/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/half-life-2/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/half-life-2/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Guitar Hero III: Legends of Rock</title>
+        <published>2007-12-05T00:00:00+00:00</published>
+        <updated>2007-12-05T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/guitar-hero-iii-legends-of-rock/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/guitar-hero-iii-legends-of-rock/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/guitar-hero-iii-legends-of-rock/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>God of War II</title>
+        <published>2007-05-13T00:00:00+00:00</published>
+        <updated>2007-05-13T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/god-of-war-ii/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/god-of-war-ii/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/god-of-war-ii/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Naruto: Uzumaki Chronicles</title>
+        <published>2007-03-26T00:00:00+00:00</published>
+        <updated>2007-03-26T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/naruto-uzumaki-chronicles/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/naruto-uzumaki-chronicles/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/naruto-uzumaki-chronicles/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -369,6 +559,101 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Shadow of the Colossus</title>
+        <published>2005-11-29T00:00:00+00:00</published>
+        <updated>2005-11-29T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/shadow-of-the-colossus/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/shadow-of-the-colossus/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/shadow-of-the-colossus/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Grand Theft Auto: San Andreas</title>
+        <published>2005-08-09T00:00:00+00:00</published>
+        <updated>2005-08-09T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-san-andreas/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/grand-theft-auto-san-andreas/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-san-andreas/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>God of War</title>
+        <published>2005-05-11T00:00:00+00:00</published>
+        <updated>2005-05-11T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/god-of-war/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/god-of-war/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/god-of-war/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Metal Gear Solid 3: Snake Eater</title>
+        <published>2005-01-20T00:00:00+00:00</published>
+        <updated>2005-01-20T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/metal-gear-solid-3-snake-eater/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/metal-gear-solid-3-snake-eater/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/metal-gear-solid-3-snake-eater/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Star Wars: Knights of the Old Republic</title>
+        <published>2004-10-13T00:00:00+00:00</published>
+        <updated>2004-10-13T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/star-wars-knights-of-the-old-republic/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/star-wars-knights-of-the-old-republic/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/star-wars-knights-of-the-old-republic/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Final Fantasy X</title>
         <published>2004-04-05T00:00:00+00:00</published>
         <updated>2004-04-05T00:00:00+00:00</updated>
@@ -385,6 +670,63 @@
         <id>https://gregorysholl.github.io/iplayed/games/final-fantasy-x/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/final-fantasy-x/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Grand Theft Auto: Vice City</title>
+        <published>2003-06-06T00:00:00+00:00</published>
+        <updated>2003-06-06T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-vice-city/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/grand-theft-auto-vice-city/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-vice-city/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Chrono Trigger</title>
+        <published>2003-03-17T00:00:00+00:00</published>
+        <updated>2003-03-17T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/chrono-trigger--4/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/chrono-trigger--4/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/chrono-trigger--4/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Prince of Persia: The Sands of Time</title>
+        <published>2003-01-19T00:00:00+00:00</published>
+        <updated>2003-01-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/prince-of-persia-the-sands-of-time/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/prince-of-persia-the-sands-of-time/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/prince-of-persia-the-sands-of-time/"></content>
         
     </entry>
 </feed>
