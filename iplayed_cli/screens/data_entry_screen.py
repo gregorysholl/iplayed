@@ -9,7 +9,7 @@ from textual.screen import Screen
 from textual.widgets import Button, Footer, Header, Input, Static, TextArea
 from widgets.date_picker import DatePicker
 from widgets.hours_played_input import HoursPlayedInput
-from widgets.platform_picker import CheckboxInput
+from widgets.platform_picker import CheckboxInput, platform_sort_key
 from widgets.star_rating_bar import StarRating
 
 
@@ -60,8 +60,9 @@ class DataEntryScreen(Screen):
         selected = [opt for opt in DETAILS if getattr(completion, opt.store_field)]
         yield FieldLink("Details", "d"), CheckboxInput("Details", DETAILS, selected, id="details")
         if game.platforms:
-            selected_platforms = game.platforms if len(game.platforms) == 1 else completion.played_platforms
-            yield FieldLink("Platforms", "p"), CheckboxInput("Platforms", game.platforms, selected_platforms)
+            platforms = sorted(game.platforms, key=platform_sort_key)
+            selected_platforms = platforms if len(platforms) == 1 else completion.played_platforms
+            yield FieldLink("Platforms", "p"), CheckboxInput("Platforms", platforms, selected_platforms)
         yield FieldLink("Completion date", "c"), DatePicker("Completion date · DD / MM / YYYY", completion.completed_at, id="completion_date")
         yield FieldLink("Release date", "y"), DatePicker(
             "Release date · DD / MM / YYYY", game.released_at,
