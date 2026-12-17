@@ -9,8 +9,12 @@
 
 {%- macro short_platforms(text) -%}
     {{- text | replace(from="PC (Microsoft Windows)", to="PC") | replace(from="pc (microsoft windows)", to="PC")
-        | replace(from="Nintendo 3ds", to="Nintendo 3DS")
-        | replace(from="nintendo 3ds", to="Nintendo 3DS")
+        | replace(from="Nintendo 3DS", to="3DS")
+        | replace(from="Nintendo 3ds", to="3DS")
+        | replace(from="nintendo 3ds", to="3DS")
+        | replace(from="PlayStation Portable", to="PSP")
+        | replace(from="Playstation Portable", to="PSP")
+        | replace(from="playstation portable", to="PSP")
         | replace(from="Super Nintendo Entertainment System", to="SNES")
         | replace(from="super nintendo entertainment system", to="SNES")
         | replace(from="Nintendo Entertainment System", to="NES")
@@ -21,7 +25,8 @@
     {%- set label = name | lower -%}
     {%- if kind == "rating" -%}{{ name }}/10
     {%- elif label == "pc (microsoft windows)" -%}PC
-    {%- elif label == "nintendo 3ds" -%}Nintendo 3DS
+    {%- elif label == "nintendo 3ds" -%}3DS
+    {%- elif label == "playstation portable" -%}PSP
     {%- elif label == "nintendo entertainment system" -%}NES
     {%- elif label == "super nintendo entertainment system" -%}SNES
     {%- elif label == "ios" -%}iOS
