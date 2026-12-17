@@ -7,13 +7,14 @@ from textual.widgets import SelectionList, Static
 PLATFORM_ORDER = (
     6, 13, 3,  # Windows, DOS, Linux
     7, 8, 9, 48, 167, 38, 46,  # PlayStation 1–5, PSP, Vita
-    58, 19, 4, 21, 5, 41, 130, 508,  # Super Famicom, SNES, N64, GameCube, Wii, Wii U, Switch 1–2
+    58, 19, 306,  # Super Famicom, SNES, Satellaview
+    4, 21, 5, 41, 130, 508,  # N64, GameCube, Wii, Wii U, Switch 1–2
     33, 22, 24, 137, 37,  # Game Boy, Color, Advance, New 3DS, 3DS
     11, 12, 49, 169,  # Xbox, 360, One, Series X|S
     29, 32, 23, 52,  # Mega Drive, Saturn, Dreamcast, Arcade
     34, 39, 74, 55,  # Android, iOS, Windows Phone, Legacy Mobile
-    82, 14, 386, 42, 306,  # Web, Mac, Meta Quest 2, N-Gage, Satellaview
-    390, 163, 170, 384, 385,  # PS VR2, SteamVR, Stadia, Oculus Quest, Oculus Rift
+    82, 14, 386, 42,  # Web, Mac, Meta Quest 2, N-Gage
+    163, 390, 170, 384, 385,  # SteamVR, PS VR2, Stadia, Oculus Quest, Oculus Rift
 )
 PLATFORM_RANK = {platform_id: rank for rank, platform_id in enumerate(PLATFORM_ORDER)}
 
