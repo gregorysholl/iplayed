@@ -544,7 +544,8 @@
                     (completionInfo.played_platforms || []).forEach((platform) => {
                         const name = platform?.name
                             ?.replace(/^pc \(microsoft windows\)$/i, 'PC')
-                            .replace(/^nintendo 3ds$/i, 'Nintendo 3DS')
+                            .replace(/^nintendo 3ds$/i, '3DS')
+                            .replace(/^playstation portable$/i, 'PSP')
                             .replace(/^super nintendo entertainment system$/i, 'SNES')
                             .replace(/^nintendo entertainment system$/i, 'NES') || 'Unknown platform';
                         platformCounts[name] = (platformCounts[name] || 0) + 1;
