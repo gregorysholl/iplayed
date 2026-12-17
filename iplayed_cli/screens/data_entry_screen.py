@@ -60,7 +60,8 @@ class DataEntryScreen(Screen):
         selected = [opt for opt in DETAILS if getattr(completion, opt.store_field)]
         yield FieldLink("Details", "d"), CheckboxInput("Details", DETAILS, selected, id="details")
         if game.platforms:
-            yield FieldLink("Platforms", "p"), CheckboxInput("Platforms", game.platforms, completion.played_platforms)
+            selected_platforms = game.platforms if len(game.platforms) == 1 else completion.played_platforms
+            yield FieldLink("Platforms", "p"), CheckboxInput("Platforms", game.platforms, selected_platforms)
         yield FieldLink("Completion date", "c"), DatePicker("Completion date · DD / MM / YYYY", completion.completed_at, id="completion_date")
         yield FieldLink("Release date", "y"), DatePicker(
             "Release date · DD / MM / YYYY", game.released_at,
