@@ -348,6 +348,10 @@ main > .mako-window:first-child:has([data-games-search-input]),
     min-width: 0;
     overflow-wrap: anywhere;
     color: #fff;
+}
+
+[data-game-card] .mako-card-title,
+[data-game-card] .game-materia {
     font-size: clamp(1.1em, 0.9em + 1vw, 1.5em);
 }
 
@@ -355,7 +359,8 @@ main > .mako-window:first-child:has([data-games-search-input]),
     display: flex;
     margin-inline-start: auto;
     flex-shrink: 0;
-    flex-wrap: wrap;
+    flex-wrap: wrap-reverse;
+    align-items: flex-end;
     justify-content: flex-end;
     gap: 0.5rem;
     min-width: min-content;
@@ -365,8 +370,9 @@ main > .mako-window:first-child:has([data-games-search-input]),
 .game-materia {
     display: flex;
     flex-shrink: 0;
-    /* Match the 14px trailing padding plus 4px of transparent image edge. */
-    margin-block-start: calc(14px + 4px - 8px);
+    /* Center on the title's first line, even when the title wraps. */
+    block-size: 1lh;
+    align-items: center;
     image-rendering: pixelated;
 }
 
