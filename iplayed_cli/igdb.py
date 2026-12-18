@@ -1,4 +1,5 @@
 import asyncio
+import json
 import time
 from functools import cmp_to_key, partial
 from urllib.parse import urlencode
@@ -113,7 +114,7 @@ class IGDBClient:
     """
 
     def payload_for_search(self, query: str, limit: int, offset: int) -> str:
-        return self.base_payload + f'search "{query}"; limit {limit}; offset {offset};'
+        return self.base_payload + f'search {json.dumps(query, ensure_ascii=False)}; limit {limit}; offset {offset};'
 
     def payload_for_id(self, game_id: int) -> str:
         return self.base_payload + f"where id = {game_id};"
@@ -174,9 +175,22 @@ class IGDBClient:
         }
         payload = self.payload_for_search(query, limit, offset)
         async with httpx.AsyncClient() as client:
-            response = await client.post(url, headers=headers, data=payload)
+            response = await client.post(url, headers=headers, content=payload)
+            response.raise_for_status()
             data = response.json()
+            # IGDB can omit exact titles even when its relevance results don't fill the page.
+            if offset == 0:
+                title = json.dumps(query, ensure_ascii=False)
+                exact = self.base_payload + f"where name ~ {title}; limit {limit};"
+                try:
+                    response = await client.post(url, headers=headers, content=exact)
+                    response.raise_for_status()
+                except httpx.HTTPError:
+                    pass  # Keep the original search results if the extra lookup fails.
+                else:
+                    data = response.json() + data
         games = [_parse_game(game) for game in data]
+        games = list({game.id: game for game in games}.values())[:limit]
         games = sorted(games, key=cmp_to_key(partial(compare, query)))
         return BaseIGDBSearchResults(limit=limit, offset=offset, results=games)
 

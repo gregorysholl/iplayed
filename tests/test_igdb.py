@@ -56,13 +56,16 @@ def mock_igdb_http(monkeypatch):
         body = request.content.decode("utf-8")
         if "where id = 99999" in body:
             return httpx.Response(200, json=[])
+        if "where name ~" in body and state["exact"] is not None:
+            return httpx.Response(200, json=state["exact"])
         return httpx.Response(200, json=state["games"])
 
     real_client = httpx.Client
     real_async_client = httpx.AsyncClient
 
-    def install(games_payload):
+    def install(games_payload, *, exact=None):
         state["games"] = games_payload
+        state["exact"] = exact
         monkeypatch.setattr(
             igdb.httpx,
             "Client",
@@ -316,6 +319,17 @@ class TestClientEndpoints:
         assert game_request.headers["Client-ID"] == "test-client-id"
         assert game_request.headers["Authorization"] == "Bearer mock-token"
         assert 'search "test game"; limit 30; offset 0;' in game_request.content.decode("utf-8")
+
+    async def test_partial_page_includes_missing_exact_titles_once(self, mock_igdb_http):
+        ps1 = {**GAME_ALPHA, "_id": 8719, "name": "Blade"}
+        gbc = {**GAME_BETA, "_id": 122191, "name": "Blade"}
+        seen = mock_igdb_http([gbc, GAME_ALPHA], exact=[ps1, gbc])
+        client = igdb.IGDBClient("cid", "secret")
+
+        results = await client.game_search("blade", limit=3)
+
+        assert 'where name ~ "blade"; limit 3;' in seen[-1].content.decode()
+        assert [game.id for game in results.results] == [8719, 122191, 123]
 
     async def test_game_search_custom_limit_and_offset(self, mock_igdb_http):
         mock_igdb_http([GAME_ALPHA])
