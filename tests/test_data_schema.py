@@ -118,13 +118,13 @@ class TestPersonalCompletion:
             PersonalCompletion(rating=rating)
 
     def test_completion_date_rejects_null(self):
-        with pytest.raises(ValueError, match="completed_at"):
-            PersonalCompletion(completed_at=None)
+        with pytest.raises(ValueError, match="last_played_at"):
+            PersonalCompletion(last_played_at=None)
 
     def test_legacy_timestamp_keeps_local_day(self):
-        completion = PersonalCompletion.model_validate({"completed_at": "2024-01-01T00:15:00+09:00"})
+        completion = PersonalCompletion.model_validate({"last_played_at": "2024-01-01T00:15:00+09:00"})
         saved = completion.model_dump(mode="json")
-        assert saved["completed_at"] == "2024-01-01"
+        assert saved["last_played_at"] == "2024-01-01"
         assert "completion_date" not in saved
 
 
@@ -153,7 +153,7 @@ class TestDataEntry:
         assert entry.completion.played_platforms == []
         assert entry.completion.played_dlcs == []
         assert entry.completion.is_favorite is False
-        assert before <= entry.completion.completed_at <= after
+        assert before <= entry.completion.last_played_at <= after
 
     def test_selection_refs_filters_options_by_selected_names(self):
         entry = DataEntry.from_base_igdb_game(make_game())

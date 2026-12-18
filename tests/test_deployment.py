@@ -16,7 +16,7 @@ INITIAL_COMPLETIONS = (
         [
             {
                 "game": {"id": 1, "slug": "test-game", "name": "Test Game"},
-                "completion": {"completed_at": "2024-01-01", "hours_played": 2.0},
+                "completion": {"last_played_at": "2024-01-01", "hours_played": 2.0},
             }
         ],
         indent=4,
@@ -29,7 +29,7 @@ MODIFIED_COMPLETIONS = (
         [
             {
                 "game": {"id": 2, "slug": "other-game", "name": "Other Game"},
-                "completion": {"completed_at": "2024-02-02", "hours_played": 5.0},
+                "completion": {"last_played_at": "2024-02-02", "hours_played": 5.0},
             }
         ],
         indent=4,

@@ -64,7 +64,7 @@ generate_feeds = false
 
 # Your own data.
 [extra]
-completed_at="2025-01-01"
+last_played_at="2025-01-01"
 +++
 
 ## Content

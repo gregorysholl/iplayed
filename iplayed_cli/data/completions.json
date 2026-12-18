@@ -191,7 +191,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-12-13",
+            "last_played_at": "2026-12-13",
             "hours_played": 10.2,
             "played_platforms": [
                 {
@@ -201,6 +201,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 10
@@ -482,7 +483,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-12-08",
+            "last_played_at": "2026-12-08",
             "hours_played": 28.5,
             "played_platforms": [
                 {
@@ -492,6 +493,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -680,7 +682,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-11-21",
+            "last_played_at": "2026-11-21",
             "hours_played": 23.5,
             "played_platforms": [
                 {
@@ -690,6 +692,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -868,7 +871,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-11-09",
+            "last_played_at": "2026-11-09",
             "hours_played": 30.0,
             "played_platforms": [
                 {
@@ -878,6 +881,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -1072,7 +1076,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-10-29",
+            "last_played_at": "2026-10-29",
             "hours_played": 58.0,
             "played_platforms": [
                 {
@@ -1082,6 +1086,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 8
@@ -1401,7 +1406,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-10-02",
+            "last_played_at": "2026-10-02",
             "hours_played": 103.2,
             "played_platforms": [
                 {
@@ -1411,6 +1416,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -1531,7 +1537,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-08-29",
+            "last_played_at": "2026-08-29",
             "hours_played": 29.6,
             "played_platforms": [
                 {
@@ -1541,6 +1547,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -1824,7 +1831,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-07-26",
+            "last_played_at": "2026-07-26",
             "hours_played": 40.7,
             "played_platforms": [
                 {
@@ -1834,6 +1841,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -2550,7 +2558,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-07-24",
+            "last_played_at": "2026-07-24",
             "hours_played": 10.7,
             "played_platforms": [
                 {
@@ -2560,6 +2568,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -2902,7 +2911,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-07-19",
+            "last_played_at": "2026-07-19",
             "hours_played": 57.9,
             "played_platforms": [
                 {
@@ -2912,6 +2921,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -3017,7 +3027,7 @@
             "publishers": []
         },
         "completion": {
-            "completed_at": "2026-07-10",
+            "last_played_at": "2026-07-10",
             "hours_played": 6.8,
             "played_platforms": [
                 {
@@ -3027,6 +3037,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 6
@@ -3275,7 +3286,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-06-20",
+            "last_played_at": "2026-06-20",
             "hours_played": 13.7,
             "played_platforms": [
                 {
@@ -3285,6 +3296,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -3727,7 +3739,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-06-19",
+            "last_played_at": "2026-06-19",
             "hours_played": 191.1,
             "played_platforms": [
                 {
@@ -3746,6 +3758,7 @@
                 }
             ],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -3931,7 +3944,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-06-16",
+            "last_played_at": "2026-06-16",
             "hours_played": 143.2,
             "played_platforms": [
                 {
@@ -3941,6 +3954,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -4386,7 +4400,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-04-19",
+            "last_played_at": "2026-04-19",
             "hours_played": 54.8,
             "played_platforms": [
                 {
@@ -4396,6 +4410,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -4588,7 +4603,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-03-28",
+            "last_played_at": "2026-03-28",
             "hours_played": 35.3,
             "played_platforms": [
                 {
@@ -4598,6 +4613,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -4711,7 +4727,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-03-18",
+            "last_played_at": "2026-03-18",
             "hours_played": 74.5,
             "played_platforms": [
                 {
@@ -4721,6 +4737,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 10
@@ -4967,7 +4984,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-02-13",
+            "last_played_at": "2026-02-13",
             "hours_played": 181.2,
             "played_platforms": [
                 {
@@ -4977,6 +4994,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 8
@@ -5380,7 +5398,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-02-03",
+            "last_played_at": "2026-02-03",
             "hours_played": 252.3,
             "played_platforms": [
                 {
@@ -5390,6 +5408,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 6
@@ -5570,7 +5589,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2026-01-06",
+            "last_played_at": "2026-01-06",
             "hours_played": 145.5,
             "played_platforms": [
                 {
@@ -5580,6 +5599,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 7
@@ -5827,7 +5847,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2025-12-04",
+            "last_played_at": "2025-12-04",
             "hours_played": 22.0,
             "played_platforms": [
                 {
@@ -5837,6 +5857,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 6
@@ -6036,7 +6057,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2025-11-13",
+            "last_played_at": "2025-11-13",
             "hours_played": 39.5,
             "played_platforms": [
                 {
@@ -6046,6 +6067,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 8
@@ -6156,7 +6178,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2025-10-12",
+            "last_played_at": "2025-10-12",
             "hours_played": 12.6,
             "played_platforms": [
                 {
@@ -6166,6 +6188,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -6694,7 +6717,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2025-08-03",
+            "last_played_at": "2025-08-03",
             "hours_played": 63.3,
             "played_platforms": [
                 {
@@ -6704,6 +6727,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 9
@@ -7013,7 +7037,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2025-06-25",
+            "last_played_at": "2025-06-25",
             "hours_played": 60.9,
             "played_platforms": [
                 {
@@ -7040,6 +7064,7 @@
                 }
             ],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 9
@@ -7245,7 +7270,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2025-06-15",
+            "last_played_at": "2025-06-15",
             "hours_played": 73.4,
             "played_platforms": [
                 {
@@ -7255,6 +7280,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 6
@@ -7512,7 +7538,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2025-05-02",
+            "last_played_at": "2025-05-02",
             "hours_played": 86.4,
             "played_platforms": [
                 {
@@ -7526,6 +7552,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -7755,7 +7782,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2025-03-28",
+            "last_played_at": "2025-03-28",
             "hours_played": 20.5,
             "played_platforms": [
                 {
@@ -7765,6 +7792,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 10
@@ -8085,7 +8113,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2025-02-25",
+            "last_played_at": "2025-02-25",
             "hours_played": 59.9,
             "played_platforms": [
                 {
@@ -8095,6 +8123,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -8243,7 +8272,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2025-01-20",
+            "last_played_at": "2025-01-20",
             "hours_played": 24.8,
             "played_platforms": [
                 {
@@ -8253,6 +8282,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -8451,7 +8481,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2025-01-19",
+            "last_played_at": "2025-01-19",
             "hours_played": 6.8,
             "played_platforms": [
                 {
@@ -8461,6 +8491,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -8707,7 +8738,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2025-01-17",
+            "last_played_at": "2025-01-17",
             "hours_played": 14.1,
             "played_platforms": [
                 {
@@ -8717,6 +8748,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -9090,7 +9122,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2024-11-30",
+            "last_played_at": "2024-11-30",
             "hours_played": 19.4,
             "played_platforms": [
                 {
@@ -9109,6 +9141,7 @@
                 }
             ],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -9321,7 +9354,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2024-10-13",
+            "last_played_at": "2024-10-13",
             "hours_played": 42.5,
             "played_platforms": [
                 {
@@ -9331,6 +9364,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -9507,7 +9541,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2024-09-30",
+            "last_played_at": "2024-09-30",
             "hours_played": 59.0,
             "played_platforms": [
                 {
@@ -9517,6 +9551,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -9783,7 +9818,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2024-09-23",
+            "last_played_at": "2024-09-23",
             "hours_played": 39.0,
             "played_platforms": [
                 {
@@ -9793,6 +9828,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -10059,7 +10095,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2024-09-10",
+            "last_played_at": "2024-09-10",
             "hours_played": 31.3,
             "played_platforms": [
                 {
@@ -10069,6 +10105,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -10546,7 +10583,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2024-08-14",
+            "last_played_at": "2024-08-14",
             "hours_played": 248.8,
             "played_platforms": [
                 {
@@ -10556,6 +10593,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -10842,7 +10880,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2024-08-14",
+            "last_played_at": "2024-08-14",
             "hours_played": 49.6,
             "played_platforms": [
                 {
@@ -10852,6 +10890,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -11081,7 +11120,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2024-07-26",
+            "last_played_at": "2024-07-26",
             "hours_played": 44.7,
             "played_platforms": [
                 {
@@ -11091,6 +11130,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -11422,7 +11462,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2024-03-06",
+            "last_played_at": "2024-03-06",
             "hours_played": 45.4,
             "played_platforms": [
                 {
@@ -11432,6 +11472,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -11662,7 +11703,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2024-01-03",
+            "last_played_at": "2024-01-03",
             "hours_played": 20.0,
             "played_platforms": [
                 {
@@ -11672,6 +11713,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -12006,7 +12048,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2023-12-09",
+            "last_played_at": "2023-12-09",
             "hours_played": 93.4,
             "played_platforms": [
                 {
@@ -12025,6 +12067,7 @@
                 }
             ],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 9
@@ -12197,7 +12240,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2023-08-01",
+            "last_played_at": "2023-08-01",
             "hours_played": 77.4,
             "played_platforms": [
                 {
@@ -12207,6 +12250,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -12433,7 +12477,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2023-06-17",
+            "last_played_at": "2023-06-17",
             "hours_played": 100.0,
             "played_platforms": [
                 {
@@ -12443,6 +12487,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -12700,7 +12745,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2023-01-24",
+            "last_played_at": "2023-01-24",
             "hours_played": 50.0,
             "played_platforms": [
                 {
@@ -12710,6 +12755,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -12868,7 +12914,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2022-09-25",
+            "last_played_at": "2022-09-25",
             "hours_played": 11.3,
             "played_platforms": [
                 {
@@ -12878,6 +12924,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -13401,7 +13448,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2022-08-22",
+            "last_played_at": "2022-08-22",
             "hours_played": 17.5,
             "played_platforms": [
                 {
@@ -13411,6 +13458,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -13592,7 +13640,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2022-08-11",
+            "last_played_at": "2022-08-11",
             "hours_played": 11.3,
             "played_platforms": [
                 {
@@ -13602,6 +13650,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -13975,7 +14024,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2022-07-03",
+            "last_played_at": "2022-07-03",
             "hours_played": 40.1,
             "played_platforms": [
                 {
@@ -13990,6 +14039,7 @@
                 }
             ],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -14572,7 +14622,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2022-04-03",
+            "last_played_at": "2022-04-03",
             "hours_played": 370.0,
             "played_platforms": [
                 {
@@ -14591,6 +14641,7 @@
                 }
             ],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 10
@@ -14997,7 +15048,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2021-11-27",
+            "last_played_at": "2021-11-27",
             "hours_played": 52.5,
             "played_platforms": [
                 {
@@ -15007,6 +15058,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -15182,7 +15234,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2021-10-28",
+            "last_played_at": "2021-10-28",
             "hours_played": 55.9,
             "played_platforms": [
                 {
@@ -15192,6 +15244,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -15415,7 +15468,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2021-09-19",
+            "last_played_at": "2021-09-19",
             "hours_played": 16.6,
             "played_platforms": [
                 {
@@ -15425,6 +15478,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -15610,7 +15664,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2021-08-28",
+            "last_played_at": "2021-08-28",
             "hours_played": 50.2,
             "played_platforms": [
                 {
@@ -15620,6 +15674,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -15976,7 +16031,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2021-07-07",
+            "last_played_at": "2021-07-07",
             "hours_played": 26.9,
             "played_platforms": [
                 {
@@ -15986,6 +16041,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 9
@@ -16495,7 +16551,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2021-06-18",
+            "last_played_at": "2021-06-18",
             "hours_played": 38.6,
             "played_platforms": [
                 {
@@ -16509,6 +16565,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -16822,7 +16879,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2020-08-30",
+            "last_played_at": "2020-08-30",
             "hours_played": 97.8,
             "played_platforms": [
                 {
@@ -16832,6 +16889,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -17045,7 +17103,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2020-08-27",
+            "last_played_at": "2020-08-27",
             "hours_played": 50.8,
             "played_platforms": [
                 {
@@ -17055,6 +17113,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -17388,7 +17447,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2020-07-18",
+            "last_played_at": "2020-07-18",
             "hours_played": 24.8,
             "played_platforms": [
                 {
@@ -17398,6 +17457,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -17622,7 +17682,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2020-07-08",
+            "last_played_at": "2020-07-08",
             "hours_played": 63.9,
             "played_platforms": [
                 {
@@ -17632,6 +17692,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -17870,7 +17931,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2020-05-16",
+            "last_played_at": "2020-05-16",
             "hours_played": 15.4,
             "played_platforms": [
                 {
@@ -17880,6 +17941,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -18068,7 +18130,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2020-03-05",
+            "last_played_at": "2020-03-05",
             "hours_played": 27.6,
             "played_platforms": [
                 {
@@ -18078,6 +18140,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -18316,7 +18379,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2019-12-16",
+            "last_played_at": "2019-12-16",
             "hours_played": 103.7,
             "played_platforms": [
                 {
@@ -18330,6 +18393,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -18474,7 +18538,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2019-10-11",
+            "last_played_at": "2019-10-11",
             "hours_played": 21.0,
             "played_platforms": [
                 {
@@ -18484,6 +18548,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -18952,7 +19017,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2019-10-02",
+            "last_played_at": "2019-10-02",
             "hours_played": 80.0,
             "played_platforms": [
                 {
@@ -18962,6 +19027,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": null
@@ -19268,7 +19334,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2019-05-19",
+            "last_played_at": "2019-05-19",
             "hours_played": 73.5,
             "played_platforms": [
                 {
@@ -19278,6 +19344,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 10
@@ -19617,7 +19684,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2019-02-14",
+            "last_played_at": "2019-02-14",
             "hours_played": 40.0,
             "played_platforms": [
                 {
@@ -19632,6 +19699,7 @@
                 }
             ],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -19941,7 +20009,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2018-10-16",
+            "last_played_at": "2018-10-16",
             "hours_played": 30.0,
             "played_platforms": [
                 {
@@ -19951,6 +20019,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -20376,7 +20445,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2018-04-29",
+            "last_played_at": "2018-04-29",
             "hours_played": 50.0,
             "played_platforms": [
                 {
@@ -20390,6 +20459,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 9
@@ -20940,7 +21010,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2017-11-12",
+            "last_played_at": "2017-11-12",
             "hours_played": 90.0,
             "played_platforms": [
                 {
@@ -20963,6 +21033,7 @@
                 }
             ],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -21501,7 +21572,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2017-05-19",
+            "last_played_at": "2017-05-19",
             "hours_played": 98.0,
             "played_platforms": [
                 {
@@ -21511,6 +21582,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -21712,7 +21784,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2017-04-04",
+            "last_played_at": "2017-04-04",
             "hours_played": 42.0,
             "played_platforms": [
                 {
@@ -21722,6 +21794,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -22062,7 +22135,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2017-03-17",
+            "last_played_at": "2017-03-17",
             "hours_played": 85.0,
             "played_platforms": [
                 {
@@ -22081,6 +22154,7 @@
                 }
             ],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 10
@@ -22375,7 +22449,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2017-01-26",
+            "last_played_at": "2017-01-26",
             "hours_played": 110.0,
             "played_platforms": [
                 {
@@ -22390,6 +22464,7 @@
                 }
             ],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 10
@@ -23037,7 +23112,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2017-01-21",
+            "last_played_at": "2017-01-21",
             "hours_played": 50.0,
             "played_platforms": [
                 {
@@ -23047,6 +23122,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 6
@@ -23144,7 +23220,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2016-12-02",
+            "last_played_at": "2016-12-02",
             "hours_played": 20.0,
             "played_platforms": [
                 {
@@ -23154,6 +23230,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -23559,7 +23636,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2016-05-10",
+            "last_played_at": "2016-05-10",
             "hours_played": 152.3,
             "played_platforms": [
                 {
@@ -23582,6 +23659,7 @@
                 }
             ],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -23728,7 +23806,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2015-12-20",
+            "last_played_at": "2015-12-20",
             "hours_played": 20.0,
             "played_platforms": [
                 {
@@ -23738,6 +23816,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 5
@@ -24166,7 +24245,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2015-07-25",
+            "last_played_at": "2015-07-25",
             "hours_played": 3.9,
             "played_platforms": [
                 {
@@ -24176,6 +24255,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 9
@@ -24382,7 +24462,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2015-05-01",
+            "last_played_at": "2015-05-01",
             "hours_played": 25.0,
             "played_platforms": [
                 {
@@ -24392,6 +24472,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -25610,7 +25691,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2014-12-01",
+            "last_played_at": "2014-12-01",
             "hours_played": 32.0,
             "played_platforms": [
                 {
@@ -25620,6 +25701,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -26200,7 +26282,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2012-10-14",
+            "last_played_at": "2012-10-14",
             "hours_played": 60.0,
             "played_platforms": [
                 {
@@ -26219,6 +26301,7 @@
                 }
             ],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -26391,7 +26474,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2012-07-16",
+            "last_played_at": "2012-07-16",
             "hours_played": 54.7,
             "played_platforms": [
                 {
@@ -26405,6 +26488,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -26742,7 +26826,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2012-04-28",
+            "last_played_at": "2012-04-28",
             "hours_played": 32.0,
             "played_platforms": [
                 {
@@ -26752,6 +26836,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -27131,7 +27216,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2011-08-02",
+            "last_played_at": "2011-08-02",
             "hours_played": 23.0,
             "played_platforms": [
                 {
@@ -27141,6 +27226,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -27295,7 +27381,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2011-05-05",
+            "last_played_at": "2011-05-05",
             "hours_played": 40.0,
             "played_platforms": [
                 {
@@ -27305,6 +27391,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -27506,7 +27593,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2011-04-23",
+            "last_played_at": "2011-04-23",
             "hours_played": 81.0,
             "played_platforms": [
                 {
@@ -27516,6 +27603,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -27987,7 +28075,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2010-09-16",
+            "last_played_at": "2010-09-16",
             "hours_played": 31.03,
             "played_platforms": [
                 {
@@ -27997,6 +28085,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -28185,7 +28274,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2010-07-23",
+            "last_played_at": "2010-07-23",
             "hours_played": 40.2,
             "played_platforms": [
                 {
@@ -28199,6 +28288,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -28884,7 +28974,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2010-07-17",
+            "last_played_at": "2010-07-17",
             "hours_played": 11.0,
             "played_platforms": [
                 {
@@ -28894,6 +28984,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -29140,7 +29231,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2010-06-16",
+            "last_played_at": "2010-06-16",
             "hours_played": 50.1,
             "played_platforms": [
                 {
@@ -29154,6 +29245,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -29416,7 +29508,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2009-12-12",
+            "last_played_at": "2009-12-12",
             "hours_played": 11.37,
             "played_platforms": [
                 {
@@ -29426,6 +29518,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -29536,7 +29629,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2009-07-24",
+            "last_played_at": "2009-07-24",
             "hours_played": 9.8,
             "played_platforms": [
                 {
@@ -29546,6 +29639,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 4
@@ -29941,7 +30035,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2009-07-15",
+            "last_played_at": "2009-07-15",
             "hours_played": 20.0,
             "played_platforms": [
                 {
@@ -29951,6 +30045,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -30638,7 +30733,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2009-06-10",
+            "last_played_at": "2009-06-10",
             "hours_played": 120.0,
             "played_platforms": [
                 {
@@ -30648,6 +30743,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -31041,7 +31137,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2009-06-06",
+            "last_played_at": "2009-06-06",
             "hours_played": 50.0,
             "played_platforms": [
                 {
@@ -31051,6 +31147,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -31458,7 +31555,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2009-04-02",
+            "last_played_at": "2009-04-02",
             "hours_played": 7.0,
             "played_platforms": [
                 {
@@ -31468,6 +31565,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -31620,7 +31718,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2008-12-10",
+            "last_played_at": "2008-12-10",
             "hours_played": 7.0,
             "played_platforms": [
                 {
@@ -31630,6 +31728,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -31740,7 +31839,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2008-11-16",
+            "last_played_at": "2008-11-16",
             "hours_played": 80.0,
             "played_platforms": [
                 {
@@ -31750,6 +31849,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": true,
             "review": null,
             "rating": 10
@@ -31911,7 +32011,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2008-11-03",
+            "last_played_at": "2008-11-03",
             "hours_played": 30.0,
             "played_platforms": [
                 {
@@ -31921,6 +32021,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -32052,7 +32153,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2008-09-03",
+            "last_played_at": "2008-09-03",
             "hours_played": 15.0,
             "played_platforms": [
                 {
@@ -32062,6 +32163,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -32224,7 +32326,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2008-05-21",
+            "last_played_at": "2008-05-21",
             "hours_played": 15.3,
             "played_platforms": [
                 {
@@ -32234,6 +32336,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -32343,7 +32446,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2008-05-09",
+            "last_played_at": "2008-05-09",
             "hours_played": 57.0,
             "played_platforms": [
                 {
@@ -32353,6 +32456,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -32951,7 +33055,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2008-04-22",
+            "last_played_at": "2008-04-22",
             "hours_played": 5.08,
             "played_platforms": [
                 {
@@ -32961,6 +33065,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -33515,7 +33620,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2008-04-10",
+            "last_played_at": "2008-04-10",
             "hours_played": 3.59,
             "played_platforms": [
                 {
@@ -33525,6 +33630,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -33851,7 +33957,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2008-04-04",
+            "last_played_at": "2008-04-04",
             "hours_played": 14.0,
             "played_platforms": [
                 {
@@ -33861,6 +33967,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -34286,7 +34393,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2007-12-05",
+            "last_played_at": "2007-12-05",
             "hours_played": 81.0,
             "played_platforms": [
                 {
@@ -34296,6 +34403,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -34489,7 +34597,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2007-10-14",
+            "last_played_at": "2007-10-14",
             "hours_played": 32.0,
             "played_platforms": [
                 {
@@ -34499,6 +34607,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -35084,7 +35193,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2007-05-13",
+            "last_played_at": "2007-05-13",
             "hours_played": 13.91,
             "played_platforms": [
                 {
@@ -35094,6 +35203,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -35239,7 +35349,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2007-03-26",
+            "last_played_at": "2007-03-26",
             "hours_played": 20.0,
             "played_platforms": [
                 {
@@ -35249,6 +35359,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -35476,7 +35587,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2006-06-29",
+            "last_played_at": "2006-06-29",
             "hours_played": 60.0,
             "played_platforms": [
                 {
@@ -35486,6 +35597,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -35715,7 +35827,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2006-05-10",
+            "last_played_at": "2006-05-10",
             "hours_played": 9.7,
             "played_platforms": [
                 {
@@ -35725,6 +35837,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 6
@@ -35992,7 +36105,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2006-04-03",
+            "last_played_at": "2006-04-03",
             "hours_played": 30.0,
             "played_platforms": [
                 {
@@ -36002,6 +36115,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -36203,7 +36317,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2006-03-08",
+            "last_played_at": "2006-03-08",
             "hours_played": 30.0,
             "played_platforms": [
                 {
@@ -36213,6 +36327,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -36730,11 +36845,12 @@
             ]
         },
         "completion": {
-            "completed_at": "2006-03-01",
+            "last_played_at": "2006-03-01",
             "hours_played": 10.5,
             "played_platforms": [],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -36951,7 +37067,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2005-11-29",
+            "last_played_at": "2005-11-29",
             "hours_played": 15.0,
             "played_platforms": [
                 {
@@ -36961,6 +37077,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -37150,7 +37267,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2005-10-27",
+            "last_played_at": "2005-10-27",
             "hours_played": 15.0,
             "played_platforms": [
                 {
@@ -37160,6 +37277,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -37387,7 +37505,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2005-10-12",
+            "last_played_at": "2005-10-12",
             "hours_played": 8.0,
             "played_platforms": [
                 {
@@ -37397,6 +37515,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -37979,7 +38098,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2005-08-09",
+            "last_played_at": "2005-08-09",
             "hours_played": 100.0,
             "played_platforms": [
                 {
@@ -37989,6 +38108,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -38590,7 +38710,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2005-05-11",
+            "last_played_at": "2005-05-11",
             "hours_played": 11.5,
             "played_platforms": [
                 {
@@ -38600,6 +38720,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -38821,7 +38942,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2005-05-05",
+            "last_played_at": "2005-05-05",
             "hours_played": 20.5,
             "played_platforms": [
                 {
@@ -38831,6 +38952,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -39350,7 +39472,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2005-02-28",
+            "last_played_at": "2005-02-28",
             "hours_played": 15.5,
             "played_platforms": [
                 {
@@ -39360,6 +39482,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -40315,7 +40438,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2005-01-20",
+            "last_played_at": "2005-01-20",
             "hours_played": 17.5,
             "played_platforms": [
                 {
@@ -40325,6 +40448,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -40698,7 +40822,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2004-11-15",
+            "last_played_at": "2004-11-15",
             "hours_played": 7.5,
             "played_platforms": [
                 {
@@ -40708,6 +40832,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -41345,7 +41470,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2004-10-13",
+            "last_played_at": "2004-10-13",
             "hours_played": 28.7,
             "played_platforms": [
                 {
@@ -41355,6 +41480,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -41704,7 +41830,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2004-10-01",
+            "last_played_at": "2004-10-01",
             "hours_played": 14.0,
             "played_platforms": [
                 {
@@ -41714,6 +41840,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -41813,7 +41940,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2004-09-29",
+            "last_played_at": "2004-09-29",
             "hours_played": 13.0,
             "played_platforms": [
                 {
@@ -41823,6 +41950,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -42316,7 +42444,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2004-05-16",
+            "last_played_at": "2004-05-16",
             "hours_played": 60.7,
             "played_platforms": [
                 {
@@ -42326,6 +42454,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -42485,7 +42614,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2004-04-06",
+            "last_played_at": "2004-04-06",
             "hours_played": 14.6,
             "played_platforms": [
                 {
@@ -42495,6 +42624,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -42845,7 +42975,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2004-04-05",
+            "last_played_at": "2004-04-05",
             "hours_played": 50.0,
             "played_platforms": [
                 {
@@ -42855,6 +42985,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -43257,7 +43388,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2003-12-18",
+            "last_played_at": "2003-12-18",
             "hours_played": 26.0,
             "played_platforms": [
                 {
@@ -43267,6 +43398,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -43590,7 +43722,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2003-11-30",
+            "last_played_at": "2003-11-30",
             "hours_played": 30.0,
             "played_platforms": [
                 {
@@ -43600,6 +43732,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -43789,7 +43922,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2003-11-10",
+            "last_played_at": "2003-11-10",
             "hours_played": 8.5,
             "played_platforms": [
                 {
@@ -43799,6 +43932,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -44331,7 +44465,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2003-06-06",
+            "last_played_at": "2003-06-06",
             "hours_played": 40.5,
             "played_platforms": [
                 {
@@ -44345,6 +44479,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -44620,7 +44755,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2003-06-02",
+            "last_played_at": "2003-06-02",
             "hours_played": 30.0,
             "played_platforms": [
                 {
@@ -44630,6 +44765,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -44828,7 +44964,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2003-03-17",
+            "last_played_at": "2003-03-17",
             "hours_played": 44.0,
             "played_platforms": [
                 {
@@ -44838,6 +44974,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -45365,7 +45502,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2003-01-19",
+            "last_played_at": "2003-01-19",
             "hours_played": 9.5,
             "played_platforms": [
                 {
@@ -45375,6 +45512,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 10
@@ -45644,7 +45782,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2002-08-25",
+            "last_played_at": "2002-08-25",
             "hours_played": 11.0,
             "played_platforms": [
                 {
@@ -45654,6 +45792,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -45801,11 +45940,12 @@
             ]
         },
         "completion": {
-            "completed_at": "2002-05-06",
+            "last_played_at": "2002-05-06",
             "hours_played": 13.0,
             "played_platforms": [],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -46002,7 +46142,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2001-12-08",
+            "last_played_at": "2001-12-08",
             "hours_played": 30.0,
             "played_platforms": [
                 {
@@ -46012,6 +46152,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -46321,7 +46462,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2001-11-10",
+            "last_played_at": "2001-11-10",
             "hours_played": 30.0,
             "played_platforms": [
                 {
@@ -46331,6 +46472,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -46728,7 +46870,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2001-07-09",
+            "last_played_at": "2001-07-09",
             "hours_played": 20.2,
             "played_platforms": [
                 {
@@ -46738,6 +46880,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 6
@@ -47059,7 +47202,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2001-07-09",
+            "last_played_at": "2001-07-09",
             "hours_played": 9.0,
             "played_platforms": [
                 {
@@ -47069,6 +47212,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -47218,7 +47362,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2001-07-08",
+            "last_played_at": "2001-07-08",
             "hours_played": 20.0,
             "played_platforms": [
                 {
@@ -47228,6 +47372,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 6
@@ -47587,7 +47732,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2001-06-16",
+            "last_played_at": "2001-06-16",
             "hours_played": 20.0,
             "played_platforms": [
                 {
@@ -47597,6 +47742,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -47878,7 +48024,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2001-04-19",
+            "last_played_at": "2001-04-19",
             "hours_played": 30.0,
             "played_platforms": [
                 {
@@ -47888,6 +48034,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -48288,7 +48435,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2001-03-12",
+            "last_played_at": "2001-03-12",
             "hours_played": 5.3,
             "played_platforms": [
                 {
@@ -48298,6 +48445,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -48474,7 +48622,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2001-02-01",
+            "last_played_at": "2001-02-01",
             "hours_played": 6.0,
             "played_platforms": [
                 {
@@ -48484,6 +48632,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 6
@@ -48714,7 +48863,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2000-06-18",
+            "last_played_at": "2000-06-18",
             "hours_played": 5.5,
             "played_platforms": [
                 {
@@ -48724,6 +48873,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -48831,7 +48981,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2000-04-15",
+            "last_played_at": "2000-04-15",
             "hours_played": 6.0,
             "played_platforms": [
                 {
@@ -48841,6 +48991,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -49126,7 +49277,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2000-04-06",
+            "last_played_at": "2000-04-06",
             "hours_played": 25.0,
             "played_platforms": [
                 {
@@ -49136,6 +49287,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -49395,7 +49547,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2000-03-25",
+            "last_played_at": "2000-03-25",
             "hours_played": 30.0,
             "played_platforms": [
                 {
@@ -49405,6 +49557,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -49588,7 +49741,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2000-03-07",
+            "last_played_at": "2000-03-07",
             "hours_played": 18.0,
             "played_platforms": [
                 {
@@ -49602,6 +49755,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -49761,7 +49915,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2000-02-01",
+            "last_played_at": "2000-02-01",
             "hours_played": 5.56,
             "played_platforms": [
                 {
@@ -49771,6 +49925,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 5
@@ -49922,7 +50077,7 @@
             ]
         },
         "completion": {
-            "completed_at": "2000-02-01",
+            "last_played_at": "2000-02-01",
             "hours_played": 5.78,
             "played_platforms": [
                 {
@@ -49932,6 +50087,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 6
@@ -50277,7 +50433,7 @@
             ]
         },
         "completion": {
-            "completed_at": "1999-08-05",
+            "last_played_at": "1999-08-05",
             "hours_played": 6.75,
             "played_platforms": [
                 {
@@ -50287,6 +50443,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -50460,7 +50617,7 @@
             ]
         },
         "completion": {
-            "completed_at": "1999-05-08",
+            "last_played_at": "1999-05-08",
             "hours_played": 5.0,
             "played_platforms": [
                 {
@@ -50470,6 +50627,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -50866,7 +51024,7 @@
             ]
         },
         "completion": {
-            "completed_at": "1999-02-02",
+            "last_played_at": "1999-02-02",
             "hours_played": 6.0,
             "played_platforms": [
                 {
@@ -50876,6 +51034,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -51079,7 +51238,7 @@
             ]
         },
         "completion": {
-            "completed_at": "1998-12-02",
+            "last_played_at": "1998-12-02",
             "hours_played": 3.0,
             "played_platforms": [
                 {
@@ -51089,6 +51248,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -51306,7 +51466,7 @@
             ]
         },
         "completion": {
-            "completed_at": "1998-10-01",
+            "last_played_at": "1998-10-01",
             "hours_played": 20.0,
             "played_platforms": [
                 {
@@ -51316,6 +51476,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 6
@@ -51788,7 +51949,7 @@
             ]
         },
         "completion": {
-            "completed_at": "1998-09-20",
+            "last_played_at": "1998-09-20",
             "hours_played": 4.5,
             "played_platforms": [
                 {
@@ -51798,6 +51959,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -51943,7 +52105,7 @@
             ]
         },
         "completion": {
-            "completed_at": "1998-05-14",
+            "last_played_at": "1998-05-14",
             "hours_played": 5.0,
             "played_platforms": [
                 {
@@ -51953,6 +52115,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 6
@@ -52074,7 +52237,7 @@
             ]
         },
         "completion": {
-            "completed_at": "1997-07-18",
+            "last_played_at": "1997-07-18",
             "hours_played": 3.0,
             "played_platforms": [
                 {
@@ -52084,6 +52247,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": false,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7
@@ -52241,7 +52405,7 @@
             ]
         },
         "completion": {
-            "completed_at": "1997-06-07",
+            "last_played_at": "1997-06-07",
             "hours_played": 14.0,
             "played_platforms": [
                 {
@@ -52251,6 +52415,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -52718,7 +52883,7 @@
             ]
         },
         "completion": {
-            "completed_at": "1996-08-08",
+            "last_played_at": "1996-08-08",
             "hours_played": 15.0,
             "played_platforms": [
                 {
@@ -52728,6 +52893,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -52931,7 +53097,7 @@
             ]
         },
         "completion": {
-            "completed_at": "1996-06-19",
+            "last_played_at": "1996-06-19",
             "hours_played": 16.0,
             "played_platforms": [
                 {
@@ -52941,6 +53107,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 8
@@ -53418,7 +53585,7 @@
             ]
         },
         "completion": {
-            "completed_at": "1996-06-05",
+            "last_played_at": "1996-06-05",
             "hours_played": 15.0,
             "played_platforms": [
                 {
@@ -53428,6 +53595,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 9
@@ -54098,7 +54266,7 @@
             ]
         },
         "completion": {
-            "completed_at": "1995-11-05",
+            "last_played_at": "1995-11-05",
             "hours_played": 3.8,
             "played_platforms": [
                 {
@@ -54108,6 +54276,7 @@
             ],
             "played_dlcs": [],
             "is_favorite": false,
+            "is_complete": true,
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 7

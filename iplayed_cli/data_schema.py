@@ -151,16 +151,17 @@ class BaseIGDBSearchResults(BaseModel):
 
 
 class PersonalCompletion(BaseModel):
-    completed_at: date = Field(default_factory=date.today)
+    last_played_at: date = Field(default_factory=date.today)
     hours_played: float | None = None
     played_platforms: List[BaseIGDBReference] = Field(default_factory=list)
     played_dlcs: List[BaseIGDBReference] = Field(default_factory=list)
     is_favorite: bool = False
+    is_complete: bool = False
     all_achievements_unlocked: bool = False
     review: str | None = None
     rating: int | None = Field(default=None, ge=1, le=10, strict=True)
 
-    @field_validator("completed_at", mode="before")
+    @field_validator("last_played_at", mode="before")
     @classmethod
     def read_legacy_completion_date(cls, value):
         # Preserve the local calendar day of legacy timestamps.
@@ -301,7 +302,7 @@ class DataEntry(pydantic.BaseModel):
 #         "version_parent": null,
 #     },
 #     "completion": {
-#         "completed_at": "2023-03-18",
+#         "last_played_at": "2023-03-18",
 #         "hours_played": null,
 #         "played_platforms": ["Android"],
 #         "is_favorite": false,

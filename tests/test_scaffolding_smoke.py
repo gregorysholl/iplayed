@@ -16,7 +16,7 @@ def test_data_entry_factory(data_entry_factory):
     assert entry.game.name == "Smoke Test Game"
     assert entry.game.url == "https://www.igdb.com/games/smoke-test-game"
     assert entry.completion is not None
-    assert entry.completion.completed_at is not None
+    assert entry.completion.last_played_at is not None
 
     payload = entry.model_dump(mode="json")
     assert payload["game"]["id"] == 42

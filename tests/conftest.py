@@ -61,7 +61,7 @@ def data_entry_factory():
             **game_kwargs,
         )
         completion_kwargs = {
-            "completed_at": date(2024, 1, 1),
+            "last_played_at": date(2024, 1, 1),
             "hours_played": 1.0,
             **(completion_kwargs or {}),
         }

@@ -49,15 +49,15 @@ function statsFixture() {
 const COMPLETIONS = [
   {
     game: { slug: 'celeste', name: 'Celeste', genres: [{ name: 'Platformer' }] },
-    completion: { completed_at: '2024-01-15', hours_played: 10, rating: 9, played_platforms: [{ name: 'PC' }] },
+    completion: { last_played_at: '2024-01-15', hours_played: 10, rating: 9, played_platforms: [{ name: 'PC' }] },
   },
   {
     game: { slug: 'hollow-knight', name: 'Hollow Knight', genres: [{ name: 'Metroidvania' }] },
-    completion: { completed_at: '2024-01-20', hours_played: 5, rating: null, played_platforms: [{ name: 'PC' }, { name: 'Switch' }] },
+    completion: { last_played_at: '2024-01-20', hours_played: 5, rating: null, played_platforms: [{ name: 'PC' }, { name: 'Switch' }] },
   },
   {
     game: { slug: 'mario-odyssey', name: 'Super Mario Odyssey', genres: [{ name: 'Platformer' }] },
-    completion: { completed_at: '2024-02-05', hours_played: 3, rating: 10, played_platforms: [{ name: 'Switch' }] },
+    completion: { last_played_at: '2024-02-05', hours_played: 3, rating: 10, played_platforms: [{ name: 'Switch' }] },
   },
 ];
 

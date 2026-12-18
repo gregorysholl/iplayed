@@ -86,7 +86,7 @@ def _game_entry(game_id: int, slug: str, name: str, platform: str, rating: int |
         ],
     )
     completion = PersonalCompletion(
-        completed_at=date(2024, 1, game_id),
+        last_played_at=date(2024, 1, game_id),
         hours_played=float(game_id),
         played_platforms=[BaseIGDBReference(_id=1, name=platform)],
         rating=rating,

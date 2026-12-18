@@ -436,7 +436,7 @@
                 row.append(coverEl, createGameLink(entry));
                 if (showDate) {
                     const dateEl = document.createElement('time');
-                    dateEl.dateTime = entry.completedAt.toISOString();
+                    dateEl.dateTime = entry.lastPlayedAt.toISOString();
                     dateEl.textContent = entry.displayDate;
                     row.appendChild(dateEl);
                 }
@@ -505,7 +505,7 @@
                 const genreHoursCounts = {};
                 const genreCounts = {};
                 const topGamesByGenre = {};
-                const recentCompletions = [];
+                const completedGames = [];
                 let totalHours = 0;
                 let earliestDate = null;
                 let latestDate = null;
@@ -517,38 +517,18 @@
                         return;
                     }
                     // Parse as local time so UTC offsets cannot shift the calendar day.
-                    const date = new Date(`${completionInfo.completed_at}T00:00:00`);
+                    const date = new Date(`${completionInfo.last_played_at}T00:00:00`);
                     if (Number.isNaN(date.getTime())) {
                         return;
                     }
                     const hoursPlayed = Number(completionInfo.hours_played) || 0;
                     const gameName = gameInfo.name || 'Unknown game';
 
-                    // track earliest / latest completion dates
+                    // track earliest / latest play dates
                     if (!earliestDate || date < earliestDate) earliestDate = date;
                     if (!latestDate || date > latestDate) latestDate = date;
 
                     const gamePermalink = gameInfo.slug ? `${gamesBaseUrl}${gameInfo.slug}/` : null;
-                    const game = {
-                        name: gameName,
-                        slug: gameInfo.slug,
-                        completedAt: date,
-                        cover: gameInfo.cover?.url || null,
-                        displayDate: date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }),
-                        permalink: gamePermalink
-                    };
-                    recentCompletions.push(game);
-
-                    (completionInfo.played_platforms || []).forEach((platform) => {
-                        const name = platform?.name
-                            ?.replace(/^pc \(microsoft windows\)$/i, 'PC')
-                            .replace(/^nintendo 3ds$/i, '3DS')
-                            .replace(/^playstation portable$/i, 'PSP')
-                            .replace(/^super nintendo entertainment system$/i, 'SNES')
-                            .replace(/^nintendo entertainment system$/i, 'NES') || 'Unknown platform';
-                        platformCounts[name] = (platformCounts[name] || 0) + 1;
-                    });
-
                     const rawRating = completionInfo.rating;
                     const bucket = Number.isInteger(rawRating) && rawRating >= 1 && rawRating <= 10
                         ? rawRating : 'Unrated';
@@ -564,17 +544,38 @@
                     });
 
                     totalHours += hoursPlayed;
+
+                    if (completionInfo.is_complete !== true) return;
+
+                    completedGames.push({
+                        name: gameName,
+                        slug: gameInfo.slug,
+                        lastPlayedAt: date,
+                        cover: gameInfo.cover?.url || null,
+                        displayDate: date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }),
+                        permalink: gamePermalink
+                    });
+
+                    (completionInfo.played_platforms || []).forEach((platform) => {
+                        const name = platform?.name
+                            ?.replace(/^pc \(microsoft windows\)$/i, 'PC')
+                            .replace(/^nintendo 3ds$/i, '3DS')
+                            .replace(/^playstation portable$/i, 'PSP')
+                            .replace(/^super nintendo entertainment system$/i, 'SNES')
+                            .replace(/^nintendo entertainment system$/i, 'NES') || 'Unknown platform';
+                        platformCounts[name] = (platformCounts[name] || 0) + 1;
+                    });
                 });
 
-                recentCompletions.sort((a, b) => b.completedAt - a.completedAt);
-                for (const game of recentCompletions) {
-                    const year = game.completedAt.getFullYear();
-                    const month = game.completedAt.getMonth();
+                completedGames.sort((a, b) => b.lastPlayedAt - a.lastPlayedAt);
+                for (const game of completedGames) {
+                    const year = game.lastPlayedAt.getFullYear();
+                    const month = game.lastPlayedAt.getMonth();
                     gamesByYearMonth[year] ??= {};
                     gamesByYearMonth[year][month] ??= [];
                     gamesByYearMonth[year][month].push(game);
                 }
-                const latestFive = recentCompletions.slice(0, 5);
+                const latestFive = completedGames.slice(0, 5);
 
                 // Compute months covered (inclusive)
                 let monthsCovered = 0;

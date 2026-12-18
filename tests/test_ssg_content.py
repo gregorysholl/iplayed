@@ -54,7 +54,7 @@ GAME_EXTRA_KEYS = {
     "subtitle",
     "playtime",
     "released_at",
-    "completed_at",
+    "last_played_at",
     "url_cover_small",
     "url_cover_big",
     "all_achievements_unlocked",
@@ -98,9 +98,9 @@ def game_pages(directory: Path) -> list[Path]:
 
 def completion_date(entry: dict) -> str:
     """The %Y-%m-%d completion date of a raw completions.json entry."""
-    completed_at = entry["completion"]["completed_at"]
-    assert completed_at, f"completion.completed_at missing for game {entry['game']['slug']!r}"
-    return date.fromisoformat(completed_at).isoformat()
+    last_played_at = entry["completion"]["last_played_at"]
+    assert last_played_at, f"completion.last_played_at missing for game {entry['game']['slug']!r}"
+    return date.fromisoformat(last_played_at).isoformat()
 
 
 def _completion_slugs() -> list[str]:
@@ -202,7 +202,7 @@ class TestFrontmatterContract:
         for key in (
             "subtitle",
             "playtime",
-            "completed_at",
+            "last_played_at",
             "url_cover_small",
             "url_cover_big",
             "review",
@@ -233,7 +233,7 @@ class TestCompletionsCorrespondence:
         expected_date = completion_date(entry)
         assert frontmatter["date"] == expected_date, f"{slug}.md: date != completion date {expected_date}"
         assert frontmatter["updated"] == expected_date, f"{slug}.md: updated != completion date {expected_date}"
-        assert frontmatter["extra"]["completed_at"] == expected_date
+        assert frontmatter["extra"]["last_played_at"] == expected_date
         assert frontmatter["extra"]["released_at"] == (game["released_at"] or "")
         assert frontmatter["extra"]["developers"] == [dev["name"] for dev in game["developers"]]
         assert "publishers" not in frontmatter["extra"]

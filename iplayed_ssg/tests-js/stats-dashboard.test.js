@@ -54,19 +54,19 @@ function statsFixture({ completionsUrl = '/completions.json', gamesBaseUrl = '/g
 const COMPLETIONS = [
   {
     game: { slug: 'celeste', name: 'Celeste', cover: { url: 'https://img.test/celeste.jpg' }, genres: [{ name: 'Platformer' }] },
-    completion: { completed_at: '2024-01-15', hours_played: 10, rating: 9, played_platforms: [{ name: 'PC' }] },
+    completion: { last_played_at: '2024-01-15', is_complete: true, hours_played: 10, rating: 9, played_platforms: [{ name: 'PC' }] },
   },
   {
     game: { slug: 'hollow-knight', name: 'Hollow Knight', genres: [{ name: 'Metroidvania' }] },
-    completion: { completed_at: '2024-01-20', hours_played: 5, rating: null, played_platforms: [{ name: 'PC' }, { name: 'Switch' }] },
+    completion: { last_played_at: '2024-01-20', is_complete: true, hours_played: 5, rating: null, played_platforms: [{ name: 'PC' }, { name: 'Switch' }] },
   },
   {
     game: { slug: 'mario-odyssey', name: 'Super Mario Odyssey', genres: [{ name: 'Platformer' }] },
-    completion: { completed_at: '2024-02-05', hours_played: 3, rating: 10, played_platforms: [{ name: 'Switch' }] },
+    completion: { last_played_at: '2024-02-05', is_complete: true, hours_played: 3, rating: 10, played_platforms: [{ name: 'Switch' }] },
   },
   {
     game: { slug: 'zelda-totk', name: 'Zelda: Tears of the Kingdom', genres: [{ name: 'Adventure' }] },
-    completion: { completed_at: '2025-03-10', hours_played: 20, rating: 8, played_platforms: [{ name: 'Switch' }] },
+    completion: { last_played_at: '2025-03-10', is_complete: true, hours_played: 20, rating: 8, played_platforms: [{ name: 'Switch' }] },
   },
 ];
 
@@ -128,8 +128,8 @@ describe('stats-dashboard.js', () => {
 
   it('renders "since YEAR" when all completions are in one year', async () => {
     const payload = [
-      { game: { slug: 'a', name: 'A', genres: [{ name: 'RPG' }] }, completion: { completed_at: '2024-06-01', hours_played: 4, rating: 5, played_platforms: [{ name: 'PC' }] } },
-      { game: { slug: 'b', name: 'B', genres: [{ name: 'RPG' }] }, completion: { completed_at: '2024-08-01', hours_played: 6, rating: null, played_platforms: [{ name: 'PC' }] } },
+      { game: { slug: 'a', name: 'A', genres: [{ name: 'RPG' }] }, completion: { last_played_at: '2024-06-01', hours_played: 4, rating: 5, played_platforms: [{ name: 'PC' }] } },
+      { game: { slug: 'b', name: 'B', genres: [{ name: 'RPG' }] }, completion: { last_played_at: '2024-08-01', hours_played: 6, rating: null, played_platforms: [{ name: 'PC' }] } },
     ];
     const { rangeEl, avgPerMonthCell } = await setup({ payload });
     expect(rangeEl.textContent).toBe('since 2024');
@@ -152,13 +152,16 @@ describe('stats-dashboard.js', () => {
     expect(monthDetail.open).toBe(false);
   });
 
-  it('shows every game for the chosen month in the drawer, including beyond the recent five', async () => {
-    const payload = [...Array(6).fill(COMPLETIONS[0]), ...Array(3).fill(COMPLETIONS[2]), COMPLETIONS[3]];
-    const { previous, heatmap, monthDetail, recentList } = await setup({ payload });
-    click(previous);
-    expect(heatmap.children[0].querySelector('.mako-badge--yellow').textContent).toBe('6');
-    expect(heatmap.children[1].querySelector('.mako-badge--cyan').textContent).toBe('3');
+  it('shows only completed games in the monthly drawer, including beyond the recent five', async () => {
+    const unfinished = { ...COMPLETIONS[3], completion: { ...COMPLETIONS[3].completion, is_complete: false } };
+    const january = { ...COMPLETIONS[1], completion: { ...COMPLETIONS[1].completion, is_complete: false } };
+    const payload = [...Array(6).fill(COMPLETIONS[0]), ...Array(3).fill(COMPLETIONS[2]), unfinished, january];
+    const { year, heatmap, monthDetail, recentList } = await setup({ payload });
+    expect(year.textContent).toBe('2024');
+    expect(heatmap.children[0].querySelector('.mako-badge').textContent).toBe('6');
+    expect(heatmap.children[1].querySelector('.mako-badge').textContent).toBe('3');
     expect(recentList.children).toHaveLength(5);
+    expect(recentList.textContent).not.toContain(unfinished.game.name);
     click(heatmap.children[0]);
     expect(monthDetail.open).toBe(true);
     expect(monthDetail.querySelector('h3').textContent).toBe('January 2024');
@@ -204,9 +207,11 @@ describe('stats-dashboard.js', () => {
     expect(rows[1].querySelector('.stats-list__game-link').textContent).toBe('Celeste');
   });
 
-  it('renders platform totals in descending order without Chart.js', async () => {
+  it('counts only completed games per platform and sorts totals in descending order', async () => {
     delete window.Chart;
-    await setup();
+    const unfinished = { ...COMPLETIONS[0], completion: { ...COMPLETIONS[0].completion, is_complete: false } };
+    const { gamesMonthsCell } = await setup({ payload: [...COMPLETIONS, unfinished] });
+    expect(gamesMonthsCell.textContent).toBe('5');
     const plot = document.getElementById('platformHistogram');
     expect([...plot.querySelectorAll('.mako-chart-label')].map(el => el.textContent)).toEqual(['Switch', 'PC']);
     expect([...plot.querySelectorAll('.mako-chart-value')].map(el => el.textContent)).toEqual(['3', '2']);
@@ -292,7 +297,7 @@ describe('stats-dashboard.js', () => {
           cover: { url: 'https://img.test/evil.jpg' },
           genres: [{ name: XSS_GENRE }],
         },
-        completion: { completed_at: '2024-05-10', hours_played: 2, rating: 8, played_platforms: [{ name: 'PC' }] },
+        completion: { last_played_at: '2024-05-10', is_complete: true, hours_played: 2, rating: 8, played_platforms: [{ name: 'PC' }] },
       },
     ];
 
@@ -341,7 +346,7 @@ describe('stats-dashboard.js', () => {
       const payload = [
         {
           game: { slug: 'javascript:alert(1)', name: 'Sneaky', genres: [{ name: 'RPG' }] },
-          completion: { completed_at: '2024-05-10', hours_played: 1, rating: null, played_platforms: [{ name: 'PC' }] },
+          completion: { last_played_at: '2024-05-10', is_complete: true, hours_played: 1, rating: null, played_platforms: [{ name: 'PC' }] },
         },
       ];
       const { recentList, topList } = await setup({ payload });

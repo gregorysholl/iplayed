@@ -18,7 +18,8 @@ Emitted shape per entry (the dashboard consumes exactly these fields)::
         "released_at": ...,
       },
       "completion": {
-        "completed_at": ...,
+        "last_played_at": ...,
+        "is_complete": ...,
         "hours_played": ...,
         "rating": ...,
         "played_platforms": [{"name": ...}, ...],
@@ -55,7 +56,8 @@ def project_entry(entry: DataEntry) -> dict:
             "released_at": game["released_at"],
         },
         "completion": {
-            "completed_at": completion["completed_at"],
+            "last_played_at": completion["last_played_at"],
+            "is_complete": completion["is_complete"],
             "hours_played": completion.get("hours_played"),
             "rating": completion.get("rating"),
             "played_platforms": [{"name": platform["name"]} for platform in completion.get("played_platforms") or []],

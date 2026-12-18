@@ -49,13 +49,13 @@
 {% endif %}
     {% for page in games_list %}
     {% set released = page.extra.released_at | default(value="") %}
-    {% set completed = page.extra.completed_at | default(value=page.date) %}
+    {% set last_played = page.extra.last_played_at | default(value=page.date) %}
     {% set subtitle = page.extra.subtitle | default(value=page.description | default(value="")) %}
     {% set playtime = page.extra.playtime | default(value="") %}
     {% set platforms = page.taxonomies.platforms | default(value=[]) %}
     {% set genres = page.taxonomies.genres | default(value=[]) %}
     {% set ratings = page.taxonomies.rating | default(value=[]) %}
-    {% set search_text = [page.title, subtitle, playtime, platforms | join(sep=" "), genres | join(sep=" "), ratings | join(sep=" "), released, completed] | join(sep=" ") %}
+    {% set search_text = [page.title, subtitle, playtime, platforms | join(sep=" "), genres | join(sep=" "), ratings | join(sep=" "), released, last_played] | join(sep=" ") %}
     {% set cover = page.extra.url_cover_big | default(value=page.extra.url_cover_small | default(value="")) %}
     <a class="mako-window mako-card" href="{{ page.permalink | safe }}" aria-label="{{ page.title }}"
         data-game-card data-search-text="{{ search_text | lower }}"

@@ -221,7 +221,7 @@ class TestDatePicker:
             assert widget.value is None
 
     async def test_none_default_yields_none_value(self):
-        app = WidgetApp(DatePicker("Completion date", default_date=None))
+        app = WidgetApp(DatePicker("Last played", default_date=None))
         async with app.run_test() as pilot:
             widget = app.query_one(DatePicker)
             assert widget.query_one("#day", Input).value == ""
@@ -231,7 +231,7 @@ class TestDatePicker:
             assert widget.error() is not None
 
     async def test_completion_year_bounds(self):
-        app = WidgetApp(DatePicker("Completion date", default_date=date(1970, 1, 1)))
+        app = WidgetApp(DatePicker("Last played", default_date=date(1970, 1, 1)))
         async with app.run_test():
             widget = app.query_one(DatePicker)
             current = date.today().year
@@ -240,7 +240,7 @@ class TestDatePicker:
                 assert (widget.error() is None) == (1970 <= year <= current)
 
     async def test_default_date_prefills_inputs(self):
-        app = WidgetApp(DatePicker("Completion date", default_date=date(2024, 3, 9)))
+        app = WidgetApp(DatePicker("Last played", default_date=date(2024, 3, 9)))
         async with app.run_test() as pilot:
             widget = app.query_one(DatePicker)
             assert widget.query_one("#day", Input).value == "9"
@@ -249,7 +249,7 @@ class TestDatePicker:
             assert widget.value == date(2024, 3, 9)
 
     async def test_value_is_assembled_from_day_month_year_inputs(self):
-        app = WidgetApp(DatePicker("Completion date", default_date=None))
+        app = WidgetApp(DatePicker("Last played", default_date=None))
         async with app.run_test() as pilot:
             widget = app.query_one(DatePicker)
             widget.query_one("#day", Input).value = "15"
@@ -258,7 +258,7 @@ class TestDatePicker:
             assert widget.value == date(2023, 6, 15)
 
     async def test_incomplete_date_returns_none(self):
-        app = WidgetApp(DatePicker("Completion date", default_date=None))
+        app = WidgetApp(DatePicker("Last played", default_date=None))
         async with app.run_test() as pilot:
             widget = app.query_one(DatePicker)
             widget.query_one("#day", Input).value = "15"
@@ -304,19 +304,19 @@ def _sortable_entries(data_entry_factory) -> list:
             game_id=1,
             slug="zelda",
             name="Zelda",
-            completion_kwargs={"rating": 9, "hours_played": 10.0, "completed_at": date(2024, 1, 1)},
+            completion_kwargs={"rating": 9, "hours_played": 10.0, "last_played_at": date(2024, 1, 1)},
         ),
         data_entry_factory(
             game_id=2,
             slug="mario",
             name="Mario",
-            completion_kwargs={"rating": 5, "hours_played": 50.0, "completed_at": date(2023, 6, 15)},
+            completion_kwargs={"rating": 5, "hours_played": 50.0, "last_played_at": date(2023, 6, 15)},
         ),
         data_entry_factory(
             game_id=3,
             slug="asteroids",
             name="asteroids",
-            completion_kwargs={"rating": None, "hours_played": 30.0, "completed_at": date(2022, 12, 31)},
+            completion_kwargs={"rating": None, "hours_played": 30.0, "last_played_at": date(2022, 12, 31)},
         ),
     ]
 

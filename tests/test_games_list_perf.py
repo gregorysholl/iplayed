@@ -89,7 +89,7 @@ def _game_entry(index: int) -> DataEntry:
         ],
     )
     completion = PersonalCompletion(
-        completed_at=date(2024, 1, 1) + timedelta(days=index),
+        last_played_at=date(2024, 1, 1) + timedelta(days=index),
         hours_played=float(index),
         played_platforms=[BaseIGDBReference(_id=1, name="PC (Microsoft Windows)")],
         rating=None if index % 4 == 0 else 9,
@@ -238,7 +238,7 @@ class TestTemplateSource:
         text = GAMES_LIST_PARTIAL.read_text(encoding="utf-8")
         referenced = set(re.findall(r"page\.extra\.(\w+)", text))
         known = {
-            "subtitle", "playtime", "released_at", "completed_at", "url_cover_small", "url_cover_big",
+            "subtitle", "playtime", "released_at", "last_played_at", "url_cover_small", "url_cover_big",
             "all_achievements_unlocked", "review",
             "additional_content", "copy_button", "social_media_image", "stylesheets",
         }

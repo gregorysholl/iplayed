@@ -143,7 +143,7 @@ def built_site(tmp_path_factory) -> Path:
         ],
     )
     completion = PersonalCompletion(
-        completed_at=date(2024, 1, 1),
+        last_played_at=date(2024, 1, 1),
         hours_played=2.0,
         played_platforms=[BaseIGDBReference(_id=1, name="PC (Microsoft Windows)")],
         all_achievements_unlocked=True,

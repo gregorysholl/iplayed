@@ -54,7 +54,7 @@ def dict_to_frontmatter(data: dict, prefix: str = ""):
 
 
 def completion_to_frontmatter(data: DataEntry):
-    completion_date = data.completion.completed_at.isoformat()
+    completion_date = data.completion.last_played_at.isoformat()
     if data.completion.hours_played:
         hours = math.floor(data.completion.hours_played)
         minutes = math.floor((data.completion.hours_played - hours) * 60)
@@ -86,7 +86,7 @@ def completion_to_frontmatter(data: DataEntry):
             "playtime": playtime,
             "developers": [developer.name for developer in data.game.developers],
             "released_at": data.game.released_at.isoformat() if data.game.released_at else "",
-            "completed_at": completion_date,
+            "last_played_at": completion_date,
             "url_cover_small": data.game.cover.sized_url("t_cover_small") if data.game.cover else None,
             "url_cover_big": data.game.cover.sized_url("t_cover_big") if data.game.cover else None,
             "all_achievements_unlocked": data.completion.all_achievements_unlocked,

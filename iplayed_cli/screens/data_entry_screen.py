@@ -20,7 +20,8 @@ class CheckboxOption(NamedTuple):
 
 
 DETAILS = [
-    CheckboxOption(1, "All achievements unlocked", "all_achievements_unlocked"),
+    CheckboxOption(1, "Complete", "is_complete"),
+    CheckboxOption(2, "All achievements unlocked", "all_achievements_unlocked"),
 ]
 SHORTCUTS = {
     "p": "platforms-list", "d": "details-list", "l": "dlcs-list", "c": "day",
@@ -63,7 +64,7 @@ class DataEntryScreen(Screen):
             platforms = sorted(game.platforms, key=platform_sort_key)
             selected_platforms = platforms if len(platforms) == 1 else completion.played_platforms
             yield FieldLink("Platforms", "p"), CheckboxInput("Platforms", platforms, selected_platforms)
-        yield FieldLink("Completion date", "c"), DatePicker("Completion date · DD / MM / YYYY", completion.completed_at, id="completion_date")
+        yield FieldLink("Last played", "c"), DatePicker("Last played · DD / MM / YYYY", completion.last_played_at, id="completion_date")
         yield FieldLink("Release date", "y"), DatePicker(
             "Release date · DD / MM / YYYY", game.released_at,
             id="release_date", required=False, prefix="release-",
@@ -159,7 +160,7 @@ class DataEntryScreen(Screen):
         changes = {
             **{opt.store_field: opt.name in details for opt in DETAILS},
             "review": self.query_one("#review", TextArea).text.strip() or None,
-            "completed_at": completion.value,
+            "last_played_at": completion.value,
             "hours_played": hours.value if field.value else None,
             "rating": self.query_one(StarRating).value,
         }

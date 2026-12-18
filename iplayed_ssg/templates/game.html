@@ -19,7 +19,7 @@
 
 {% set cover = page.extra.url_cover_big | default(value=page.extra.url_cover_small | default(value="")) %}
 {% set released = page.extra.released_at | default(value="") %}
-{% set completed = page.extra.completed_at | default(value=page.date) %}
+{% set last_played = page.extra.last_played_at | default(value=page.date) %}
 {% set playtime = page.extra.playtime | default(value="") %}
 {% set ratings = page.taxonomies.rating | default(value=[]) %}
 <section class="mako-window mako-card game-details" aria-label="Game details"

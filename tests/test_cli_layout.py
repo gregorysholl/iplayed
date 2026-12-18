@@ -38,7 +38,7 @@ async def test_field_list_tracks_focus_and_omits_unavailable_fields(cli, data_en
         sidebar = cli.screen.query_one("#field-list")
         labels = list(sidebar.query(Static))
         assert [label.content for label in labels] == [
-            "Hours played (H)", "Rating (R)", "Details (D)", "Completion date (C)", "Release date (Y)", "Review (V)",
+            "Hours played (H)", "Rating (R)", "Details (D)", "Last played (C)", "Release date (Y)", "Review (V)",
         ]
         title = cli.screen.query_one("#game-title")
         assert labels[0].region.x == title.content_region.x

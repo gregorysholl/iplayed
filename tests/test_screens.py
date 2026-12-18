@@ -107,7 +107,7 @@ def _entry_with_content(data_entry_factory):
         name="Test Game",
         game_kwargs={"platforms": platforms, "dlcs": dlcs},
         completion_kwargs={
-            "completed_at": date(2024, 5, 10),
+            "last_played_at": date(2024, 5, 10),
             "hours_played": 12.0,
             "played_platforms": [BaseIGDBReference(_id=6, name="PC (Microsoft Windows)")],
             "played_dlcs": [BaseIGDBReference(_id=101, name="DLC One")],
@@ -145,10 +145,10 @@ class TestDataEntryScreen:
             platforms_list = screen.query_one("#platforms", CheckboxInput).query_one(SelectionList)
             platforms_list.focus()
             await pilot.press("down", "space")
-            # Toggle the achievements flag off.
+            # Mark complete and toggle the achievements flag off.
             details_list = screen.query_one("#details", CheckboxInput).query_one(SelectionList)
             details_list.focus()
-            await pilot.press("space")
+            await pilot.press("space", "down", "space")
             # toggle DLC Two on in the DLCs list
             dlcs_list = screen.query_one("#dlcs", CheckboxInput).query_one(SelectionList)
             dlcs_list.focus()
@@ -184,8 +184,9 @@ class TestDataEntryScreen:
                 BaseIGDBReference(_id=101, name="DLC One"),
                 BaseIGDBReference(_id=102, name="DLC Two"),
             ]
+            assert completion.is_complete is True
             assert completion.all_achievements_unlocked is False
-            assert completion.completed_at == date(2025, 7, 3)
+            assert completion.last_played_at == date(2025, 7, 3)
             assert completion.hours_played == 42.5
             assert completion.rating == 7
             assert completion.review is None
@@ -228,8 +229,9 @@ class TestDataEntryScreen:
             completion = saved.completion
             assert completion.played_platforms == [BaseIGDBReference(_id=6, name="PC (Microsoft Windows)")]
             assert completion.played_dlcs == [BaseIGDBReference(_id=101, name="DLC One")]
+            assert completion.is_complete is False
             assert completion.all_achievements_unlocked is True
-            assert completion.completed_at == date(2024, 5, 10)
+            assert completion.last_played_at == date(2024, 5, 10)
             assert completion.hours_played == 12.0
             assert completion.rating == 4
             assert completion.review == "original review"

@@ -27,7 +27,8 @@ PUBLIC_GAME_KEYS = {"slug", "name", "cover", "genres", "released_at"}
 PUBLIC_COVER_KEYS = {"image_id", "url"}
 PUBLIC_GENRE_KEYS = {"name"}
 PUBLIC_COMPLETION_KEYS = {
-    "completed_at",
+    "last_played_at",
+    "is_complete",
     "hours_played",
     "rating",
     "played_platforms",
@@ -119,7 +120,8 @@ class TestProjectEntry:
     def test_completion_values_are_preserved(self, data_entry_factory):
         entry = data_entry_factory(
             completion_kwargs={
-                "completed_at": date(2024, 1, 15),
+                "last_played_at": date(2024, 1, 15),
+                "is_complete": True,
                 "hours_played": 10.5,
                 "rating": 9,
                 "played_platforms": [BaseIGDBReference(_id=6, name="PC (Microsoft Windows)"), BaseIGDBReference(_id=130, name="Switch")],
@@ -130,7 +132,8 @@ class TestProjectEntry:
             },
         )
         completion = pc.project_entry(entry)["completion"]
-        assert completion["completed_at"] == "2024-01-15"
+        assert completion["last_played_at"] == "2024-01-15"
+        assert completion["is_complete"] is True
         assert completion["hours_played"] == 10.5
         assert completion["rating"] == 9
         assert completion["played_platforms"] == [{"name": "PC (Microsoft Windows)"}, {"name": "Switch"}]
@@ -273,7 +276,8 @@ class TestRealCompletionsProjection:
                 assert projected["game"]["cover"] is None
             assert projected["game"]["genres"] == [{"name": g["name"]} for g in raw["game"]["genres"]]
             assert projected["game"]["released_at"] == raw["game"]["released_at"]
-            assert projected["completion"]["completed_at"] == raw["completion"]["completed_at"]
+            assert projected["completion"]["last_played_at"] == raw["completion"]["last_played_at"]
+            assert projected["completion"]["is_complete"] == raw["completion"]["is_complete"]
             assert projected["completion"]["hours_played"] == raw["completion"]["hours_played"]
             assert projected["completion"]["rating"] == raw["completion"]["rating"]
             assert projected["completion"]["played_platforms"] == [
@@ -282,7 +286,7 @@ class TestRealCompletionsProjection:
             assert projected["completion"]["all_achievements_unlocked"] == raw["completion"]["all_achievements_unlocked"]
             assert projected["completion"]["review"] == raw["completion"]["review"]
             # every field stats-dashboard.js reads is present and non-missing
-            date.fromisoformat(projected["completion"]["completed_at"])
+            date.fromisoformat(projected["completion"]["last_played_at"])
             assert isinstance(projected["game"]["genres"], list)
             assert isinstance(projected["completion"]["played_platforms"], list)
             assert "hours_played" in projected["completion"]
