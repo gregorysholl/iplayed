@@ -239,7 +239,7 @@ class TestTemplateSource:
         referenced = set(re.findall(r"page\.extra\.(\w+)", text))
         known = {
             "subtitle", "playtime", "released_at", "last_played_at", "url_cover_small", "url_cover_big",
-            "all_achievements_unlocked", "review",
+            "is_complete", "all_achievements_unlocked", "review",
             "additional_content", "copy_button", "social_media_image", "stylesheets",
         }
         assert referenced <= known, f"new page.extra keys referenced: {sorted(referenced - known)}"

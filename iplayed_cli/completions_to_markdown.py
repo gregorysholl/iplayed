@@ -89,12 +89,15 @@ def completion_to_frontmatter(data: DataEntry):
             "last_played_at": completion_date,
             "url_cover_small": data.game.cover.sized_url("t_cover_small") if data.game.cover else None,
             "url_cover_big": data.game.cover.sized_url("t_cover_big") if data.game.cover else None,
+            "is_complete": data.completion.is_complete,
             "all_achievements_unlocked": data.completion.all_achievements_unlocked,
             "review": data.completion.review or "",
         },
     }
 
     flags = []
+    if data.completion.is_complete:
+        flags.append("completed")
     if data.completion.all_achievements_unlocked:
         flags.append("all achievements unlocked")
     frontmatter["taxonomies"]["flags"] = flags

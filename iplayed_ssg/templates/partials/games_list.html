@@ -65,13 +65,30 @@
         {% endif %}
         <header class="mako-card-header">
             <h2 class="mako-card-title">{{ page.title }}</h2>
-            {% if page.extra.review or page.extra.all_achievements_unlocked %}
+            {% if page.extra.review or page.extra.is_complete or page.extra.all_achievements_unlocked %}
             <div class="game-badges">
                 {% if page.extra.review %}
                 <span class="mako-badge" role="img" aria-label="Review available" title="Review available">🖋</span>
                 {% endif %}
-                {% if page.extra.all_achievements_unlocked %}
-                <span class="mako-badge mako-badge--yellow" role="img" aria-label="All achievements unlocked" title="All achievements unlocked">MSTR</span>
+                {% if page.extra.is_complete or page.extra.all_achievements_unlocked %}
+                <span class="game-materia">
+                    {% if page.extra.is_complete %}
+                    {% set command = "FFVII_Command_Materia_Single_Slot.webp" %}
+                    {% if page.extra.all_achievements_unlocked %}
+                    {% set command = "FFVII_Command_Materia_Left_Slot.webp" %}
+                    {% endif %}
+                    <img src="{{ assets::asset_url(path=command) }}" width="32" height="22"
+                        alt="Game completed" title="Game completed">
+                    {% endif %}
+                    {% if page.extra.all_achievements_unlocked %}
+                    {% set summon = "FFVII_Summon_Materia_Single_Slot.webp" %}
+                    {% if page.extra.is_complete %}
+                    {% set summon = "FFVII_Summon_Materia_Right_Slot.webp" %}
+                    {% endif %}
+                    <img src="{{ assets::asset_url(path=summon) }}" width="32" height="22"
+                        alt="All achievements unlocked" title="All achievements unlocked">
+                    {% endif %}
+                </span>
                 {% endif %}
             </div>
             {% endif %}

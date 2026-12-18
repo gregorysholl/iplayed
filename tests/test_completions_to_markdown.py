@@ -94,6 +94,7 @@ class TestCompletionToFrontmatter:
                 "hours_played": 2.5,
                 "played_platforms": [make_platform_ref(6, "PC (Microsoft Windows)")],
                 "rating": 4,
+                "is_complete": True,
                 "all_achievements_unlocked": True,
             },
         )
@@ -111,7 +112,7 @@ class TestCompletionToFrontmatter:
         assert "platforms = ['pc (microsoft windows)']" in text
         assert "genres = ['racing']" in text
         assert "rating = ['4']" in text
-        assert "flags = ['all achievements unlocked']" in text
+        assert "flags = ['completed', 'all achievements unlocked']" in text
         # cover urls come from sized_url
         assert 'url_cover_small = "https://images.igdb.com/igdb/image/upload/t_cover_small/codaac.jpg"' in text
         assert 'url_cover_big = "https://images.igdb.com/igdb/image/upload/t_cover_big/codaac.jpg"' in text
@@ -163,6 +164,8 @@ class TestCompletionToFrontmatter:
         assert "all_achievements_unlocked = false" in text
 
     def test_individual_flags(self, data_entry_factory):
+        entry = data_entry_factory(completion_kwargs={"is_complete": True})
+        assert "flags = ['completed']" in ctm.completion_to_frontmatter(entry)
         entry = data_entry_factory(completion_kwargs={"all_achievements_unlocked": True})
         assert "flags = ['all achievements unlocked']" in ctm.completion_to_frontmatter(entry)
 

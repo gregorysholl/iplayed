@@ -353,12 +353,21 @@ main > .mako-window:first-child:has([data-games-search-input]),
 
 .game-badges {
     display: flex;
+    margin-inline-start: auto;
     flex-shrink: 0;
     flex-wrap: wrap;
     justify-content: flex-end;
     gap: 0.5rem;
     min-width: min-content;
     max-width: 45%;
+}
+
+.game-materia {
+    display: flex;
+    flex-shrink: 0;
+    /* Match the 14px trailing padding plus 4px of transparent image edge. */
+    margin-block-start: calc(14px + 4px - 8px);
+    image-rendering: pixelated;
 }
 
 .game-stat {

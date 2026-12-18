@@ -57,6 +57,7 @@ GAME_EXTRA_KEYS = {
     "last_played_at",
     "url_cover_small",
     "url_cover_big",
+    "is_complete",
     "all_achievements_unlocked",
     "review",
     "additional_content",
@@ -198,6 +199,7 @@ class TestFrontmatterContract:
         missing = GAME_EXTRA_KEYS - set(extra)
         assert not missing, f"{slug}.md: extra is missing keys read by the templates: {sorted(missing)}"
         # type contract for the keys game.html / games_list.html render
+        assert isinstance(extra["is_complete"], bool)
         assert isinstance(extra["all_achievements_unlocked"], bool)
         for key in (
             "subtitle",

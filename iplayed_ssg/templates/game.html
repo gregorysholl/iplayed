@@ -48,8 +48,7 @@
                 {% for term in terms %}
                 {% set url = get_taxonomy_url(kind=kind, name=term, lang=page.lang) %}
                 {% if term == "all achievements unlocked" %}
-                <a class="mako-badge mako-badge--yellow" rel="tag" href="{{ url | safe }}"
-                    aria-label="All achievements unlocked" title="All achievements unlocked">MSTR</a>
+                <a class="mako-badge" rel="tag" href="{{ url | safe }}">All Achievements</a>
                 {% else %}
                 <a class="mako-badge" rel="tag" href="{{ url | safe }}">{{ labels::term(name=term) }}</a>
                 {% endif %}
