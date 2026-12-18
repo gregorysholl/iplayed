@@ -27,6 +27,44 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Blade</title>
+        <published>2001-05-15T00:00:00+00:00</published>
+        <updated>2001-05-15T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/blade/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/blade/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/blade/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Batman &amp; Robin</title>
+        <published>2001-01-05T00:00:00+00:00</published>
+        <updated>2001-01-05T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/batman-and-robin/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/batman-and-robin/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/batman-and-robin/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Grand Theft Auto: London 1969</title>
         <published>2000-02-01T00:00:00+00:00</published>
         <updated>2000-02-01T00:00:00+00:00</updated>
@@ -43,6 +81,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/grand-theft-auto-london-1969/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-london-1969/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Spawn: The Eternal</title>
+        <published>2000-01-05T00:00:00+00:00</published>
+        <updated>2000-01-05T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/spawn-the-eternal/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/spawn-the-eternal/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/spawn-the-eternal/"></content>
         
     </entry>
 </feed>

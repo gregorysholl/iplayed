@@ -426,6 +426,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Assassin&#x27;s Creed Brotherhood</title>
+        <published>2011-05-20T00:00:00+00:00</published>
+        <updated>2011-05-20T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/assassins-creed-brotherhood/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/assassins-creed-brotherhood/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/assassins-creed-brotherhood/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>The Beatles: Rock Band</title>
         <published>2011-04-23T00:00:00+00:00</published>
         <updated>2011-04-23T00:00:00+00:00</updated>

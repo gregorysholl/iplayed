@@ -179,6 +179,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Hades</title>
+        <published>2020-11-27T00:00:00+00:00</published>
+        <updated>2020-11-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/hades--1/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/hades--1/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/hades--1/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Kingdom Hearts III</title>
         <published>2019-02-14T00:00:00+00:00</published>
         <updated>2019-02-14T00:00:00+00:00</updated>
@@ -236,6 +255,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Dust: An Elysian Tail</title>
+        <published>2018-02-05T00:00:00+00:00</published>
+        <updated>2018-02-05T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/dust-an-elysian-tail/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/dust-an-elysian-tail/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/dust-an-elysian-tail/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Nights of Azure</title>
         <published>2017-04-04T00:00:00+00:00</published>
         <updated>2017-04-04T00:00:00+00:00</updated>
@@ -290,6 +328,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/final-fantasy-xv/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/final-fantasy-xv/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Diablo III</title>
+        <published>2015-06-19T00:00:00+00:00</published>
+        <updated>2015-06-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/diablo-iii/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/diablo-iii/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/diablo-iii/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -366,6 +423,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/bayonetta/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/bayonetta/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Diablo II</title>
+        <published>2009-07-30T00:00:00+00:00</published>
+        <updated>2009-07-30T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/diablo-ii/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/diablo-ii/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/diablo-ii/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -559,6 +635,120 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Star Wars: Episode I - Jedi Power Battles</title>
+        <published>2004-06-22T00:00:00+00:00</published>
+        <updated>2004-06-22T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/star-wars-episode-i-jedi-power-battles/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/star-wars-episode-i-jedi-power-battles/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/star-wars-episode-i-jedi-power-battles/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Spider-Man 2</title>
+        <published>2003-07-27T00:00:00+00:00</published>
+        <updated>2003-07-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/spider-man-2/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/spider-man-2/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/spider-man-2/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Spider-Man 2: Enter Electro</title>
+        <published>2002-02-20T00:00:00+00:00</published>
+        <updated>2002-02-20T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/spider-man-2-enter-electro/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/spider-man-2-enter-electro/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/spider-man-2-enter-electro/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Spider-Man</title>
+        <published>2001-11-30T00:00:00+00:00</published>
+        <updated>2001-11-30T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/spider-man--5/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/spider-man--5/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/spider-man--5/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Blade</title>
+        <published>2001-05-15T00:00:00+00:00</published>
+        <updated>2001-05-15T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/blade/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/blade/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/blade/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>MediEvil</title>
+        <published>2000-10-06T00:00:00+00:00</published>
+        <updated>2000-10-06T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/medievil/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/medievil/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/medievil/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Tekken 3</title>
         <published>2000-04-06T00:00:00+00:00</published>
         <updated>2000-04-06T00:00:00+00:00</updated>
@@ -575,6 +765,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/tekken-3--1/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/tekken-3--1/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Teenage Mutant Ninja Turtles IV: Turtles in Time</title>
+        <published>1998-10-06T00:00:00+00:00</published>
+        <updated>1998-10-06T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/teenage-mutant-ninja-turtles-iv-turtles-in-time/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/teenage-mutant-ninja-turtles-iv-turtles-in-time/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/teenage-mutant-ninja-turtles-iv-turtles-in-time/"></content>
         
     </entry>
     <entry xml:lang="en">

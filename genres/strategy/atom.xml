@@ -179,6 +179,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>The Last Spell</title>
+        <published>2023-04-21T00:00:00+00:00</published>
+        <updated>2023-04-21T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/the-last-spell/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/the-last-spell/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/the-last-spell/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Slay the Spire</title>
         <published>2023-01-24T00:00:00+00:00</published>
         <updated>2023-01-24T00:00:00+00:00</updated>
@@ -236,6 +255,63 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>South Park: The Stick of Truth</title>
+        <published>2014-05-19T00:00:00+00:00</published>
+        <updated>2014-05-19T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/south-park-the-stick-of-truth/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/south-park-the-stick-of-truth/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/south-park-the-stick-of-truth/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Magic 2014: Duels of the Planeswalkers</title>
+        <published>2014-01-10T00:00:00+00:00</published>
+        <updated>2014-01-10T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/magic-2014-duels-of-the-planeswalkers/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/magic-2014-duels-of-the-planeswalkers/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/magic-2014-duels-of-the-planeswalkers/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Dota 2</title>
+        <published>2012-11-15T00:00:00+00:00</published>
+        <updated>2012-11-15T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/dota-2/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/dota-2/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/dota-2/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Naruto Shippuden: Ultimate Ninja Storm 2</title>
         <published>2012-04-28T00:00:00+00:00</published>
         <updated>2012-04-28T00:00:00+00:00</updated>
@@ -252,6 +328,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/naruto-shippuden-ultimate-ninja-storm-2/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/naruto-shippuden-ultimate-ninja-storm-2/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Warcraft III: Reign of Chaos</title>
+        <published>2008-11-27T00:00:00+00:00</published>
+        <updated>2008-11-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/warcraft-iii-reign-of-chaos/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/warcraft-iii-reign-of-chaos/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/warcraft-iii-reign-of-chaos/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -293,6 +388,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Yu-Gi-Oh! The Duelists of the Roses</title>
+        <published>2005-12-13T00:00:00+00:00</published>
+        <updated>2005-12-13T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/yu-gi-oh-the-duelists-of-the-roses-fa82a70b-8784-4e43-babc-9ba06b3ba75d/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/yu-gi-oh-the-duelists-of-the-roses-fa82a70b-8784-4e43-babc-9ba06b3ba75d/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/yu-gi-oh-the-duelists-of-the-roses-fa82a70b-8784-4e43-babc-9ba06b3ba75d/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Worms Armageddon</title>
         <published>2004-10-01T00:00:00+00:00</published>
         <updated>2004-10-01T00:00:00+00:00</updated>
@@ -312,6 +426,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Yu-Gi-Oh! Forbidden Memories</title>
+        <published>2004-04-11T00:00:00+00:00</published>
+        <updated>2004-04-11T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/yu-gi-oh-forbidden-memories/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/yu-gi-oh-forbidden-memories/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/yu-gi-oh-forbidden-memories/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Looney Tunes: Sheep Raider</title>
         <published>2002-05-06T00:00:00+00:00</published>
         <updated>2002-05-06T00:00:00+00:00</updated>
@@ -328,6 +461,63 @@
         <id>https://gregorysholl.github.io/iplayed/games/looney-tunes-sheep-raider/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/looney-tunes-sheep-raider/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Diablo</title>
+        <published>2001-08-03T00:00:00+00:00</published>
+        <updated>2001-08-03T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/diablo/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/diablo/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/diablo/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Monster Rancher</title>
+        <published>2000-05-08T00:00:00+00:00</published>
+        <updated>2000-05-08T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/monster-rancher/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/monster-rancher/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/monster-rancher/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Warcraft II: Tides of Darkness</title>
+        <published>1997-09-25T00:00:00+00:00</published>
+        <updated>1997-09-25T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/warcraft-ii-tides-of-darkness/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/warcraft-ii-tides-of-darkness/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/warcraft-ii-tides-of-darkness/"></content>
         
     </entry>
 </feed>

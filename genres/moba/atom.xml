@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>iPlayed - moba</title>
+    <subtitle>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://gregorysholl.github.io/iplayed/genres/moba/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2012-11-15T00:00:00+00:00</updated>
+    <id>https://gregorysholl.github.io/iplayed/genres/moba/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Dota 2</title>
+        <published>2012-11-15T00:00:00+00:00</published>
+        <updated>2012-11-15T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/dota-2/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/dota-2/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/dota-2/"></content>
+        
+    </entry>
+</feed>

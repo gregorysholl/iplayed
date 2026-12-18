@@ -543,6 +543,38 @@
   },
   {
     "game": {
+      "slug": "rv-there-yet--1",
+      "name": "RV There Yet?",
+      "cover": {
+        "image_id": "cocvke",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvke.jpg"
+      },
+      "genres": [
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2025-10-21"
+    },
+    "completion": {
+      "last_played_at": "2026-03-24",
+      "is_complete": true,
+      "hours_played": 16.7,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "final-fantasy-vii--11",
       "name": "Final Fantasy VII",
       "cover": {
@@ -678,6 +710,41 @@
         }
       ],
       "all_achievements_unlocked": true,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "peak--1",
+      "name": "Peak",
+      "cover": {
+        "image_id": "cocokj",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocokj.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2025-06-16"
+    },
+    "completion": {
+      "last_played_at": "2025-12-30",
+      "is_complete": true,
+      "hours_played": 10.4,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
       "review": null
     }
   },
@@ -1280,6 +1347,53 @@
   },
   {
     "game": {
+      "slug": "no-man-s-sky",
+      "name": "No Man's Sky",
+      "cover": {
+        "image_id": "cocnm2",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocnm2.jpg"
+      },
+      "genres": [
+        {
+          "name": "Shooter"
+        },
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Simulator"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        },
+        {
+          "name": "Arcade"
+        }
+      ],
+      "released_at": "2016-08-09"
+    },
+    "completion": {
+      "last_played_at": "2024-08-26",
+      "is_complete": true,
+      "hours_played": 32.3,
+      "rating": 6,
+      "played_platforms": [
+        {
+          "name": "PlayStation 4"
+        },
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "rocket-league",
       "name": "Rocket League",
       "cover": {
@@ -1345,6 +1459,47 @@
       "played_platforms": [
         {
           "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "phoenix-wright-ace-attorney-trilogy",
+      "name": "Phoenix Wright: Ace Attorney Trilogy",
+      "cover": {
+        "image_id": "coa7iv",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa7iv.jpg"
+      },
+      "genres": [
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Simulator"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Visual Novel"
+        }
+      ],
+      "released_at": "2014-04-17"
+    },
+    "completion": {
+      "last_played_at": "2024-08-05",
+      "is_complete": false,
+      "hours_played": 55.8,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        },
+        {
+          "name": "Nintendo Switch"
         }
       ],
       "all_achievements_unlocked": false,
@@ -1423,6 +1578,38 @@
       "last_played_at": "2024-03-06",
       "is_complete": true,
       "hours_played": 45.4,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "lies-of-p",
+      "name": "Lies of P",
+      "cover": {
+        "image_id": "co6lxr",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lxr.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2023-09-18"
+    },
+    "completion": {
+      "last_played_at": "2024-01-09",
+      "is_complete": true,
+      "hours_played": 26.6,
       "rating": 9,
       "played_platforms": [
         {
@@ -1564,6 +1751,82 @@
       "played_platforms": [
         {
           "name": "Nintendo Switch"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "the-last-spell",
+      "name": "The Last Spell",
+      "cover": {
+        "image_id": "co2rmt",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2rmt.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Strategy"
+        },
+        {
+          "name": "Turn-based strategy (TBS)"
+        },
+        {
+          "name": "Tactical"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2023-03-09"
+    },
+    "completion": {
+      "last_played_at": "2023-04-21",
+      "is_complete": false,
+      "hours_played": 31.9,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "raft",
+      "name": "Raft",
+      "cover": {
+        "image_id": "co1xdc",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xdc.jpg"
+      },
+      "genres": [
+        {
+          "name": "Simulator"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2022-06-20"
+    },
+    "completion": {
+      "last_played_at": "2023-03-11",
+      "is_complete": true,
+      "hours_played": 29.7,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
         }
       ],
       "all_achievements_unlocked": false,
@@ -1922,6 +2185,41 @@
   },
   {
     "game": {
+      "slug": "we-were-here-together",
+      "name": "We Were Here Together",
+      "cover": {
+        "image_id": "co1tbz",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1tbz.jpg"
+      },
+      "genres": [
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2019-10-10"
+    },
+    "completion": {
+      "last_played_at": "2021-07-11",
+      "is_complete": true,
+      "hours_played": 7.5,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "subnautica",
       "name": "Subnautica",
       "cover": {
@@ -1992,6 +2290,79 @@
   },
   {
     "game": {
+      "slug": "superliminal",
+      "name": "Superliminal",
+      "cover": {
+        "image_id": "co1uqz",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1uqz.jpg"
+      },
+      "genres": [
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2019-11-12"
+    },
+    "completion": {
+      "last_played_at": "2021-02-27",
+      "is_complete": true,
+      "hours_played": 2.4,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "hades--1",
+      "name": "Hades",
+      "cover": {
+        "image_id": "cob9kr",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9kr.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2020-09-17"
+    },
+    "completion": {
+      "last_played_at": "2020-11-27",
+      "is_complete": false,
+      "hours_played": 19.5,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "divinity-original-sin-ii",
       "name": "Divinity: Original Sin II",
       "cover": {
@@ -2016,6 +2387,41 @@
       "is_complete": true,
       "hours_played": 97.8,
       "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "dead-cells",
+      "name": "Dead Cells",
+      "cover": {
+        "image_id": "co7jfv",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7jfv.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2018-08-06"
+    },
+    "completion": {
+      "last_played_at": "2020-08-28",
+      "is_complete": false,
+      "hours_played": 21.5,
+      "rating": 8,
       "played_platforms": [
         {
           "name": "PC (Microsoft Windows)"
@@ -2182,6 +2588,41 @@
       "played_platforms": [
         {
           "name": "Nintendo Switch"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "opus-magnum",
+      "name": "Opus Magnum",
+      "cover": {
+        "image_id": "co1uac",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1uac.jpg"
+      },
+      "genres": [
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Simulator"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2017-12-07"
+    },
+    "completion": {
+      "last_played_at": "2020-01-26",
+      "is_complete": false,
+      "hours_played": 14.7,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
         }
       ],
       "all_achievements_unlocked": false,
@@ -2423,6 +2864,76 @@
   },
   {
     "game": {
+      "slug": "dragon-ball-fighterz",
+      "name": "Dragon Ball FighterZ",
+      "cover": {
+        "image_id": "co1nih",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1nih.jpg"
+      },
+      "genres": [
+        {
+          "name": "Fighting"
+        }
+      ],
+      "released_at": "2018-01-26"
+    },
+    "completion": {
+      "last_played_at": "2018-02-24",
+      "is_complete": true,
+      "hours_played": 23.6,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "dust-an-elysian-tail",
+      "name": "Dust: An Elysian Tail",
+      "cover": {
+        "image_id": "co2ish",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ish.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ],
+      "released_at": "2012-08-15"
+    },
+    "completion": {
+      "last_played_at": "2018-02-05",
+      "is_complete": true,
+      "hours_played": 15.3,
+      "rating": 6,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "the-legend-of-zelda-breath-of-the-wild",
       "name": "The Legend of Zelda: Breath of the Wild",
       "cover": {
@@ -2450,6 +2961,41 @@
         },
         {
           "name": "Nintendo Switch"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "move-or-die",
+      "name": "Move or Die",
+      "cover": {
+        "image_id": "co505e",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co505e.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Indie"
+        },
+        {
+          "name": "Arcade"
+        }
+      ],
+      "released_at": "2016-01-21"
+    },
+    "completion": {
+      "last_played_at": "2017-07-25",
+      "is_complete": false,
+      "hours_played": 20.2,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
         }
       ],
       "all_achievements_unlocked": false,
@@ -2758,6 +3304,41 @@
   },
   {
     "game": {
+      "slug": "diablo-iii",
+      "name": "Diablo III",
+      "cover": {
+        "image_id": "co2l1u",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2l1u.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2012-05-15"
+    },
+    "completion": {
+      "last_played_at": "2015-06-19",
+      "is_complete": true,
+      "hours_played": 100.0,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "kingdom-hearts-re-chain-of-memories--1",
       "name": "Kingdom Hearts Re:Chain of Memories",
       "cover": {
@@ -2782,6 +3363,38 @@
       "played_platforms": [
         {
           "name": "PlayStation 3"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "world-of-warcraft",
+      "name": "World of Warcraft",
+      "cover": {
+        "image_id": "co2l7z",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2l7z.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2004-11-23"
+    },
+    "completion": {
+      "last_played_at": "2014-12-13",
+      "is_complete": false,
+      "hours_played": 200.0,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
         }
       ],
       "all_achievements_unlocked": false,
@@ -2825,6 +3438,172 @@
   },
   {
     "game": {
+      "slug": "south-park-the-stick-of-truth",
+      "name": "South Park: The Stick of Truth",
+      "cover": {
+        "image_id": "co1v8x",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1v8x.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Strategy"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2014-03-03"
+    },
+    "completion": {
+      "last_played_at": "2014-05-19",
+      "is_complete": true,
+      "hours_played": 13.5,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PlayStation 3"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "magic-2014-duels-of-the-planeswalkers",
+      "name": "Magic 2014: Duels of the Planeswalkers",
+      "cover": {
+        "image_id": "cobpva",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobpva.jpg"
+      },
+      "genres": [
+        {
+          "name": "Strategy"
+        },
+        {
+          "name": "Turn-based strategy (TBS)"
+        },
+        {
+          "name": "Tactical"
+        },
+        {
+          "name": "Card & Board Game"
+        }
+      ],
+      "released_at": "2013-06-26"
+    },
+    "completion": {
+      "last_played_at": "2014-01-10",
+      "is_complete": true,
+      "hours_played": 21.3,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "rayman-legends--1",
+      "name": "Rayman Legends",
+      "cover": {
+        "image_id": "co4jot",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4jot.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2013-08-29"
+    },
+    "completion": {
+      "last_played_at": "2013-11-30",
+      "is_complete": true,
+      "hours_played": 10.0,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation Vita"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "assassin-s-creed-iii",
+      "name": "Assassin's Creed III",
+      "cover": {
+        "image_id": "co1xii",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xii.jpg"
+      },
+      "genres": [
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2012-10-30"
+    },
+    "completion": {
+      "last_played_at": "2013-03-15",
+      "is_complete": true,
+      "hours_played": 31.6,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation 3"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "dota-2",
+      "name": "Dota 2",
+      "cover": {
+        "image_id": "codwvp",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codwvp.jpg"
+      },
+      "genres": [
+        {
+          "name": "Strategy"
+        },
+        {
+          "name": "MOBA"
+        }
+      ],
+      "released_at": "2013-07-09"
+    },
+    "completion": {
+      "last_played_at": "2012-11-15",
+      "is_complete": false,
+      "hours_played": 34.7,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "dark-souls",
       "name": "Dark Souls",
       "cover": {
@@ -2850,6 +3629,41 @@
         {
           "name": "PlayStation 3"
         },
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "portal",
+      "name": "Portal",
+      "cover": {
+        "image_id": "coay61",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coay61.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2007-10-10"
+    },
+    "completion": {
+      "last_played_at": "2012-08-14",
+      "is_complete": true,
+      "hours_played": 10.0,
+      "rating": 9,
+      "played_platforms": [
         {
           "name": "PC (Microsoft Windows)"
         }
@@ -2930,6 +3744,35 @@
   },
   {
     "game": {
+      "slug": "assassins-creed-revelations",
+      "name": "Assassin's Creed Revelations",
+      "cover": {
+        "image_id": "co1xih",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xih.jpg"
+      },
+      "genres": [
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2011-11-14"
+    },
+    "completion": {
+      "last_played_at": "2011-12-23",
+      "is_complete": true,
+      "hours_played": 20.5,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation 3"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "naruto-ultimate-ninja-storm",
       "name": "Naruto: Ultimate Ninja Storm",
       "cover": {
@@ -2957,6 +3800,38 @@
         }
       ],
       "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "assassins-creed-brotherhood",
+      "name": "Assassin's Creed Brotherhood",
+      "cover": {
+        "image_id": "cocdky",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocdky.jpg"
+      },
+      "genres": [
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2010-11-16"
+    },
+    "completion": {
+      "last_played_at": "2011-05-20",
+      "is_complete": true,
+      "hours_played": 45.0,
+      "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PlayStation 3"
+        }
+      ],
+      "all_achievements_unlocked": true,
       "review": null
     }
   },
@@ -3021,6 +3896,38 @@
         }
       ],
       "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "assassin-s-creed-ii",
+      "name": "Assassin's Creed II",
+      "cover": {
+        "image_id": "co1rcf",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rcf.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2009-11-17"
+    },
+    "completion": {
+      "last_played_at": "2010-10-11",
+      "is_complete": true,
+      "hours_played": 40.5,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PlayStation 3"
+        }
+      ],
+      "all_achievements_unlocked": true,
       "review": null
     }
   },
@@ -3128,6 +4035,38 @@
   },
   {
     "game": {
+      "slug": "assassin-s-creed",
+      "name": "Assassin's Creed",
+      "cover": {
+        "image_id": "co1rrw",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rrw.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2007-11-13"
+    },
+    "completion": {
+      "last_played_at": "2010-06-23",
+      "is_complete": true,
+      "hours_played": 22.0,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation 3"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "bayonetta",
       "name": "Bayonetta",
       "cover": {
@@ -3190,6 +4129,38 @@
       "is_complete": true,
       "hours_played": 11.37,
       "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "diablo-ii",
+      "name": "Diablo II",
+      "cover": {
+        "image_id": "co3gfq",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3gfq.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        }
+      ],
+      "released_at": "2000-06-29"
+    },
+    "completion": {
+      "last_played_at": "2009-07-30",
+      "is_complete": true,
+      "hours_played": 68.0,
+      "rating": 9,
       "played_platforms": [
         {
           "name": "PC (Microsoft Windows)"
@@ -3394,6 +4365,38 @@
       "played_platforms": [
         {
           "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "warcraft-iii-reign-of-chaos",
+      "name": "Warcraft III: Reign of Chaos",
+      "cover": {
+        "image_id": "co1xuq",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xuq.jpg"
+      },
+      "genres": [
+        {
+          "name": "Real Time Strategy (RTS)"
+        },
+        {
+          "name": "Strategy"
+        }
+      ],
+      "released_at": "2002-07-03"
+    },
+    "completion": {
+      "last_played_at": "2008-11-27",
+      "is_complete": true,
+      "hours_played": 32.0,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
         }
       ],
       "all_achievements_unlocked": false,
@@ -3930,6 +4933,70 @@
   },
   {
     "game": {
+      "slug": "need-for-speed-most-wanted--4",
+      "name": "Need for Speed: Most Wanted",
+      "cover": {
+        "image_id": "co6b1f",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6b1f.jpg"
+      },
+      "genres": [
+        {
+          "name": "Racing"
+        }
+      ],
+      "released_at": "2005-11-15"
+    },
+    "completion": {
+      "last_played_at": "2006-02-09",
+      "is_complete": false,
+      "hours_played": 15.0,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "yu-gi-oh-the-duelists-of-the-roses-fa82a70b-8784-4e43-babc-9ba06b3ba75d",
+      "name": "Yu-Gi-Oh! The Duelists of the Roses",
+      "cover": {
+        "image_id": "co1ujr",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ujr.jpg"
+      },
+      "genres": [
+        {
+          "name": "Strategy"
+        },
+        {
+          "name": "Turn-based strategy (TBS)"
+        },
+        {
+          "name": "Card & Board Game"
+        }
+      ],
+      "released_at": "2001-09-06"
+    },
+    "completion": {
+      "last_played_at": "2005-12-13",
+      "is_complete": false,
+      "hours_played": 14.4,
+      "rating": 6,
+      "played_platforms": [
+        {
+          "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "shadow-of-the-colossus",
       "name": "Shadow of the Colossus",
       "cover": {
@@ -4029,6 +5096,35 @@
   },
   {
     "game": {
+      "slug": "beast-wars-transformers",
+      "name": "Beast Wars: Transformers",
+      "cover": {
+        "image_id": "co2zxp",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2zxp.jpg"
+      },
+      "genres": [
+        {
+          "name": "Shooter"
+        }
+      ],
+      "released_at": "1997-12-05"
+    },
+    "completion": {
+      "last_played_at": "2005-08-27",
+      "is_complete": true,
+      "hours_played": 25.7,
+      "rating": 6,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "grand-theft-auto-san-andreas",
       "name": "Grand Theft Auto: San Andreas",
       "cover": {
@@ -4053,6 +5149,35 @@
       "is_complete": true,
       "hours_played": 100.0,
       "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "need-for-speed-underground-2",
+      "name": "Need for Speed: Underground 2",
+      "cover": {
+        "image_id": "co209h",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co209h.jpg"
+      },
+      "genres": [
+        {
+          "name": "Racing"
+        }
+      ],
+      "released_at": "2004-11-09"
+    },
+    "completion": {
+      "last_played_at": "2005-08-04",
+      "is_complete": true,
+      "hours_played": 35.0,
+      "rating": 9,
       "played_platforms": [
         {
           "name": "PlayStation 2"
@@ -4163,6 +5288,41 @@
   },
   {
     "game": {
+      "slug": "chrono-cross",
+      "name": "Chrono Cross",
+      "cover": {
+        "image_id": "co1oj7",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1oj7.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Turn-based strategy (TBS)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "1999-11-18"
+    },
+    "completion": {
+      "last_played_at": "2005-01-25",
+      "is_complete": false,
+      "hours_played": 30.0,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "metal-gear-solid-3-snake-eater",
       "name": "Metal Gear Solid 3: Snake Eater",
       "cover": {
@@ -4187,6 +5347,35 @@
       "is_complete": true,
       "hours_played": 17.5,
       "rating": 10,
+      "played_platforms": [
+        {
+          "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "need-for-speed-hot-pursuit-2",
+      "name": "Need for Speed: Hot Pursuit 2",
+      "cover": {
+        "image_id": "co2098",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2098.jpg"
+      },
+      "genres": [
+        {
+          "name": "Racing"
+        }
+      ],
+      "released_at": "2002-09-30"
+    },
+    "completion": {
+      "last_played_at": "2004-12-02",
+      "is_complete": true,
+      "hours_played": 30.0,
+      "rating": 8,
       "played_platforms": [
         {
           "name": "PlayStation 2"
@@ -4259,6 +5448,35 @@
   },
   {
     "game": {
+      "slug": "harry-potter-and-the-prisoner-of-azkaban--2",
+      "name": "Harry Potter and the Prisoner of Azkaban",
+      "cover": {
+        "image_id": "co3rbs",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3rbs.jpg"
+      },
+      "genres": [
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2004-05-29"
+    },
+    "completion": {
+      "last_played_at": "2004-10-04",
+      "is_complete": true,
+      "hours_played": 17.0,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "worms-armageddon",
       "name": "Worms Armageddon",
       "cover": {
@@ -4323,6 +5541,44 @@
   },
   {
     "game": {
+      "slug": "star-wars-episode-i-jedi-power-battles",
+      "name": "Star Wars: Episode I - Jedi Power Battles",
+      "cover": {
+        "image_id": "coav0d",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coav0d.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Arcade"
+        }
+      ],
+      "released_at": "2000-04-04"
+    },
+    "completion": {
+      "last_played_at": "2004-06-22",
+      "is_complete": true,
+      "hours_played": 13.3,
+      "rating": 6,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "kingdom-hearts",
       "name": "Kingdom Hearts",
       "cover": {
@@ -4347,6 +5603,70 @@
       "played_platforms": [
         {
           "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "need-for-speed-underground",
+      "name": "Need for Speed: Underground",
+      "cover": {
+        "image_id": "co209g",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co209g.jpg"
+      },
+      "genres": [
+        {
+          "name": "Racing"
+        }
+      ],
+      "released_at": "2003-11-17"
+    },
+    "completion": {
+      "last_played_at": "2004-05-13",
+      "is_complete": true,
+      "hours_played": 19.3,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "yu-gi-oh-forbidden-memories",
+      "name": "Yu-Gi-Oh! Forbidden Memories",
+      "cover": {
+        "image_id": "co1ui5",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ui5.jpg"
+      },
+      "genres": [
+        {
+          "name": "Strategy"
+        },
+        {
+          "name": "Turn-based strategy (TBS)"
+        },
+        {
+          "name": "Card & Board Game"
+        }
+      ],
+      "released_at": "1999-12-09"
+    },
+    "completion": {
+      "last_played_at": "2004-04-11",
+      "is_complete": false,
+      "hours_played": 25.0,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
         }
       ],
       "all_achievements_unlocked": false,
@@ -4408,6 +5728,35 @@
       "played_platforms": [
         {
           "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "inuyasha-a-feudal-fairy-tale",
+      "name": "Inuyasha: A Feudal Fairy Tale",
+      "cover": {
+        "image_id": "cod8nh",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod8nh.jpg"
+      },
+      "genres": [
+        {
+          "name": "Fighting"
+        }
+      ],
+      "released_at": "2002-12-05"
+    },
+    "completion": {
+      "last_played_at": "2004-03-22",
+      "is_complete": true,
+      "hours_played": 15.0,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
         }
       ],
       "all_achievements_unlocked": false,
@@ -4524,6 +5873,131 @@
   },
   {
     "game": {
+      "slug": "marvel-vs-capcom-clash-of-super-heroes--1",
+      "name": "Marvel vs. Capcom: Clash of Super Heroes",
+      "cover": {
+        "image_id": "co9eql",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9eql.jpg"
+      },
+      "genres": [
+        {
+          "name": "Fighting"
+        },
+        {
+          "name": "Arcade"
+        }
+      ],
+      "released_at": "1999-11-11"
+    },
+    "completion": {
+      "last_played_at": "2003-09-02",
+      "is_complete": true,
+      "hours_played": 20.0,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "harry-potter-and-the-sorcerers-stone--2",
+      "name": "Harry Potter and the Sorcerer's Stone",
+      "cover": {
+        "image_id": "co3jh1",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3jh1.jpg"
+      },
+      "genres": [
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2001-11-16"
+    },
+    "completion": {
+      "last_played_at": "2003-09-01",
+      "is_complete": true,
+      "hours_played": 10.0,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "metal-slug-x--1",
+      "name": "Metal Slug X",
+      "cover": {
+        "image_id": "coakuy",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coakuy.jpg"
+      },
+      "genres": [
+        {
+          "name": "Shooter"
+        },
+        {
+          "name": "Arcade"
+        }
+      ],
+      "released_at": "2001-01-25"
+    },
+    "completion": {
+      "last_played_at": "2003-08-13",
+      "is_complete": true,
+      "hours_played": 10.0,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "spider-man-2",
+      "name": "Spider-Man 2",
+      "cover": {
+        "image_id": "co2nc6",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2nc6.jpg"
+      },
+      "genres": [
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2004-06-28"
+    },
+    "completion": {
+      "last_played_at": "2003-07-27",
+      "is_complete": true,
+      "hours_played": 20.0,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "grand-theft-auto-vice-city",
       "name": "Grand Theft Auto: Vice City",
       "cover": {
@@ -4623,6 +6097,35 @@
   },
   {
     "game": {
+      "slug": "harry-potter-and-the-chamber-of-secrets--1",
+      "name": "Harry Potter and the Chamber of Secrets",
+      "cover": {
+        "image_id": "co3rbh",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3rbh.jpg"
+      },
+      "genres": [
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2002-11-15"
+    },
+    "completion": {
+      "last_played_at": "2003-03-09",
+      "is_complete": true,
+      "hours_played": 19.0,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "prince-of-persia-the-sands-of-time",
       "name": "Prince of Persia: The Sands of Time",
       "cover": {
@@ -4693,6 +6196,38 @@
   },
   {
     "game": {
+      "slug": "rampage-world-tour",
+      "name": "Rampage World Tour",
+      "cover": {
+        "image_id": "co25gh",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co25gh.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Arcade"
+        }
+      ],
+      "released_at": "1997-09-30"
+    },
+    "completion": {
+      "last_played_at": "2002-06-16",
+      "is_complete": true,
+      "hours_played": 15.0,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "looney-tunes-sheep-raider",
       "name": "Looney Tunes: Sheep Raider",
       "cover": {
@@ -4718,6 +6253,203 @@
       "hours_played": 13.0,
       "rating": 8,
       "played_platforms": [],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "digimon-world-2",
+      "name": "Digimon World 2",
+      "cover": {
+        "image_id": "co1u4v",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1u4v.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2000-07-27"
+    },
+    "completion": {
+      "last_played_at": "2002-05-04",
+      "is_complete": false,
+      "hours_played": 40.0,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "dino-crisis-2",
+      "name": "Dino Crisis 2",
+      "cover": {
+        "image_id": "co8qbu",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8qbu.jpg"
+      },
+      "genres": [
+        {
+          "name": "Shooter"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2000-09-13"
+    },
+    "completion": {
+      "last_played_at": "2002-04-10",
+      "is_complete": false,
+      "hours_played": 10.0,
+      "rating": 6,
+      "played_platforms": [],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "spider-man-2-enter-electro",
+      "name": "Spider-Man 2: Enter Electro",
+      "cover": {
+        "image_id": "co2lab",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lab.jpg"
+      },
+      "genres": [
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2001-10-18"
+    },
+    "completion": {
+      "last_played_at": "2002-02-20",
+      "is_complete": true,
+      "hours_played": 12.0,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "harry-potter-and-the-sorcerer-s-stone",
+      "name": "Harry Potter and the Sorcerer's Stone",
+      "cover": {
+        "image_id": "co3jh0",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3jh0.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2001-11-16"
+    },
+    "completion": {
+      "last_played_at": "2002-02-15",
+      "is_complete": true,
+      "hours_played": 15.5,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "digimon-world",
+      "name": "Digimon World",
+      "cover": {
+        "image_id": "co1n2k",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1n2k.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Simulator"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "1999-01-28"
+    },
+    "completion": {
+      "last_played_at": "2002-01-29",
+      "is_complete": true,
+      "hours_played": 43.0,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "disneys-atlantis-the-lost-empire",
+      "name": "Disney's Atlantis: The Lost Empire",
+      "cover": {
+        "image_id": "co25b0",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co25b0.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2001-06-12"
+    },
+    "completion": {
+      "last_played_at": "2001-12-18",
+      "is_complete": true,
+      "hours_played": 5.9,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
       "all_achievements_unlocked": false,
       "review": null
     }
@@ -4759,6 +6491,38 @@
   },
   {
     "game": {
+      "slug": "spider-man--5",
+      "name": "Spider-Man",
+      "cover": {
+        "image_id": "co2xxq",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2xxq.jpg"
+      },
+      "genres": [
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2000-08-30"
+    },
+    "completion": {
+      "last_played_at": "2001-11-30",
+      "is_complete": true,
+      "hours_played": 10.0,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "crash-team-racing",
       "name": "Crash Team Racing",
       "cover": {
@@ -4777,6 +6541,96 @@
       "is_complete": true,
       "hours_played": 30.0,
       "rating": 9,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "army-men-3d",
+      "name": "Army Men 3D",
+      "cover": {
+        "image_id": "co2pgb",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2pgb.jpg"
+      },
+      "genres": [
+        {
+          "name": "Arcade"
+        }
+      ],
+      "released_at": "1999-03-28"
+    },
+    "completion": {
+      "last_played_at": "2001-11-06",
+      "is_complete": true,
+      "hours_played": 10.0,
+      "rating": 6,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "gex-3-deep-cover-gecko",
+      "name": "Gex 3: Deep Cover Gecko",
+      "cover": {
+        "image_id": "codkki",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codkki.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        }
+      ],
+      "released_at": "1999-03-23"
+    },
+    "completion": {
+      "last_played_at": "2001-10-08",
+      "is_complete": true,
+      "hours_played": 11.0,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "diablo",
+      "name": "Diablo",
+      "cover": {
+        "image_id": "co3ggo",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ggo.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Strategy"
+        }
+      ],
+      "released_at": "1996-12-31"
+    },
+    "completion": {
+      "last_played_at": "2001-08-03",
+      "is_complete": true,
+      "hours_played": 13.5,
+      "rating": 7,
       "played_platforms": [
         {
           "name": "PlayStation"
@@ -4878,6 +6732,38 @@
   },
   {
     "game": {
+      "slug": "bloody-roar",
+      "name": "Bloody Roar",
+      "cover": {
+        "image_id": "co9q6v",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9q6v.jpg"
+      },
+      "genres": [
+        {
+          "name": "Fighting"
+        },
+        {
+          "name": "Arcade"
+        }
+      ],
+      "released_at": "1997-07-07"
+    },
+    "completion": {
+      "last_played_at": "2001-07-05",
+      "is_complete": true,
+      "hours_played": 15.0,
+      "rating": 6,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "disney-s-aladdin",
       "name": "Disney's Aladdin",
       "cover": {
@@ -4905,6 +6791,70 @@
       "played_platforms": [
         {
           "name": "Super Nintendo Entertainment System"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "medal-of-honor--2",
+      "name": "Medal of Honor",
+      "cover": {
+        "image_id": "co2q3l",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2q3l.jpg"
+      },
+      "genres": [
+        {
+          "name": "Shooter"
+        }
+      ],
+      "released_at": "1999-10-31"
+    },
+    "completion": {
+      "last_played_at": "2001-06-01",
+      "is_complete": true,
+      "hours_played": 5.0,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "blade",
+      "name": "Blade",
+      "cover": {
+        "image_id": "co9iqv",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9iqv.jpg"
+      },
+      "genres": [
+        {
+          "name": "Shooter"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2000-11-23"
+    },
+    "completion": {
+      "last_played_at": "2001-05-15",
+      "is_complete": false,
+      "hours_played": 5.0,
+      "rating": 5,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
         }
       ],
       "all_achievements_unlocked": false,
@@ -5003,6 +6953,73 @@
   },
   {
     "game": {
+      "slug": "batman-and-robin",
+      "name": "Batman & Robin",
+      "cover": {
+        "image_id": "co2xej",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2xej.jpg"
+      },
+      "genres": [
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "1998-07-31"
+    },
+    "completion": {
+      "last_played_at": "2001-01-05",
+      "is_complete": false,
+      "hours_played": 10.0,
+      "rating": 5,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "medievil",
+      "name": "MediEvil",
+      "cover": {
+        "image_id": "co1tjk",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1tjk.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "1998-10-09"
+    },
+    "completion": {
+      "last_played_at": "2000-10-06",
+      "is_complete": false,
+      "hours_played": 5.0,
+      "rating": null,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "klonoa-door-to-phantomile",
       "name": "Klonoa: Door to Phantomile",
       "cover": {
@@ -5021,6 +7038,70 @@
       "is_complete": true,
       "hours_played": 5.5,
       "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "south-park",
+      "name": "South Park",
+      "cover": {
+        "image_id": "co6vcj",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6vcj.jpg"
+      },
+      "genres": [
+        {
+          "name": "Shooter"
+        }
+      ],
+      "released_at": "1998-12-12"
+    },
+    "completion": {
+      "last_played_at": "2000-06-06",
+      "is_complete": false,
+      "hours_played": 5.5,
+      "rating": 6,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "monster-rancher",
+      "name": "Monster Rancher",
+      "cover": {
+        "image_id": "co5xuq",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5xuq.jpg"
+      },
+      "genres": [
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Simulator"
+        },
+        {
+          "name": "Strategy"
+        }
+      ],
+      "released_at": "1997-07-24"
+    },
+    "completion": {
+      "last_played_at": "2000-05-08",
+      "is_complete": false,
+      "hours_played": 3.0,
+      "rating": null,
       "played_platforms": [
         {
           "name": "PlayStation"
@@ -5157,6 +7238,38 @@
   },
   {
     "game": {
+      "slug": "disneys-hercules-action-game",
+      "name": "Disney's Hercules Action Game",
+      "cover": {
+        "image_id": "co5l0x",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5l0x.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Arcade"
+        }
+      ],
+      "released_at": "1997-07-03"
+    },
+    "completion": {
+      "last_played_at": "2000-02-24",
+      "is_complete": true,
+      "hours_played": 5.4,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "grand-theft-auto-london-1969",
       "name": "Grand Theft Auto: London 1969",
       "cover": {
@@ -5210,6 +7323,99 @@
       "is_complete": true,
       "hours_played": 5.78,
       "rating": 6,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "spawn-the-eternal",
+      "name": "Spawn: The Eternal",
+      "cover": {
+        "image_id": "co7cr0",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7cr0.jpg"
+      },
+      "genres": [
+        {
+          "name": "Fighting"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "1998-01-01"
+    },
+    "completion": {
+      "last_played_at": "2000-01-05",
+      "is_complete": false,
+      "hours_played": 8.0,
+      "rating": 5,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "gran-turismo",
+      "name": "Gran Turismo",
+      "cover": {
+        "image_id": "co6e10",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6e10.jpg"
+      },
+      "genres": [
+        {
+          "name": "Racing"
+        },
+        {
+          "name": "Simulator"
+        }
+      ],
+      "released_at": "1997-12-23"
+    },
+    "completion": {
+      "last_played_at": "1999-11-03",
+      "is_complete": false,
+      "hours_played": 11.0,
+      "rating": null,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "alien-trilogy",
+      "name": "Alien Trilogy",
+      "cover": {
+        "image_id": "co67ti",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co67ti.jpg"
+      },
+      "genres": [
+        {
+          "name": "Shooter"
+        }
+      ],
+      "released_at": "1996-02-29"
+    },
+    "completion": {
+      "last_played_at": "1999-10-01",
+      "is_complete": false,
+      "hours_played": 5.0,
+      "rating": null,
       "played_platforms": [
         {
           "name": "PlayStation"
@@ -5340,6 +7546,70 @@
   },
   {
     "game": {
+      "slug": "marvel-super-heroes",
+      "name": "Marvel Super Heroes",
+      "cover": {
+        "image_id": "co8fhd",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8fhd.jpg"
+      },
+      "genres": [
+        {
+          "name": "Fighting"
+        },
+        {
+          "name": "Arcade"
+        }
+      ],
+      "released_at": "1995-10-24"
+    },
+    "completion": {
+      "last_played_at": "1998-10-28",
+      "is_complete": true,
+      "hours_played": 20.0,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "teenage-mutant-ninja-turtles-iv-turtles-in-time",
+      "name": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+      "cover": {
+        "image_id": "co7ruz",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7ruz.jpg"
+      },
+      "genres": [
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Arcade"
+        }
+      ],
+      "released_at": "1992-07-24"
+    },
+    "completion": {
+      "last_played_at": "1998-10-06",
+      "is_complete": true,
+      "hours_played": 5.0,
+      "rating": 9,
+      "played_platforms": [
+        {
+          "name": "Super Nintendo Entertainment System"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "fifa-99",
       "name": "FIFA 99",
       "cover": {
@@ -5401,6 +7671,73 @@
   },
   {
     "game": {
+      "slug": "the-need-for-speed",
+      "name": "The Need for Speed",
+      "cover": {
+        "image_id": "co1oiv",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1oiv.jpg"
+      },
+      "genres": [
+        {
+          "name": "Racing"
+        },
+        {
+          "name": "Simulator"
+        }
+      ],
+      "released_at": "1994-08-31"
+    },
+    "completion": {
+      "last_played_at": "1998-07-17",
+      "is_complete": true,
+      "hours_played": 22.0,
+      "rating": 6,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "gex",
+      "name": "Gex",
+      "cover": {
+        "image_id": "codsqj",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codsqj.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "1995-04-07"
+    },
+    "completion": {
+      "last_played_at": "1998-06-11",
+      "is_complete": true,
+      "hours_played": 5.1,
+      "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        },
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "mighty-morphin-power-rangers-the-movie",
       "name": "Mighty Morphin Power Rangers: The Movie",
       "cover": {
@@ -5433,6 +7770,38 @@
   },
   {
     "game": {
+      "slug": "warcraft-ii-tides-of-darkness",
+      "name": "Warcraft II: Tides of Darkness",
+      "cover": {
+        "image_id": "co3wix",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3wix.jpg"
+      },
+      "genres": [
+        {
+          "name": "Real Time Strategy (RTS)"
+        },
+        {
+          "name": "Strategy"
+        }
+      ],
+      "released_at": "1995-12-05"
+    },
+    "completion": {
+      "last_played_at": "1997-09-25",
+      "is_complete": false,
+      "hours_played": 10.0,
+      "rating": 6,
+      "played_platforms": [
+        {
+          "name": "DOS"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "todd-mcfarlanes-spawn-the-video-game",
       "name": "Todd McFarlane's Spawn: The Video Game",
       "cover": {
@@ -5454,6 +7823,38 @@
       "is_complete": false,
       "hours_played": 3.0,
       "rating": 7,
+      "played_platforms": [
+        {
+          "name": "Super Nintendo Entertainment System"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "disneys-goof-troop",
+      "name": "Disney's Goof Troop",
+      "cover": {
+        "image_id": "co63p7",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co63p7.jpg"
+      },
+      "genres": [
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "1993-07-11"
+    },
+    "completion": {
+      "last_played_at": "1997-06-22",
+      "is_complete": true,
+      "hours_played": 8.0,
+      "rating": 8,
       "played_platforms": [
         {
           "name": "Super Nintendo Entertainment System"

@@ -27,6 +27,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Warcraft III: Reign of Chaos</title>
+        <published>2008-11-27T00:00:00+00:00</published>
+        <updated>2008-11-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/warcraft-iii-reign-of-chaos/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/warcraft-iii-reign-of-chaos/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/warcraft-iii-reign-of-chaos/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Star Wars: Empire at War</title>
         <published>2008-05-21T00:00:00+00:00</published>
         <updated>2008-05-21T00:00:00+00:00</updated>
@@ -43,6 +62,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/star-wars-empire-at-war/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/star-wars-empire-at-war/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Warcraft II: Tides of Darkness</title>
+        <published>1997-09-25T00:00:00+00:00</published>
+        <updated>1997-09-25T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/warcraft-ii-tides-of-darkness/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/warcraft-ii-tides-of-darkness/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/warcraft-ii-tides-of-darkness/"></content>
         
     </entry>
 </feed>

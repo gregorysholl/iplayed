@@ -122,6 +122,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>No Man&#x27;s Sky</title>
+        <published>2024-08-26T00:00:00+00:00</published>
+        <updated>2024-08-26T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/no-man-s-sky/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/no-man-s-sky/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/no-man-s-sky/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>SpaceChem</title>
         <published>2024-08-14T00:00:00+00:00</published>
         <updated>2024-08-14T00:00:00+00:00</updated>
@@ -141,6 +160,44 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Phoenix Wright: Ace Attorney Trilogy</title>
+        <published>2024-08-05T00:00:00+00:00</published>
+        <updated>2024-08-05T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/phoenix-wright-ace-attorney-trilogy/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/phoenix-wright-ace-attorney-trilogy/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/phoenix-wright-ace-attorney-trilogy/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Raft</title>
+        <published>2023-03-11T00:00:00+00:00</published>
+        <updated>2023-03-11T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/raft/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/raft/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/raft/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Euro Truck Simulator 2</title>
         <published>2022-07-03T00:00:00+00:00</published>
         <updated>2022-07-03T00:00:00+00:00</updated>
@@ -157,6 +214,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/euro-truck-simulator-2/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/euro-truck-simulator-2/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Opus Magnum</title>
+        <published>2020-01-26T00:00:00+00:00</published>
+        <updated>2020-01-26T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/opus-magnum/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/opus-magnum/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/opus-magnum/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -198,6 +274,63 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Digimon World</title>
+        <published>2002-01-29T00:00:00+00:00</published>
+        <updated>2002-01-29T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/digimon-world/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/digimon-world/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/digimon-world/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Monster Rancher</title>
+        <published>2000-05-08T00:00:00+00:00</published>
+        <updated>2000-05-08T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/monster-rancher/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/monster-rancher/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/monster-rancher/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Gran Turismo</title>
+        <published>1999-11-03T00:00:00+00:00</published>
+        <updated>1999-11-03T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/gran-turismo/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/gran-turismo/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/gran-turismo/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>FIFA 99</title>
         <published>1998-10-01T00:00:00+00:00</published>
         <updated>1998-10-01T00:00:00+00:00</updated>
@@ -214,6 +347,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/fifa-99/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/fifa-99/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>The Need for Speed</title>
+        <published>1998-07-17T00:00:00+00:00</published>
+        <updated>1998-07-17T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/the-need-for-speed/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/the-need-for-speed/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/the-need-for-speed/"></content>
         
     </entry>
 </feed>

@@ -46,6 +46,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Teenage Mutant Ninja Turtles IV: Turtles in Time</title>
+        <published>1998-10-06T00:00:00+00:00</published>
+        <updated>1998-10-06T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/teenage-mutant-ninja-turtles-iv-turtles-in-time/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/teenage-mutant-ninja-turtles-iv-turtles-in-time/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/teenage-mutant-ninja-turtles-iv-turtles-in-time/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Donkey Kong Country 3: Dixie Kong&#x27;s Double Trouble!</title>
         <published>1998-09-20T00:00:00+00:00</published>
         <updated>1998-09-20T00:00:00+00:00</updated>
@@ -100,6 +119,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/todd-mcfarlanes-spawn-the-video-game/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/todd-mcfarlanes-spawn-the-video-game/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Disney&#x27;s Goof Troop</title>
+        <published>1997-06-22T00:00:00+00:00</published>
+        <updated>1997-06-22T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/disneys-goof-troop/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/disneys-goof-troop/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/disneys-goof-troop/"></content>
         
     </entry>
     <entry xml:lang="en">
