@@ -381,6 +381,19 @@ main > .mako-window:first-child:has([data-games-search-input]),
     text-align: end;
 }
 
+[data-game-card] .game-stat:has(.game-playtime-label) {
+    align-items: baseline;
+}
+
+[data-game-card] .game-playtime-label {
+    white-space: nowrap;
+}
+
+.game-playtime-value > span {
+    display: inline-block;
+    max-width: 100%;
+}
+
 .game-details .mako-card-content {
     row-gap: 0.75rem;
 }

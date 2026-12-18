@@ -1,8 +1,12 @@
 {% import "macros/labels.html" as labels %}
 {% if playtime %}
 <div class="game-stat">
-    <span class="mako-label--regular">Playtime</span>
-    <span>{{ playtime }}</span>
+    <span class="mako-label--regular game-playtime-label">Playtime</span>
+    <span class="game-playtime-value">
+        {% for part in playtime | split(pat=" and ") %}
+        <span>{{ part }}{% if not loop.last %} and{% endif %}</span>
+        {% endfor %}
+    </span>
 </div>
 {% endif %}
 <div class="game-stat">
