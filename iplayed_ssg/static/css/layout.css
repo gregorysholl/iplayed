@@ -495,7 +495,7 @@ main > .mako-window:first-child:has([data-games-search-input]),
         font-size: min(1em, 5.5vw);
     }
 
-    [data-layout-switch] {
+    .games-layout-controls {
         display: none;
     }
 
