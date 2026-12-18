@@ -381,6 +381,19 @@ main > .mako-window:first-child:has([data-games-search-input]),
     text-align: end;
 }
 
+[data-game-card] .game-stat:has(.game-playtime-label) {
+    align-items: baseline;
+}
+
+[data-game-card] .game-playtime-label {
+    white-space: nowrap;
+}
+
+.game-playtime-value > span {
+    display: inline-block;
+    max-width: 100%;
+}
+
 .game-details .mako-card-content {
     row-gap: 0.75rem;
 }
@@ -420,8 +433,8 @@ main > .mako-window:first-child:has([data-games-search-input]),
 }
 
 .game-stat .mako-gauge-track--boxed {
-    flex: 1;
-    margin-inline-start: 52px;
+    flex: 0 1 min(30%, 190px);
+    margin-inline-start: auto;
 }
 
 [data-game-card] .mako-gauge-track--boxed + span {
@@ -487,15 +500,11 @@ main > .mako-window:first-child:has([data-games-search-input]),
         flex-direction: column;
     }
 
-    .game-stat .mako-gauge-track--boxed {
-        margin-inline-start: 0;
-    }
-
     .game-stat {
         font-size: min(1em, 5.5vw);
     }
 
-    [data-layout-switch] {
+    .games-layout-controls {
         display: none;
     }
 
