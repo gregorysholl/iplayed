@@ -18,7 +18,8 @@
       "released_at": "2021-07-28"
     },
     "completion": {
-      "completed_at": "2026-12-13",
+      "last_played_at": "2026-12-13",
+      "is_complete": true,
       "hours_played": 10.2,
       "rating": 10,
       "played_platforms": [
@@ -49,7 +50,8 @@
       "released_at": "2026-04-17"
     },
     "completion": {
-      "completed_at": "2026-12-08",
+      "last_played_at": "2026-12-08",
+      "is_complete": true,
       "hours_played": 28.5,
       "rating": 10,
       "played_platforms": [
@@ -80,7 +82,8 @@
       "released_at": "2026-10-08"
     },
     "completion": {
-      "completed_at": "2026-11-21",
+      "last_played_at": "2026-11-21",
+      "is_complete": false,
       "hours_played": 23.5,
       "rating": 9,
       "played_platforms": [
@@ -111,7 +114,8 @@
       "released_at": "2026-11-05"
     },
     "completion": {
-      "completed_at": "2026-11-09",
+      "last_played_at": "2026-11-09",
+      "is_complete": true,
       "hours_played": 30.0,
       "rating": 10,
       "played_platforms": [
@@ -145,7 +149,8 @@
       "released_at": "2026-02-06"
     },
     "completion": {
-      "completed_at": "2026-10-29",
+      "last_played_at": "2026-10-29",
+      "is_complete": true,
       "hours_played": 58.0,
       "rating": 8,
       "played_platforms": [
@@ -173,7 +178,8 @@
       "released_at": "2026-03-19"
     },
     "completion": {
-      "completed_at": "2026-10-02",
+      "last_played_at": "2026-10-02",
+      "is_complete": true,
       "hours_played": 103.2,
       "rating": 8,
       "played_platforms": [
@@ -204,7 +210,8 @@
       "released_at": "2026-03-17"
     },
     "completion": {
-      "completed_at": "2026-08-29",
+      "last_played_at": "2026-08-29",
+      "is_complete": true,
       "hours_played": 29.6,
       "rating": 8,
       "played_platforms": [
@@ -244,7 +251,8 @@
       "released_at": "2026-07-10"
     },
     "completion": {
-      "completed_at": "2026-07-26",
+      "last_played_at": "2026-07-26",
+      "is_complete": false,
       "hours_played": 40.7,
       "rating": 7,
       "played_platforms": [
@@ -281,7 +289,8 @@
       "released_at": "2015-06-23"
     },
     "completion": {
-      "completed_at": "2026-07-24",
+      "last_played_at": "2026-07-24",
+      "is_complete": true,
       "hours_played": 10.7,
       "rating": 8,
       "played_platforms": [
@@ -312,7 +321,8 @@
       "released_at": "2022-07-14"
     },
     "completion": {
-      "completed_at": "2026-07-19",
+      "last_played_at": "2026-07-19",
+      "is_complete": true,
       "hours_played": 57.9,
       "rating": 9,
       "played_platforms": [
@@ -343,7 +353,8 @@
       "released_at": "2026-01-29"
     },
     "completion": {
-      "completed_at": "2026-07-10",
+      "last_played_at": "2026-07-10",
+      "is_complete": true,
       "hours_played": 6.8,
       "rating": 6,
       "played_platforms": [
@@ -377,7 +388,8 @@
       "released_at": "2025-03-06"
     },
     "completion": {
-      "completed_at": "2026-06-20",
+      "last_played_at": "2026-06-20",
+      "is_complete": true,
       "hours_played": 13.7,
       "rating": 7,
       "played_platforms": [
@@ -417,7 +429,8 @@
       "released_at": "2015-06-05"
     },
     "completion": {
-      "completed_at": "2026-06-19",
+      "last_played_at": "2026-06-19",
+      "is_complete": false,
       "hours_played": 191.1,
       "rating": 9,
       "played_platforms": [
@@ -451,7 +464,8 @@
       "released_at": "2026-03-05"
     },
     "completion": {
-      "completed_at": "2026-06-16",
+      "last_played_at": "2026-06-16",
+      "is_complete": true,
       "hours_played": 143.2,
       "rating": 9,
       "played_platforms": [
@@ -485,7 +499,8 @@
       "released_at": "2025-09-04"
     },
     "completion": {
-      "completed_at": "2026-04-19",
+      "last_played_at": "2026-04-19",
+      "is_complete": true,
       "hours_played": 54.8,
       "rating": 9,
       "played_platforms": [
@@ -513,7 +528,8 @@
       "released_at": "2025-06-05"
     },
     "completion": {
-      "completed_at": "2026-03-28",
+      "last_played_at": "2026-03-28",
+      "is_complete": false,
       "hours_played": 35.3,
       "rating": 9,
       "played_platforms": [
@@ -544,7 +560,8 @@
       "released_at": "2012-08-14"
     },
     "completion": {
-      "completed_at": "2026-03-18",
+      "last_played_at": "2026-03-18",
+      "is_complete": true,
       "hours_played": 74.5,
       "rating": 10,
       "played_platforms": [
@@ -578,7 +595,8 @@
       "released_at": "2024-02-29"
     },
     "completion": {
-      "completed_at": "2026-02-13",
+      "last_played_at": "2026-02-13",
+      "is_complete": true,
       "hours_played": 181.2,
       "rating": 8,
       "played_platforms": [
@@ -618,7 +636,8 @@
       "released_at": "2024-12-06"
     },
     "completion": {
-      "completed_at": "2026-02-03",
+      "last_played_at": "2026-02-03",
+      "is_complete": true,
       "hours_played": 252.3,
       "rating": 6,
       "played_platforms": [
@@ -649,7 +668,8 @@
       "released_at": "2021-06-10"
     },
     "completion": {
-      "completed_at": "2026-01-06",
+      "last_played_at": "2026-01-06",
+      "is_complete": true,
       "hours_played": 145.5,
       "rating": 7,
       "played_platforms": [
@@ -680,7 +700,8 @@
       "released_at": "2023-10-20"
     },
     "completion": {
-      "completed_at": "2025-12-04",
+      "last_played_at": "2025-12-04",
+      "is_complete": true,
       "hours_played": 22.0,
       "rating": 6,
       "played_platforms": [
@@ -711,7 +732,8 @@
       "released_at": "2024-05-08"
     },
     "completion": {
-      "completed_at": "2025-11-13",
+      "last_played_at": "2025-11-13",
+      "is_complete": true,
       "hours_played": 39.5,
       "rating": 8,
       "played_platforms": [
@@ -735,7 +757,8 @@
       "released_at": "2025-08-28"
     },
     "completion": {
-      "completed_at": "2025-10-12",
+      "last_played_at": "2025-10-12",
+      "is_complete": true,
       "hours_played": 12.6,
       "rating": 9,
       "played_platforms": [
@@ -772,7 +795,8 @@
       "released_at": "2025-04-24"
     },
     "completion": {
-      "completed_at": "2025-08-03",
+      "last_played_at": "2025-08-03",
+      "is_complete": true,
       "hours_played": 63.3,
       "rating": 9,
       "played_platforms": [
@@ -806,7 +830,8 @@
       "released_at": "2024-04-26"
     },
     "completion": {
-      "completed_at": "2025-06-25",
+      "last_played_at": "2025-06-25",
+      "is_complete": true,
       "hours_played": 60.9,
       "rating": 9,
       "played_platforms": [
@@ -843,7 +868,8 @@
       "released_at": "2025-05-30"
     },
     "completion": {
-      "completed_at": "2025-06-15",
+      "last_played_at": "2025-06-15",
+      "is_complete": true,
       "hours_played": 73.4,
       "rating": 6,
       "played_platforms": [
@@ -874,7 +900,8 @@
       "released_at": "2018-07-13"
     },
     "completion": {
-      "completed_at": "2025-05-02",
+      "last_played_at": "2025-05-02",
+      "is_complete": false,
       "hours_played": 86.4,
       "rating": 8,
       "played_platforms": [
@@ -914,7 +941,8 @@
       "released_at": "2025-01-22"
     },
     "completion": {
-      "completed_at": "2025-03-28",
+      "last_played_at": "2025-03-28",
+      "is_complete": true,
       "hours_played": 20.5,
       "rating": 10,
       "played_platforms": [
@@ -951,7 +979,8 @@
       "released_at": "2024-02-20"
     },
     "completion": {
-      "completed_at": "2025-02-25",
+      "last_played_at": "2025-02-25",
+      "is_complete": false,
       "hours_played": 59.9,
       "rating": 10,
       "played_platforms": [
@@ -988,7 +1017,8 @@
       "released_at": "2022-06-24"
     },
     "completion": {
-      "completed_at": "2025-01-20",
+      "last_played_at": "2025-01-20",
+      "is_complete": true,
       "hours_played": 24.8,
       "rating": 10,
       "played_platforms": [
@@ -1019,7 +1049,8 @@
       "released_at": "2020-09-04"
     },
     "completion": {
-      "completed_at": "2025-01-19",
+      "last_played_at": "2025-01-19",
+      "is_complete": true,
       "hours_played": 6.8,
       "rating": 9,
       "played_platforms": [
@@ -1050,7 +1081,8 @@
       "released_at": "2024-09-24"
     },
     "completion": {
-      "completed_at": "2025-01-17",
+      "last_played_at": "2025-01-17",
+      "is_complete": true,
       "hours_played": 14.1,
       "rating": 9,
       "played_platforms": [
@@ -1087,7 +1119,8 @@
       "released_at": "2023-03-30"
     },
     "completion": {
-      "completed_at": "2024-11-30",
+      "last_played_at": "2024-11-30",
+      "is_complete": true,
       "hours_played": 19.4,
       "rating": 10,
       "played_platforms": [
@@ -1121,7 +1154,8 @@
       "released_at": "2024-08-20"
     },
     "completion": {
-      "completed_at": "2024-10-13",
+      "last_played_at": "2024-10-13",
+      "is_complete": true,
       "hours_played": 42.5,
       "rating": 8,
       "played_platforms": [
@@ -1155,7 +1189,8 @@
       "released_at": "2024-09-10"
     },
     "completion": {
-      "completed_at": "2024-09-30",
+      "last_played_at": "2024-09-30",
+      "is_complete": true,
       "hours_played": 59.0,
       "rating": 9,
       "played_platforms": [
@@ -1192,7 +1227,8 @@
       "released_at": "2020-08-14"
     },
     "completion": {
-      "completed_at": "2024-09-23",
+      "last_played_at": "2024-09-23",
+      "is_complete": false,
       "hours_played": 39.0,
       "rating": 8,
       "played_platforms": [
@@ -1229,7 +1265,8 @@
       "released_at": "2020-05-14"
     },
     "completion": {
-      "completed_at": "2024-09-10",
+      "last_played_at": "2024-09-10",
+      "is_complete": false,
       "hours_played": 31.3,
       "rating": 10,
       "played_platforms": [
@@ -1263,7 +1300,8 @@
       "released_at": "2015-07-06"
     },
     "completion": {
-      "completed_at": "2024-08-14",
+      "last_played_at": "2024-08-14",
+      "is_complete": false,
       "hours_played": 248.8,
       "rating": 8,
       "played_platforms": [
@@ -1300,7 +1338,8 @@
       "released_at": "2011-01-01"
     },
     "completion": {
-      "completed_at": "2024-08-14",
+      "last_played_at": "2024-08-14",
+      "is_complete": false,
       "hours_played": 49.6,
       "rating": 8,
       "played_platforms": [
@@ -1331,7 +1370,8 @@
       "released_at": "2017-03-09"
     },
     "completion": {
-      "completed_at": "2024-07-26",
+      "last_played_at": "2024-07-26",
+      "is_complete": true,
       "hours_played": 44.7,
       "rating": 9,
       "played_platforms": [
@@ -1380,7 +1420,8 @@
       "released_at": "2023-11-14"
     },
     "completion": {
-      "completed_at": "2024-03-06",
+      "last_played_at": "2024-03-06",
+      "is_complete": true,
       "hours_played": 45.4,
       "rating": 9,
       "played_platforms": [
@@ -1411,7 +1452,8 @@
       "released_at": "2020-11-12"
     },
     "completion": {
-      "completed_at": "2024-01-03",
+      "last_played_at": "2024-01-03",
+      "is_complete": true,
       "hours_played": 20.0,
       "rating": 7,
       "played_platforms": [
@@ -1448,7 +1490,8 @@
       "released_at": "2022-02-01"
     },
     "completion": {
-      "completed_at": "2023-12-09",
+      "last_played_at": "2023-12-09",
+      "is_complete": true,
       "hours_played": 93.4,
       "rating": 9,
       "played_platforms": [
@@ -1482,7 +1525,8 @@
       "released_at": "2021-02-05"
     },
     "completion": {
-      "completed_at": "2023-08-01",
+      "last_played_at": "2023-08-01",
+      "is_complete": true,
       "hours_played": 77.4,
       "rating": 8,
       "played_platforms": [
@@ -1513,7 +1557,8 @@
       "released_at": "2023-05-12"
     },
     "completion": {
-      "completed_at": "2023-06-17",
+      "last_played_at": "2023-06-17",
+      "is_complete": true,
       "hours_played": 100.0,
       "rating": 8,
       "played_platforms": [
@@ -1556,7 +1601,8 @@
       "released_at": "2019-01-23"
     },
     "completion": {
-      "completed_at": "2023-01-24",
+      "last_played_at": "2023-01-24",
+      "is_complete": true,
       "hours_played": 50.0,
       "rating": 9,
       "played_platforms": [
@@ -1587,7 +1633,8 @@
       "released_at": "2016-03-11"
     },
     "completion": {
-      "completed_at": "2022-09-25",
+      "last_played_at": "2022-09-25",
+      "is_complete": true,
       "hours_played": 11.3,
       "rating": 10,
       "played_platforms": [
@@ -1627,7 +1674,8 @@
       "released_at": "2017-09-29"
     },
     "completion": {
-      "completed_at": "2022-08-22",
+      "last_played_at": "2022-08-22",
+      "is_complete": true,
       "hours_played": 17.5,
       "rating": 10,
       "played_platforms": [
@@ -1658,7 +1706,8 @@
       "released_at": "2020-03-10"
     },
     "completion": {
-      "completed_at": "2022-08-11",
+      "last_played_at": "2022-08-11",
+      "is_complete": true,
       "hours_played": 11.3,
       "rating": 10,
       "played_platforms": [
@@ -1689,7 +1738,8 @@
       "released_at": "2012-10-19"
     },
     "completion": {
-      "completed_at": "2022-07-03",
+      "last_played_at": "2022-07-03",
+      "is_complete": false,
       "hours_played": 40.1,
       "rating": 8,
       "played_platforms": [
@@ -1720,7 +1770,8 @@
       "released_at": "2022-02-25"
     },
     "completion": {
-      "completed_at": "2022-04-03",
+      "last_played_at": "2022-04-03",
+      "is_complete": true,
       "hours_played": 370.0,
       "rating": 10,
       "played_platforms": [
@@ -1751,7 +1802,8 @@
       "released_at": "2013-12-26"
     },
     "completion": {
-      "completed_at": "2021-11-27",
+      "last_played_at": "2021-11-27",
+      "is_complete": false,
       "hours_played": 52.5,
       "rating": 10,
       "played_platforms": [
@@ -1782,7 +1834,8 @@
       "released_at": "2016-04-14"
     },
     "completion": {
-      "completed_at": "2021-10-28",
+      "last_played_at": "2021-10-28",
+      "is_complete": true,
       "hours_played": 55.9,
       "rating": 10,
       "played_platforms": [
@@ -1819,7 +1872,8 @@
       "released_at": "2021-06-21"
     },
     "completion": {
-      "completed_at": "2021-09-19",
+      "last_played_at": "2021-09-19",
+      "is_complete": true,
       "hours_played": 16.6,
       "rating": 9,
       "played_platforms": [
@@ -1853,7 +1907,8 @@
       "released_at": "2021-04-23"
     },
     "completion": {
-      "completed_at": "2021-08-28",
+      "last_played_at": "2021-08-28",
+      "is_complete": true,
       "hours_played": 50.2,
       "rating": 8,
       "played_platforms": [
@@ -1884,7 +1939,8 @@
       "released_at": "2018-01-23"
     },
     "completion": {
-      "completed_at": "2021-07-07",
+      "last_played_at": "2021-07-07",
+      "is_complete": true,
       "hours_played": 26.9,
       "rating": 9,
       "played_platforms": [
@@ -1918,7 +1974,8 @@
       "released_at": "2017-02-24"
     },
     "completion": {
-      "completed_at": "2021-06-18",
+      "last_played_at": "2021-06-18",
+      "is_complete": true,
       "hours_played": 38.6,
       "rating": 9,
       "played_platforms": [
@@ -1955,7 +2012,8 @@
       "released_at": "2017-09-14"
     },
     "completion": {
-      "completed_at": "2020-08-30",
+      "last_played_at": "2020-08-30",
+      "is_complete": true,
       "hours_played": 97.8,
       "rating": 9,
       "played_platforms": [
@@ -1986,7 +2044,8 @@
       "released_at": "2018-05-23"
     },
     "completion": {
-      "completed_at": "2020-08-27",
+      "last_played_at": "2020-08-27",
+      "is_complete": true,
       "hours_played": 50.8,
       "rating": 10,
       "played_platforms": [
@@ -2020,7 +2079,8 @@
       "released_at": "2016-01-26"
     },
     "completion": {
-      "completed_at": "2020-07-18",
+      "last_played_at": "2020-07-18",
+      "is_complete": true,
       "hours_played": 24.8,
       "rating": 10,
       "played_platforms": [
@@ -2051,7 +2111,8 @@
       "released_at": "2019-09-26"
     },
     "completion": {
-      "completed_at": "2020-07-08",
+      "last_played_at": "2020-07-08",
+      "is_complete": true,
       "hours_played": 63.9,
       "rating": 8,
       "played_platforms": [
@@ -2079,7 +2140,8 @@
       "released_at": "2019-11-15"
     },
     "completion": {
-      "completed_at": "2020-05-16",
+      "last_played_at": "2020-05-16",
+      "is_complete": true,
       "hours_played": 15.4,
       "rating": 7,
       "played_platforms": [
@@ -2113,7 +2175,8 @@
       "released_at": "2019-11-15"
     },
     "completion": {
-      "completed_at": "2020-03-05",
+      "last_played_at": "2020-03-05",
+      "is_complete": true,
       "hours_played": 27.6,
       "rating": 7,
       "played_platforms": [
@@ -2144,7 +2207,8 @@
       "released_at": "2015-04-02"
     },
     "completion": {
-      "completed_at": "2019-12-16",
+      "last_played_at": "2019-12-16",
+      "is_complete": true,
       "hours_played": 103.7,
       "rating": 7,
       "played_platforms": [
@@ -2178,7 +2242,8 @@
       "released_at": "2019-09-20"
     },
     "completion": {
-      "completed_at": "2019-10-11",
+      "last_played_at": "2019-10-11",
+      "is_complete": true,
       "hours_played": 21.0,
       "rating": 9,
       "played_platforms": [
@@ -2209,7 +2274,8 @@
       "released_at": "2016-05-24"
     },
     "completion": {
-      "completed_at": "2019-10-02",
+      "last_played_at": "2019-10-02",
+      "is_complete": false,
       "hours_played": 80.0,
       "rating": null,
       "played_platforms": [
@@ -2237,7 +2303,8 @@
       "released_at": "2019-03-22"
     },
     "completion": {
-      "completed_at": "2019-05-19",
+      "last_played_at": "2019-05-19",
+      "is_complete": true,
       "hours_played": 73.5,
       "rating": 10,
       "played_platforms": [
@@ -2271,7 +2338,8 @@
       "released_at": "2019-01-25"
     },
     "completion": {
-      "completed_at": "2019-02-14",
+      "last_played_at": "2019-02-14",
+      "is_complete": true,
       "hours_played": 40.0,
       "rating": 7,
       "played_platforms": [
@@ -2302,7 +2370,8 @@
       "released_at": "2018-09-07"
     },
     "completion": {
-      "completed_at": "2018-10-16",
+      "last_played_at": "2018-10-16",
+      "is_complete": true,
       "hours_played": 30.0,
       "rating": 9,
       "played_platforms": [
@@ -2336,7 +2405,8 @@
       "released_at": "2018-04-20"
     },
     "completion": {
-      "completed_at": "2018-04-29",
+      "last_played_at": "2018-04-29",
+      "is_complete": true,
       "hours_played": 50.0,
       "rating": 9,
       "played_platforms": [
@@ -2370,7 +2440,8 @@
       "released_at": "2017-03-03"
     },
     "completion": {
-      "completed_at": "2017-11-12",
+      "last_played_at": "2017-11-12",
+      "is_complete": true,
       "hours_played": 90.0,
       "rating": 8,
       "played_platforms": [
@@ -2404,7 +2475,8 @@
       "released_at": "2016-09-15"
     },
     "completion": {
-      "completed_at": "2017-05-19",
+      "last_played_at": "2017-05-19",
+      "is_complete": true,
       "hours_played": 98.0,
       "rating": 10,
       "played_platforms": [
@@ -2435,7 +2507,8 @@
       "released_at": "2015-10-01"
     },
     "completion": {
-      "completed_at": "2017-04-04",
+      "last_played_at": "2017-04-04",
+      "is_complete": true,
       "hours_played": 42.0,
       "rating": 7,
       "played_platforms": [
@@ -2466,7 +2539,8 @@
       "released_at": "2017-02-23"
     },
     "completion": {
-      "completed_at": "2017-03-17",
+      "last_played_at": "2017-03-17",
+      "is_complete": true,
       "hours_played": 85.0,
       "rating": 10,
       "played_platforms": [
@@ -2500,7 +2574,8 @@
       "released_at": "2015-03-24"
     },
     "completion": {
-      "completed_at": "2017-01-26",
+      "last_played_at": "2017-01-26",
+      "is_complete": true,
       "hours_played": 110.0,
       "rating": 10,
       "played_platforms": [
@@ -2534,7 +2609,8 @@
       "released_at": "2016-11-29"
     },
     "completion": {
-      "completed_at": "2017-01-21",
+      "last_played_at": "2017-01-21",
+      "is_complete": true,
       "hours_played": 50.0,
       "rating": 6,
       "played_platforms": [
@@ -2562,7 +2638,8 @@
       "released_at": "2012-10-11"
     },
     "completion": {
-      "completed_at": "2016-12-02",
+      "last_played_at": "2016-12-02",
+      "is_complete": false,
       "hours_played": 20.0,
       "rating": 9,
       "played_platforms": [
@@ -2593,7 +2670,8 @@
       "released_at": "2016-03-24"
     },
     "completion": {
-      "completed_at": "2016-05-10",
+      "last_played_at": "2016-05-10",
+      "is_complete": true,
       "hours_played": 152.3,
       "rating": 9,
       "played_platforms": [
@@ -2624,7 +2702,8 @@
       "released_at": "2012-03-29"
     },
     "completion": {
-      "completed_at": "2015-12-20",
+      "last_played_at": "2015-12-20",
+      "is_complete": true,
       "hours_played": 20.0,
       "rating": 5,
       "played_platforms": [
@@ -2664,7 +2743,8 @@
       "released_at": "2011-11-01"
     },
     "completion": {
-      "completed_at": "2015-07-25",
+      "last_played_at": "2015-07-25",
+      "is_complete": true,
       "hours_played": 3.9,
       "rating": 9,
       "played_platforms": [
@@ -2695,7 +2775,8 @@
       "released_at": "2013-03-14"
     },
     "completion": {
-      "completed_at": "2015-05-01",
+      "last_played_at": "2015-05-01",
+      "is_complete": true,
       "hours_played": 25.0,
       "rating": 7,
       "played_platforms": [
@@ -2729,7 +2810,8 @@
       "released_at": "2013-09-17"
     },
     "completion": {
-      "completed_at": "2014-12-01",
+      "last_played_at": "2014-12-01",
+      "is_complete": true,
       "hours_played": 32.0,
       "rating": 7,
       "played_platforms": [
@@ -2760,7 +2842,8 @@
       "released_at": "2011-09-22"
     },
     "completion": {
-      "completed_at": "2012-10-14",
+      "last_played_at": "2012-10-14",
+      "is_complete": true,
       "hours_played": 60.0,
       "rating": 9,
       "played_platforms": [
@@ -2794,7 +2877,8 @@
       "released_at": "2012-05-29"
     },
     "completion": {
-      "completed_at": "2012-07-16",
+      "last_played_at": "2012-07-16",
+      "is_complete": true,
       "hours_played": 54.7,
       "rating": 10,
       "played_platforms": [
@@ -2831,7 +2915,8 @@
       "released_at": "2010-10-15"
     },
     "completion": {
-      "completed_at": "2012-04-28",
+      "last_played_at": "2012-04-28",
+      "is_complete": true,
       "hours_played": 32.0,
       "rating": 8,
       "played_platforms": [
@@ -2862,7 +2947,8 @@
       "released_at": "2008-11-04"
     },
     "completion": {
-      "completed_at": "2011-08-02",
+      "last_played_at": "2011-08-02",
+      "is_complete": true,
       "hours_played": 23.0,
       "rating": 8,
       "played_platforms": [
@@ -2896,7 +2982,8 @@
       "released_at": "2011-03-03"
     },
     "completion": {
-      "completed_at": "2011-05-05",
+      "last_played_at": "2011-05-05",
+      "is_complete": true,
       "hours_played": 40.0,
       "rating": 9,
       "played_platforms": [
@@ -2924,7 +3011,8 @@
       "released_at": "2009-09-09"
     },
     "completion": {
-      "completed_at": "2011-04-23",
+      "last_played_at": "2011-04-23",
+      "is_complete": true,
       "hours_played": 81.0,
       "rating": 10,
       "played_platforms": [
@@ -2958,7 +3046,8 @@
       "released_at": "2008-04-29"
     },
     "completion": {
-      "completed_at": "2010-09-16",
+      "last_played_at": "2010-09-16",
+      "is_complete": true,
       "hours_played": 31.03,
       "rating": 8,
       "played_platforms": [
@@ -2989,7 +3078,8 @@
       "released_at": "2010-03-26"
     },
     "completion": {
-      "completed_at": "2010-07-23",
+      "last_played_at": "2010-07-23",
+      "is_complete": true,
       "hours_played": 40.2,
       "rating": 9,
       "played_platforms": [
@@ -3023,7 +3113,8 @@
       "released_at": "2010-03-16"
     },
     "completion": {
-      "completed_at": "2010-07-17",
+      "last_played_at": "2010-07-17",
+      "is_complete": true,
       "hours_played": 11.0,
       "rating": 7,
       "played_platforms": [
@@ -3057,7 +3148,8 @@
       "released_at": "2009-10-29"
     },
     "completion": {
-      "completed_at": "2010-06-16",
+      "last_played_at": "2010-06-16",
+      "is_complete": true,
       "hours_played": 50.1,
       "rating": 9,
       "played_platforms": [
@@ -3094,7 +3186,8 @@
       "released_at": "2008-12-02"
     },
     "completion": {
-      "completed_at": "2009-12-12",
+      "last_played_at": "2009-12-12",
+      "is_complete": true,
       "hours_played": 11.37,
       "rating": 7,
       "played_platforms": [
@@ -3122,7 +3215,8 @@
       "released_at": "2009-01-23"
     },
     "completion": {
-      "completed_at": "2009-07-24",
+      "last_played_at": "2009-07-24",
+      "is_complete": true,
       "hours_played": 9.8,
       "rating": 4,
       "played_platforms": [
@@ -3156,7 +3250,8 @@
       "released_at": "2000-04-27"
     },
     "completion": {
-      "completed_at": "2009-07-15",
+      "last_played_at": "2009-07-15",
+      "is_complete": true,
       "hours_played": 20.0,
       "rating": 7,
       "played_platforms": [
@@ -3187,7 +3282,8 @@
       "released_at": "2006-03-16"
     },
     "completion": {
-      "completed_at": "2009-06-10",
+      "last_played_at": "2009-06-10",
+      "is_complete": true,
       "hours_played": 120.0,
       "rating": 9,
       "played_platforms": [
@@ -3224,7 +3320,8 @@
       "released_at": "2008-12-18"
     },
     "completion": {
-      "completed_at": "2009-06-06",
+      "last_played_at": "2009-06-06",
+      "is_complete": true,
       "hours_played": 50.0,
       "rating": 9,
       "played_platforms": [
@@ -3255,7 +3352,8 @@
       "released_at": "2008-03-04"
     },
     "completion": {
-      "completed_at": "2009-04-02",
+      "last_played_at": "2009-04-02",
+      "is_complete": true,
       "hours_played": 7.0,
       "rating": 8,
       "played_platforms": [
@@ -3289,7 +3387,8 @@
       "released_at": "2006-04-07"
     },
     "completion": {
-      "completed_at": "2008-12-10",
+      "last_played_at": "2008-12-10",
+      "is_complete": true,
       "hours_played": 7.0,
       "rating": 8,
       "played_platforms": [
@@ -3320,7 +3419,8 @@
       "released_at": "2007-03-29"
     },
     "completion": {
-      "completed_at": "2008-11-16",
+      "last_played_at": "2008-11-16",
+      "is_complete": true,
       "hours_played": 80.0,
       "rating": 10,
       "played_platforms": [
@@ -3354,7 +3454,8 @@
       "released_at": "2006-11-16"
     },
     "completion": {
-      "completed_at": "2008-11-03",
+      "last_played_at": "2008-11-03",
+      "is_complete": true,
       "hours_played": 30.0,
       "rating": 8,
       "played_platforms": [
@@ -3382,7 +3483,8 @@
       "released_at": "2007-10-04"
     },
     "completion": {
-      "completed_at": "2008-09-03",
+      "last_played_at": "2008-09-03",
+      "is_complete": true,
       "hours_played": 15.0,
       "rating": 7,
       "played_platforms": [
@@ -3413,7 +3515,8 @@
       "released_at": "2006-02-16"
     },
     "completion": {
-      "completed_at": "2008-05-21",
+      "last_played_at": "2008-05-21",
+      "is_complete": false,
       "hours_played": 15.3,
       "rating": 7,
       "played_platforms": [
@@ -3441,7 +3544,8 @@
       "released_at": "2007-12-20"
     },
     "completion": {
-      "completed_at": "2008-05-09",
+      "last_played_at": "2008-05-09",
+      "is_complete": true,
       "hours_played": 57.0,
       "rating": 8,
       "played_platforms": [
@@ -3472,7 +3576,8 @@
       "released_at": "2007-10-09"
     },
     "completion": {
-      "completed_at": "2008-04-22",
+      "last_played_at": "2008-04-22",
+      "is_complete": true,
       "hours_played": 5.08,
       "rating": 8,
       "played_platforms": [
@@ -3500,7 +3605,8 @@
       "released_at": "2006-06-01"
     },
     "completion": {
-      "completed_at": "2008-04-10",
+      "last_played_at": "2008-04-10",
+      "is_complete": true,
       "hours_played": 3.59,
       "rating": 8,
       "played_platforms": [
@@ -3528,7 +3634,8 @@
       "released_at": "2004-11-16"
     },
     "completion": {
-      "completed_at": "2008-04-04",
+      "last_played_at": "2008-04-04",
+      "is_complete": true,
       "hours_played": 14.0,
       "rating": 10,
       "played_platforms": [
@@ -3559,7 +3666,8 @@
       "released_at": "2007-10-28"
     },
     "completion": {
-      "completed_at": "2007-12-05",
+      "last_played_at": "2007-12-05",
+      "is_complete": true,
       "hours_played": 81.0,
       "rating": 10,
       "played_platforms": [
@@ -3587,7 +3695,8 @@
       "released_at": "2005-12-22"
     },
     "completion": {
-      "completed_at": "2007-10-14",
+      "last_played_at": "2007-10-14",
+      "is_complete": true,
       "hours_played": 32.0,
       "rating": 8,
       "played_platforms": [
@@ -3621,7 +3730,8 @@
       "released_at": "2007-03-13"
     },
     "completion": {
-      "completed_at": "2007-05-13",
+      "last_played_at": "2007-05-13",
+      "is_complete": true,
       "hours_played": 13.91,
       "rating": 10,
       "played_platforms": [
@@ -3652,7 +3762,8 @@
       "released_at": "2005-09-18"
     },
     "completion": {
-      "completed_at": "2007-03-26",
+      "last_played_at": "2007-03-26",
+      "is_complete": true,
       "hours_played": 20.0,
       "rating": 10,
       "played_platforms": [
@@ -3683,7 +3794,8 @@
       "released_at": "2005-12-22"
     },
     "completion": {
-      "completed_at": "2006-06-29",
+      "last_played_at": "2006-06-29",
+      "is_complete": true,
       "hours_played": 60.0,
       "rating": 10,
       "played_platforms": [
@@ -3711,7 +3823,8 @@
       "released_at": "2005-07-29"
     },
     "completion": {
-      "completed_at": "2006-05-10",
+      "last_played_at": "2006-05-10",
+      "is_complete": false,
       "hours_played": 9.7,
       "rating": 6,
       "played_platforms": [
@@ -3742,7 +3855,8 @@
       "released_at": "2005-09-20"
     },
     "completion": {
-      "completed_at": "2006-04-03",
+      "last_played_at": "2006-04-03",
+      "is_complete": true,
       "hours_played": 30.0,
       "rating": 8,
       "played_platforms": [
@@ -3770,7 +3884,8 @@
       "released_at": "2005-10-31"
     },
     "completion": {
-      "completed_at": "2006-03-08",
+      "last_played_at": "2006-03-08",
+      "is_complete": true,
       "hours_played": 30.0,
       "rating": 9,
       "played_platforms": [
@@ -3804,7 +3919,8 @@
       "released_at": "2005-12-01"
     },
     "completion": {
-      "completed_at": "2006-03-01",
+      "last_played_at": "2006-03-01",
+      "is_complete": true,
       "hours_played": 10.5,
       "rating": 7,
       "played_platforms": [],
@@ -3834,7 +3950,8 @@
       "released_at": "2005-10-18"
     },
     "completion": {
-      "completed_at": "2005-11-29",
+      "last_played_at": "2005-11-29",
+      "is_complete": true,
       "hours_played": 15.0,
       "rating": 10,
       "played_platforms": [
@@ -3865,7 +3982,8 @@
       "released_at": "2003-04-14"
     },
     "completion": {
-      "completed_at": "2005-10-27",
+      "last_played_at": "2005-10-27",
+      "is_complete": true,
       "hours_played": 15.0,
       "rating": 8,
       "played_platforms": [
@@ -3896,7 +4014,8 @@
       "released_at": "2005-05-05"
     },
     "completion": {
-      "completed_at": "2005-10-12",
+      "last_played_at": "2005-10-12",
+      "is_complete": true,
       "hours_played": 8.0,
       "rating": 8,
       "played_platforms": [
@@ -3930,7 +4049,8 @@
       "released_at": "2004-10-26"
     },
     "completion": {
-      "completed_at": "2005-08-09",
+      "last_played_at": "2005-08-09",
+      "is_complete": true,
       "hours_played": 100.0,
       "rating": 10,
       "played_platforms": [
@@ -3964,7 +4084,8 @@
       "released_at": "2005-03-22"
     },
     "completion": {
-      "completed_at": "2005-05-11",
+      "last_played_at": "2005-05-11",
+      "is_complete": true,
       "hours_played": 11.5,
       "rating": 10,
       "played_platforms": [
@@ -3992,7 +4113,8 @@
       "released_at": "2004-11-16"
     },
     "completion": {
-      "completed_at": "2005-05-05",
+      "last_played_at": "2005-05-05",
+      "is_complete": true,
       "hours_played": 20.5,
       "rating": 8,
       "played_platforms": [
@@ -4026,7 +4148,8 @@
       "released_at": "2004-11-30"
     },
     "completion": {
-      "completed_at": "2005-02-28",
+      "last_played_at": "2005-02-28",
+      "is_complete": true,
       "hours_played": 15.5,
       "rating": 8,
       "played_platforms": [
@@ -4060,7 +4183,8 @@
       "released_at": "2004-11-17"
     },
     "completion": {
-      "completed_at": "2005-01-20",
+      "last_played_at": "2005-01-20",
+      "is_complete": true,
       "hours_played": 17.5,
       "rating": 10,
       "played_platforms": [
@@ -4088,7 +4212,8 @@
       "released_at": "2004-09-17"
     },
     "completion": {
-      "completed_at": "2004-11-15",
+      "last_played_at": "2004-11-15",
+      "is_complete": true,
       "hours_played": 7.5,
       "rating": 8,
       "played_platforms": [
@@ -4119,7 +4244,8 @@
       "released_at": "2003-07-15"
     },
     "completion": {
-      "completed_at": "2004-10-13",
+      "last_played_at": "2004-10-13",
+      "is_complete": false,
       "hours_played": 28.7,
       "rating": 10,
       "played_platforms": [
@@ -4153,7 +4279,8 @@
       "released_at": "1999-01-29"
     },
     "completion": {
-      "completed_at": "2004-10-01",
+      "last_played_at": "2004-10-01",
+      "is_complete": false,
       "hours_played": 14.0,
       "rating": 7,
       "played_platforms": [
@@ -4181,7 +4308,8 @@
       "released_at": "2001-11-11"
     },
     "completion": {
-      "completed_at": "2004-09-29",
+      "last_played_at": "2004-09-29",
+      "is_complete": true,
       "hours_played": 13.0,
       "rating": 9,
       "played_platforms": [
@@ -4212,7 +4340,8 @@
       "released_at": "2002-09-17"
     },
     "completion": {
-      "completed_at": "2004-05-16",
+      "last_played_at": "2004-05-16",
+      "is_complete": true,
       "hours_played": 60.7,
       "rating": 8,
       "played_platforms": [
@@ -4240,7 +4369,8 @@
       "released_at": "2003-11-14"
     },
     "completion": {
-      "completed_at": "2004-04-06",
+      "last_played_at": "2004-04-06",
+      "is_complete": true,
       "hours_played": 14.6,
       "rating": 7,
       "played_platforms": [
@@ -4271,7 +4401,8 @@
       "released_at": "2001-07-19"
     },
     "completion": {
-      "completed_at": "2004-04-05",
+      "last_played_at": "2004-04-05",
+      "is_complete": true,
       "hours_played": 50.0,
       "rating": 10,
       "played_platforms": [
@@ -4308,7 +4439,8 @@
       "released_at": "2001-10-22"
     },
     "completion": {
-      "completed_at": "2003-12-18",
+      "last_played_at": "2003-12-18",
+      "is_complete": true,
       "hours_played": 26.0,
       "rating": 7,
       "played_platforms": [
@@ -4342,7 +4474,8 @@
       "released_at": "2003-10-27"
     },
     "completion": {
-      "completed_at": "2003-11-30",
+      "last_played_at": "2003-11-30",
+      "is_complete": true,
       "hours_played": 30.0,
       "rating": 9,
       "played_platforms": [
@@ -4376,7 +4509,8 @@
       "released_at": "2002-11-19"
     },
     "completion": {
-      "completed_at": "2003-11-10",
+      "last_played_at": "2003-11-10",
+      "is_complete": true,
       "hours_played": 8.5,
       "rating": 7,
       "played_platforms": [
@@ -4413,7 +4547,8 @@
       "released_at": "2002-10-27"
     },
     "completion": {
-      "completed_at": "2003-06-06",
+      "last_played_at": "2003-06-06",
+      "is_complete": true,
       "hours_played": 40.5,
       "rating": 10,
       "played_platforms": [
@@ -4444,7 +4579,8 @@
       "released_at": "2001-10-28"
     },
     "completion": {
-      "completed_at": "2003-06-02",
+      "last_played_at": "2003-06-02",
+      "is_complete": true,
       "hours_played": 30.0,
       "rating": 8,
       "played_platforms": [
@@ -4472,7 +4608,8 @@
       "released_at": "1999-11-02"
     },
     "completion": {
-      "completed_at": "2003-03-17",
+      "last_played_at": "2003-03-17",
+      "is_complete": true,
       "hours_played": 44.0,
       "rating": 10,
       "played_platforms": [
@@ -4506,7 +4643,8 @@
       "released_at": "2003-11-11"
     },
     "completion": {
-      "completed_at": "2003-01-19",
+      "last_played_at": "2003-01-19",
+      "is_complete": true,
       "hours_played": 9.5,
       "rating": 10,
       "played_platforms": [
@@ -4540,7 +4678,8 @@
       "released_at": "2000-10-10"
     },
     "completion": {
-      "completed_at": "2002-08-25",
+      "last_played_at": "2002-08-25",
+      "is_complete": true,
       "hours_played": 11.0,
       "rating": 8,
       "played_platforms": [
@@ -4574,7 +4713,8 @@
       "released_at": "2001-09-14"
     },
     "completion": {
-      "completed_at": "2002-05-06",
+      "last_played_at": "2002-05-06",
+      "is_complete": true,
       "hours_played": 13.0,
       "rating": 8,
       "played_platforms": [],
@@ -4604,7 +4744,8 @@
       "released_at": "1998-09-12"
     },
     "completion": {
-      "completed_at": "2001-12-08",
+      "last_played_at": "2001-12-08",
+      "is_complete": true,
       "hours_played": 30.0,
       "rating": 9,
       "played_platforms": [
@@ -4632,7 +4773,8 @@
       "released_at": "1999-10-19"
     },
     "completion": {
-      "completed_at": "2001-11-10",
+      "last_played_at": "2001-11-10",
+      "is_complete": true,
       "hours_played": 30.0,
       "rating": 9,
       "played_platforms": [
@@ -4660,7 +4802,8 @@
       "released_at": "1998-10-29"
     },
     "completion": {
-      "completed_at": "2001-07-09",
+      "last_played_at": "2001-07-09",
+      "is_complete": false,
       "hours_played": 20.2,
       "rating": 6,
       "played_platforms": [
@@ -4691,7 +4834,8 @@
       "released_at": "1999-11-02"
     },
     "completion": {
-      "completed_at": "2001-07-09",
+      "last_played_at": "2001-07-09",
+      "is_complete": true,
       "hours_played": 9.0,
       "rating": 7,
       "played_platforms": [
@@ -4719,7 +4863,8 @@
       "released_at": "1997-08-21"
     },
     "completion": {
-      "completed_at": "2001-07-08",
+      "last_played_at": "2001-07-08",
+      "is_complete": true,
       "hours_played": 20.0,
       "rating": 6,
       "played_platforms": [
@@ -4753,7 +4898,8 @@
       "released_at": "1993-11-21"
     },
     "completion": {
-      "completed_at": "2001-06-16",
+      "last_played_at": "2001-06-16",
+      "is_complete": true,
       "hours_played": 20.0,
       "rating": 9,
       "played_platforms": [
@@ -4781,7 +4927,8 @@
       "released_at": "2000-09-19"
     },
     "completion": {
-      "completed_at": "2001-04-19",
+      "last_played_at": "2001-04-19",
+      "is_complete": true,
       "hours_played": 30.0,
       "rating": 9,
       "played_platforms": [
@@ -4812,7 +4959,8 @@
       "released_at": "1998-11-03"
     },
     "completion": {
-      "completed_at": "2001-03-12",
+      "last_played_at": "2001-03-12",
+      "is_complete": true,
       "hours_played": 5.3,
       "rating": 8,
       "played_platforms": [
@@ -4840,7 +4988,8 @@
       "released_at": "1997-06-12"
     },
     "completion": {
-      "completed_at": "2001-02-01",
+      "last_played_at": "2001-02-01",
+      "is_complete": true,
       "hours_played": 6.0,
       "rating": 6,
       "played_platforms": [
@@ -4868,7 +5017,8 @@
       "released_at": "1997-12-11"
     },
     "completion": {
-      "completed_at": "2000-06-18",
+      "last_played_at": "2000-06-18",
+      "is_complete": true,
       "hours_played": 5.5,
       "rating": 7,
       "played_platforms": [
@@ -4896,7 +5046,8 @@
       "released_at": "1999-11-16"
     },
     "completion": {
-      "completed_at": "2000-04-15",
+      "last_played_at": "2000-04-15",
+      "is_complete": true,
       "hours_played": 6.0,
       "rating": 7,
       "played_platforms": [
@@ -4930,7 +5081,8 @@
       "released_at": "1998-03-26"
     },
     "completion": {
-      "completed_at": "2000-04-06",
+      "last_played_at": "2000-04-06",
+      "is_complete": true,
       "hours_played": 25.0,
       "rating": 7,
       "played_platforms": [
@@ -4958,7 +5110,8 @@
       "released_at": "1999-09-29"
     },
     "completion": {
-      "completed_at": "2000-03-25",
+      "last_played_at": "2000-03-25",
+      "is_complete": true,
       "hours_played": 30.0,
       "rating": 9,
       "played_platforms": [
@@ -4986,7 +5139,8 @@
       "released_at": "1999-05-18"
     },
     "completion": {
-      "completed_at": "2000-03-07",
+      "last_played_at": "2000-03-07",
+      "is_complete": true,
       "hours_played": 18.0,
       "rating": 7,
       "played_platforms": [
@@ -5023,7 +5177,8 @@
       "released_at": "1999-03-31"
     },
     "completion": {
-      "completed_at": "2000-02-01",
+      "last_played_at": "2000-02-01",
+      "is_complete": false,
       "hours_played": 5.56,
       "rating": 5,
       "played_platforms": [
@@ -5051,7 +5206,8 @@
       "released_at": "1996-03-31"
     },
     "completion": {
-      "completed_at": "2000-02-01",
+      "last_played_at": "2000-02-01",
+      "is_complete": true,
       "hours_played": 5.78,
       "rating": 6,
       "played_platforms": [
@@ -5082,7 +5238,8 @@
       "released_at": "1997-11-06"
     },
     "completion": {
-      "completed_at": "1999-08-05",
+      "last_played_at": "1999-08-05",
+      "is_complete": true,
       "hours_played": 6.75,
       "rating": 7,
       "played_platforms": [
@@ -5110,7 +5267,8 @@
       "released_at": "1998-10-31"
     },
     "completion": {
-      "completed_at": "1999-05-08",
+      "last_played_at": "1999-05-08",
+      "is_complete": false,
       "hours_played": 5.0,
       "rating": 7,
       "played_platforms": [
@@ -5138,7 +5296,8 @@
       "released_at": "1996-09-09"
     },
     "completion": {
-      "completed_at": "1999-02-02",
+      "last_played_at": "1999-02-02",
+      "is_complete": true,
       "hours_played": 6.0,
       "rating": 7,
       "played_platforms": [
@@ -5166,7 +5325,8 @@
       "released_at": "1994-11-01"
     },
     "completion": {
-      "completed_at": "1998-12-02",
+      "last_played_at": "1998-12-02",
+      "is_complete": true,
       "hours_played": 3.0,
       "rating": 7,
       "played_platforms": [
@@ -5197,7 +5357,8 @@
       "released_at": "1998-06-10"
     },
     "completion": {
-      "completed_at": "1998-10-01",
+      "last_played_at": "1998-10-01",
+      "is_complete": true,
       "hours_played": 20.0,
       "rating": 6,
       "played_platforms": [
@@ -5225,7 +5386,8 @@
       "released_at": "1996-11-18"
     },
     "completion": {
-      "completed_at": "1998-09-20",
+      "last_played_at": "1998-09-20",
+      "is_complete": true,
       "hours_played": 4.5,
       "rating": 8,
       "played_platforms": [
@@ -5256,7 +5418,8 @@
       "released_at": "1995-06-30"
     },
     "completion": {
-      "completed_at": "1998-05-14",
+      "last_played_at": "1998-05-14",
+      "is_complete": false,
       "hours_played": 5.0,
       "rating": 6,
       "played_platforms": [
@@ -5287,7 +5450,8 @@
       "released_at": "1995-10-01"
     },
     "completion": {
-      "completed_at": "1997-07-18",
+      "last_played_at": "1997-07-18",
+      "is_complete": false,
       "hours_played": 3.0,
       "rating": 7,
       "played_platforms": [
@@ -5315,7 +5479,8 @@
       "released_at": "1992-03-27"
     },
     "completion": {
-      "completed_at": "1997-06-07",
+      "last_played_at": "1997-06-07",
+      "is_complete": true,
       "hours_played": 14.0,
       "rating": 9,
       "played_platforms": [
@@ -5346,7 +5511,8 @@
       "released_at": "1990-11-21"
     },
     "completion": {
-      "completed_at": "1996-08-08",
+      "last_played_at": "1996-08-08",
+      "is_complete": true,
       "hours_played": 15.0,
       "rating": 9,
       "played_platforms": [
@@ -5380,7 +5546,8 @@
       "released_at": "1993-06-04"
     },
     "completion": {
-      "completed_at": "1996-06-19",
+      "last_played_at": "1996-06-19",
+      "is_complete": true,
       "hours_played": 16.0,
       "rating": 8,
       "played_platforms": [
@@ -5411,7 +5578,8 @@
       "released_at": "1992-08-27"
     },
     "completion": {
-      "completed_at": "1996-06-05",
+      "last_played_at": "1996-06-05",
+      "is_complete": true,
       "hours_played": 15.0,
       "rating": 9,
       "played_platforms": [
@@ -5439,7 +5607,8 @@
       "released_at": "1994-11-18"
     },
     "completion": {
-      "completed_at": "1995-11-05",
+      "last_played_at": "1995-11-05",
+      "is_complete": true,
       "hours_played": 3.8,
       "rating": 7,
       "played_platforms": [
