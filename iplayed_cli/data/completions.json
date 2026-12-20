@@ -55496,6 +55496,234 @@
     },
     {
         "game": {
+            "id": 3946,
+            "slug": "the-hobbit",
+            "name": "The Hobbit",
+            "game_type": 0,
+            "game_status": null,
+            "cover": {
+                "id": 471222,
+                "alpha_channel": false,
+                "animated": false,
+                "height": 800,
+                "image_id": "coa3li",
+                "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa3li.jpg",
+                "width": 600
+            },
+            "artworks": [
+                {
+                    "id": 178977,
+                    "alpha_channel": true,
+                    "animated": false,
+                    "height": 1136,
+                    "image_id": "ar3u3l",
+                    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/ar3u3l.jpg",
+                    "width": 2560
+                }
+            ],
+            "platforms": [
+                {
+                    "id": 11,
+                    "abbreviation": "XBOX",
+                    "name": "Xbox",
+                    "logo": {
+                        "id": 266,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1000,
+                        "image_id": "pl7e",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pl7e.jpg",
+                        "width": 1000
+                    }
+                },
+                {
+                    "id": 21,
+                    "abbreviation": "NGC",
+                    "name": "Nintendo GameCube",
+                    "logo": {
+                        "id": 262,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1000,
+                        "image_id": "pl7a",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pl7a.jpg",
+                        "width": 1000
+                    }
+                },
+                {
+                    "id": 6,
+                    "abbreviation": "PC",
+                    "name": "PC (Microsoft Windows)",
+                    "logo": {
+                        "id": 670,
+                        "alpha_channel": false,
+                        "animated": false,
+                        "height": 69,
+                        "image_id": "plim",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plim.jpg",
+                        "width": 375
+                    }
+                },
+                {
+                    "id": 8,
+                    "abbreviation": "PS2",
+                    "name": "PlayStation 2",
+                    "logo": {
+                        "id": 254,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1000,
+                        "image_id": "pl72",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pl72.jpg",
+                        "width": 1000
+                    }
+                }
+            ],
+            "releases": [],
+            "genres": [
+                {
+                    "id": 8,
+                    "name": "Platform",
+                    "slug": "platform",
+                    "url": "https://www.igdb.com/genres/platform",
+                    "updated_at": 1323289215,
+                    "created_at": 1297639288
+                },
+                {
+                    "id": 31,
+                    "name": "Adventure",
+                    "slug": "adventure",
+                    "url": "https://www.igdb.com/genres/adventure",
+                    "updated_at": 1323568041,
+                    "created_at": 1323568041
+                }
+            ],
+            "game_modes": [
+                {
+                    "id": 1,
+                    "name": "Single player",
+                    "slug": "single-player",
+                    "url": "https://www.igdb.com/game_modes/single-player",
+                    "updated_at": 1323289216,
+                    "created_at": 1298968834
+                }
+            ],
+            "alternative_names": [],
+            "parent_game": null,
+            "version_parent": null,
+            "rating": null,
+            "rating_count": null,
+            "summary": "Step into the hairy hobbits' feet of Bilbo Baggins in Vivendi Universal Games' take on Tolkien's prequel to the massive Lord of the Rings trilogy.",
+            "dlcs": [],
+            "keywords": [
+                {
+                    "id": 490,
+                    "name": "tolkien"
+                },
+                {
+                    "id": 558,
+                    "name": "death"
+                },
+                {
+                    "id": 592,
+                    "name": "elves"
+                },
+                {
+                    "id": 1538,
+                    "name": "based on - book"
+                },
+                {
+                    "id": 2066,
+                    "name": "dwarves"
+                },
+                {
+                    "id": 2242,
+                    "name": "good vs evil"
+                },
+                {
+                    "id": 2415,
+                    "name": "bats"
+                },
+                {
+                    "id": 2472,
+                    "name": "sword & sorcery"
+                },
+                {
+                    "id": 3222,
+                    "name": "trolls"
+                },
+                {
+                    "id": 4142,
+                    "name": "licensed game"
+                },
+                {
+                    "id": 4345,
+                    "name": "bink video"
+                },
+                {
+                    "id": 4353,
+                    "name": "human"
+                },
+                {
+                    "id": 4359,
+                    "name": "polygonal 3d"
+                },
+                {
+                    "id": 4404,
+                    "name": "goblins"
+                },
+                {
+                    "id": 4879,
+                    "name": "potion"
+                },
+                {
+                    "id": 4918,
+                    "name": "real-time combat"
+                }
+            ],
+            "created_at": 1390266210,
+            "updated_at": 1796322030,
+            "url": "https://www.igdb.com/games/the-hobbit",
+            "total_rating": 66.80864891519859,
+            "total_rating_count": 39,
+            "first_release_date": 1068508800,
+            "released_at": "2003-11-11",
+            "developers": [
+                {
+                    "id": 1961,
+                    "name": "Inevitable Entertainment"
+                }
+            ],
+            "publishers": [
+                {
+                    "id": 147,
+                    "name": "Vivendi Universal"
+                },
+                {
+                    "id": 24,
+                    "name": "Sierra Entertainment"
+                }
+            ]
+        },
+        "completion": {
+            "last_played_at": "2004-07-10",
+            "hours_played": 6.0,
+            "played_platforms": [
+                {
+                    "id": 8,
+                    "name": "PlayStation 2"
+                }
+            ],
+            "played_dlcs": [],
+            "is_favorite": false,
+            "is_complete": false,
+            "all_achievements_unlocked": false,
+            "review": null,
+            "rating": null
+        }
+    },
+    {
+        "game": {
             "id": 6606,
             "slug": "star-wars-episode-i-jedi-power-battles",
             "name": "Star Wars: Episode I - Jedi Power Battles",
@@ -57689,6 +57917,376 @@
     },
     {
         "game": {
+            "id": 2973,
+            "slug": "the-lord-of-the-rings-the-return-of-the-king",
+            "name": "The Lord of the Rings: The Return of the King",
+            "game_type": 0,
+            "game_status": null,
+            "cover": {
+                "id": 94191,
+                "alpha_channel": false,
+                "animated": false,
+                "height": 1800,
+                "image_id": "co20of",
+                "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20of.jpg",
+                "width": 1350
+            },
+            "artworks": [],
+            "platforms": [
+                {
+                    "id": 11,
+                    "abbreviation": "XBOX",
+                    "name": "Xbox",
+                    "logo": {
+                        "id": 266,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1000,
+                        "image_id": "pl7e",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pl7e.jpg",
+                        "width": 1000
+                    }
+                },
+                {
+                    "id": 21,
+                    "abbreviation": "NGC",
+                    "name": "Nintendo GameCube",
+                    "logo": {
+                        "id": 262,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1000,
+                        "image_id": "pl7a",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pl7a.jpg",
+                        "width": 1000
+                    }
+                },
+                {
+                    "id": 6,
+                    "abbreviation": "PC",
+                    "name": "PC (Microsoft Windows)",
+                    "logo": {
+                        "id": 670,
+                        "alpha_channel": false,
+                        "animated": false,
+                        "height": 69,
+                        "image_id": "plim",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plim.jpg",
+                        "width": 375
+                    }
+                },
+                {
+                    "id": 14,
+                    "abbreviation": "Mac",
+                    "name": "Mac",
+                    "logo": {
+                        "id": 867,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 512,
+                        "image_id": "plo3",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plo3.jpg",
+                        "width": 512
+                    }
+                },
+                {
+                    "id": 55,
+                    "abbreviation": "Mobile",
+                    "name": "Legacy Mobile Device",
+                    "logo": {
+                        "id": 841,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 388,
+                        "image_id": "plnd",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plnd.jpg",
+                        "width": 385
+                    }
+                },
+                {
+                    "id": 8,
+                    "abbreviation": "PS2",
+                    "name": "PlayStation 2",
+                    "logo": {
+                        "id": 254,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1000,
+                        "image_id": "pl72",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pl72.jpg",
+                        "width": 1000
+                    }
+                }
+            ],
+            "releases": [],
+            "genres": [
+                {
+                    "id": 25,
+                    "name": "Hack and slash/Beat 'em up",
+                    "slug": "hack-and-slash-beat-em-up",
+                    "url": "https://www.igdb.com/genres/hack-and-slash-beat-em-up",
+                    "updated_at": 1323289215,
+                    "created_at": 1301647919
+                },
+                {
+                    "id": 31,
+                    "name": "Adventure",
+                    "slug": "adventure",
+                    "url": "https://www.igdb.com/genres/adventure",
+                    "updated_at": 1323568041,
+                    "created_at": 1323568041
+                }
+            ],
+            "game_modes": [
+                {
+                    "id": 1,
+                    "name": "Single player",
+                    "slug": "single-player",
+                    "url": "https://www.igdb.com/game_modes/single-player",
+                    "updated_at": 1323289216,
+                    "created_at": 1298968834
+                },
+                {
+                    "id": 2,
+                    "name": "Multiplayer",
+                    "slug": "multiplayer",
+                    "url": "https://www.igdb.com/game_modes/multiplayer",
+                    "updated_at": 1323289216,
+                    "created_at": 1298968853
+                },
+                {
+                    "id": 3,
+                    "name": "Co-operative",
+                    "slug": "co-operative",
+                    "url": "https://www.igdb.com/game_modes/co-operative",
+                    "updated_at": 1323289216,
+                    "created_at": 1298968887
+                }
+            ],
+            "alternative_names": [],
+            "parent_game": null,
+            "version_parent": null,
+            "rating": null,
+            "rating_count": null,
+            "summary": "The video game adaption of the acclaimed film of the same name. The Lord of the Rings: The Return of the King is a follow up the well received adaption of the first two films in the trilogy. The game expands on what The Two Towers accomplished, with the action and adventure sequel introducing three separate story lines from the movie: one following Aragorn, Legolas, and Gimli, as The Two Towers did, another following Gandalf, and a third following Frodo and Sam, with Merry, Pippin, and Faramir serving as unlockable characters. Gameplay features were also expanded upon, including multiplayer.",
+            "dlcs": [],
+            "keywords": [
+                {
+                    "id": 16,
+                    "name": "ghosts"
+                },
+                {
+                    "id": 96,
+                    "name": "orcs"
+                },
+                {
+                    "id": 147,
+                    "name": "wizards"
+                },
+                {
+                    "id": 226,
+                    "name": "magic"
+                },
+                {
+                    "id": 490,
+                    "name": "tolkien"
+                },
+                {
+                    "id": 558,
+                    "name": "death"
+                },
+                {
+                    "id": 592,
+                    "name": "elves"
+                },
+                {
+                    "id": 701,
+                    "name": "archery"
+                },
+                {
+                    "id": 982,
+                    "name": "brawler"
+                },
+                {
+                    "id": 1033,
+                    "name": "action-adventure"
+                },
+                {
+                    "id": 1107,
+                    "name": "war"
+                },
+                {
+                    "id": 1186,
+                    "name": "multiple protagonists"
+                },
+                {
+                    "id": 1188,
+                    "name": "bromance"
+                },
+                {
+                    "id": 1286,
+                    "name": "based on - movie"
+                },
+                {
+                    "id": 1293,
+                    "name": "achievements"
+                },
+                {
+                    "id": 1320,
+                    "name": "undead"
+                },
+                {
+                    "id": 2066,
+                    "name": "dwarves"
+                },
+                {
+                    "id": 3222,
+                    "name": "trolls"
+                },
+                {
+                    "id": 3486,
+                    "name": "boss fight"
+                },
+                {
+                    "id": 4142,
+                    "name": "licensed game"
+                },
+                {
+                    "id": 4179,
+                    "name": "throwing weapons"
+                },
+                {
+                    "id": 4284,
+                    "name": "leveling up"
+                },
+                {
+                    "id": 4345,
+                    "name": "bink video"
+                },
+                {
+                    "id": 4392,
+                    "name": "bow and arrow"
+                },
+                {
+                    "id": 4544,
+                    "name": "unlockables"
+                },
+                {
+                    "id": 4777,
+                    "name": "checkpoints"
+                },
+                {
+                    "id": 4787,
+                    "name": "treasure chest"
+                },
+                {
+                    "id": 4843,
+                    "name": "saving the world"
+                },
+                {
+                    "id": 4891,
+                    "name": "melee"
+                },
+                {
+                    "id": 4918,
+                    "name": "real-time combat"
+                },
+                {
+                    "id": 5150,
+                    "name": "wilhelm scream"
+                },
+                {
+                    "id": 5308,
+                    "name": "rpg elements"
+                },
+                {
+                    "id": 5782,
+                    "name": "tie-in"
+                },
+                {
+                    "id": 6324,
+                    "name": "book tie-in"
+                },
+                {
+                    "id": 7593,
+                    "name": "trilogy"
+                },
+                {
+                    "id": 7595,
+                    "name": "connectivity"
+                },
+                {
+                    "id": 7612,
+                    "name": "two-handed weapons"
+                },
+                {
+                    "id": 7620,
+                    "name": "moat"
+                },
+                {
+                    "id": 9529,
+                    "name": "greatest hits"
+                },
+                {
+                    "id": 9605,
+                    "name": "cold open"
+                },
+                {
+                    "id": 13295,
+                    "name": "xbox 360 backwards compatibility"
+                },
+                {
+                    "id": 15268,
+                    "name": "interactive achievement awards 2004"
+                },
+                {
+                    "id": 15359,
+                    "name": "m\u00fbmakil"
+                }
+            ],
+            "created_at": 1381089868,
+            "updated_at": 1797456097,
+            "url": "https://www.igdb.com/games/the-lord-of-the-rings-the-return-of-the-king",
+            "total_rating": 75.66771061761452,
+            "total_rating_count": 283,
+            "first_release_date": 1067558400,
+            "released_at": "2003-10-31",
+            "developers": [
+                {
+                    "id": 11,
+                    "name": "EA Redwood Shores"
+                }
+            ],
+            "publishers": [
+                {
+                    "id": 73,
+                    "name": "Aspyr Media"
+                },
+                {
+                    "id": 1,
+                    "name": "Electronic Arts"
+                }
+            ]
+        },
+        "completion": {
+            "last_played_at": "2003-12-12",
+            "hours_played": 54.0,
+            "played_platforms": [
+                {
+                    "id": 8,
+                    "name": "PlayStation 2"
+                }
+            ],
+            "played_dlcs": [],
+            "is_favorite": false,
+            "is_complete": true,
+            "all_achievements_unlocked": false,
+            "review": null,
+            "rating": 9
+        }
+    },
+    {
+        "game": {
             "id": 2698,
             "slug": "tony-hawk-s-underground",
             "name": "Tony Hawk's Underground",
@@ -59678,6 +60276,162 @@
         "completion": {
             "last_played_at": "2003-06-02",
             "hours_played": 30.0,
+            "played_platforms": [
+                {
+                    "id": 8,
+                    "name": "PlayStation 2"
+                }
+            ],
+            "played_dlcs": [],
+            "is_favorite": false,
+            "is_complete": true,
+            "all_achievements_unlocked": false,
+            "review": null,
+            "rating": 8
+        }
+    },
+    {
+        "game": {
+            "id": 2965,
+            "slug": "the-lord-of-the-rings-the-two-towers",
+            "name": "The Lord of the Rings: The Two Towers",
+            "game_type": 0,
+            "game_status": null,
+            "cover": {
+                "id": 615761,
+                "alpha_channel": false,
+                "animated": false,
+                "height": 800,
+                "image_id": "cod74h",
+                "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod74h.jpg",
+                "width": 600
+            },
+            "artworks": [],
+            "platforms": [
+                {
+                    "id": 11,
+                    "abbreviation": "XBOX",
+                    "name": "Xbox",
+                    "logo": {
+                        "id": 266,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1000,
+                        "image_id": "pl7e",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pl7e.jpg",
+                        "width": 1000
+                    }
+                },
+                {
+                    "id": 21,
+                    "abbreviation": "NGC",
+                    "name": "Nintendo GameCube",
+                    "logo": {
+                        "id": 262,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1000,
+                        "image_id": "pl7a",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pl7a.jpg",
+                        "width": 1000
+                    }
+                },
+                {
+                    "id": 8,
+                    "abbreviation": "PS2",
+                    "name": "PlayStation 2",
+                    "logo": {
+                        "id": 254,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1000,
+                        "image_id": "pl72",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pl72.jpg",
+                        "width": 1000
+                    }
+                }
+            ],
+            "releases": [],
+            "genres": [
+                {
+                    "id": 25,
+                    "name": "Hack and slash/Beat 'em up",
+                    "slug": "hack-and-slash-beat-em-up",
+                    "url": "https://www.igdb.com/genres/hack-and-slash-beat-em-up",
+                    "updated_at": 1323289215,
+                    "created_at": 1301647919
+                },
+                {
+                    "id": 31,
+                    "name": "Adventure",
+                    "slug": "adventure",
+                    "url": "https://www.igdb.com/genres/adventure",
+                    "updated_at": 1323568041,
+                    "created_at": 1323568041
+                }
+            ],
+            "game_modes": [
+                {
+                    "id": 1,
+                    "name": "Single player",
+                    "slug": "single-player",
+                    "url": "https://www.igdb.com/game_modes/single-player",
+                    "updated_at": 1323289216,
+                    "created_at": 1298968834
+                }
+            ],
+            "alternative_names": [],
+            "parent_game": null,
+            "version_parent": null,
+            "rating": null,
+            "rating_count": null,
+            "summary": "The Lord of the Rings: The Two Towers is an action and adventure game based off of the first two movies of the popular Lord of the Rings series, The Fellowship of the Ring and The Two Towers. Players battle their way through some of the key events of these films as Aragorn, Legolas, and Gimli.",
+            "dlcs": [],
+            "keywords": [
+                {
+                    "id": 151,
+                    "name": "medieval"
+                },
+                {
+                    "id": 982,
+                    "name": "brawler"
+                },
+                {
+                    "id": 1033,
+                    "name": "action-adventure"
+                },
+                {
+                    "id": 4918,
+                    "name": "real-time combat"
+                }
+            ],
+            "created_at": 1381007192,
+            "updated_at": 1797188361,
+            "url": "https://www.igdb.com/games/the-lord-of-the-rings-the-two-towers",
+            "total_rating": 69.21058259897919,
+            "total_rating_count": 148,
+            "first_release_date": 1035158400,
+            "released_at": "2002-10-21",
+            "developers": [
+                {
+                    "id": 683,
+                    "name": "Hypnos Entertainment"
+                },
+                {
+                    "id": 1046,
+                    "name": "Stormfront Studios"
+                }
+            ],
+            "publishers": [
+                {
+                    "id": 1,
+                    "name": "Electronic Arts"
+                }
+            ]
+        },
+        "completion": {
+            "last_played_at": "2003-04-08",
+            "hours_played": 45.0,
             "played_platforms": [
                 {
                     "id": 8,
@@ -67377,6 +68131,309 @@
             "all_achievements_unlocked": false,
             "review": null,
             "rating": 5
+        }
+    },
+    {
+        "game": {
+            "id": 10662,
+            "slug": "disneys-tarzan",
+            "name": "Disney's Tarzan",
+            "game_type": 0,
+            "game_status": null,
+            "cover": {
+                "id": 240793,
+                "alpha_channel": false,
+                "animated": false,
+                "height": 1675,
+                "image_id": "co55sp",
+                "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co55sp.jpg",
+                "width": 1256
+            },
+            "artworks": [
+                {
+                    "id": 204340,
+                    "alpha_channel": false,
+                    "animated": false,
+                    "height": 2160,
+                    "image_id": "ar4do4",
+                    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/ar4do4.jpg",
+                    "width": 3840
+                },
+                {
+                    "id": 204341,
+                    "alpha_channel": true,
+                    "animated": false,
+                    "height": 671,
+                    "image_id": "ar4do5",
+                    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/ar4do5.jpg",
+                    "width": 1528
+                }
+            ],
+            "platforms": [
+                {
+                    "id": 9,
+                    "abbreviation": "PS3",
+                    "name": "PlayStation 3",
+                    "logo": {
+                        "id": 79,
+                        "alpha_channel": false,
+                        "animated": false,
+                        "height": 269,
+                        "image_id": "tuyy1nrqodtmbqajp4jg",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/tuyy1nrqodtmbqajp4jg.jpg",
+                        "width": 640
+                    }
+                },
+                {
+                    "id": 4,
+                    "abbreviation": "N64",
+                    "name": "Nintendo 64",
+                    "logo": {
+                        "id": 260,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1291,
+                        "image_id": "pl78",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pl78.jpg",
+                        "width": 1291
+                    }
+                },
+                {
+                    "id": 6,
+                    "abbreviation": "PC",
+                    "name": "PC (Microsoft Windows)",
+                    "logo": {
+                        "id": 670,
+                        "alpha_channel": false,
+                        "animated": false,
+                        "height": 69,
+                        "image_id": "plim",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plim.jpg",
+                        "width": 375
+                    }
+                },
+                {
+                    "id": 7,
+                    "abbreviation": "PS1",
+                    "name": "PlayStation",
+                    "logo": {
+                        "id": 803,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 513,
+                        "image_id": "plmb",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plmb.jpg",
+                        "width": 1920
+                    }
+                },
+                {
+                    "id": 38,
+                    "abbreviation": "PSP",
+                    "name": "PlayStation Portable",
+                    "logo": {
+                        "id": 214,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 231,
+                        "image_id": "pl5y",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pl5y.jpg",
+                        "width": 753
+                    }
+                }
+            ],
+            "releases": [],
+            "genres": [
+                {
+                    "id": 8,
+                    "name": "Platform",
+                    "slug": "platform",
+                    "url": "https://www.igdb.com/genres/platform",
+                    "updated_at": 1323289215,
+                    "created_at": 1297639288
+                },
+                {
+                    "id": 31,
+                    "name": "Adventure",
+                    "slug": "adventure",
+                    "url": "https://www.igdb.com/genres/adventure",
+                    "updated_at": 1323568041,
+                    "created_at": 1323568041
+                }
+            ],
+            "game_modes": [
+                {
+                    "id": 1,
+                    "name": "Single player",
+                    "slug": "single-player",
+                    "url": "https://www.igdb.com/game_modes/single-player",
+                    "updated_at": 1323289216,
+                    "created_at": 1298968834
+                }
+            ],
+            "alternative_names": [],
+            "parent_game": null,
+            "version_parent": null,
+            "rating": null,
+            "rating_count": null,
+            "summary": "The player takes control of the eponymous Tarzan who ultimately has to save his home, the jungle, from Clayton, a hunter for gorillas. Tarzan starts up as a child learning the skills of the apes. The game has 3 difficulties: easy, medium and hard. In the easy and medium difficulties, little Tarzan gets tips from his friend Turk. Tarzan's enemies are monkeys, baboons, eagles, and different animals, including some humans and Clayton.",
+            "dlcs": [],
+            "keywords": [
+                {
+                    "id": 4,
+                    "name": "pirates"
+                },
+                {
+                    "id": 589,
+                    "name": "2.5d"
+                },
+                {
+                    "id": 1059,
+                    "name": "side-scrolling"
+                },
+                {
+                    "id": 1286,
+                    "name": "based on - movie"
+                },
+                {
+                    "id": 1563,
+                    "name": "kid friendly"
+                },
+                {
+                    "id": 1756,
+                    "name": "snake"
+                },
+                {
+                    "id": 2152,
+                    "name": "high score"
+                },
+                {
+                    "id": 2280,
+                    "name": "climbing"
+                },
+                {
+                    "id": 2543,
+                    "name": "playstation network"
+                },
+                {
+                    "id": 3486,
+                    "name": "boss fight"
+                },
+                {
+                    "id": 3560,
+                    "name": "cartoony"
+                },
+                {
+                    "id": 4134,
+                    "name": "digital distribution"
+                },
+                {
+                    "id": 4142,
+                    "name": "licensed game"
+                },
+                {
+                    "id": 4164,
+                    "name": "bonus stage"
+                },
+                {
+                    "id": 4353,
+                    "name": "human"
+                },
+                {
+                    "id": 4372,
+                    "name": "psone classics"
+                },
+                {
+                    "id": 4544,
+                    "name": "unlockables"
+                },
+                {
+                    "id": 4777,
+                    "name": "checkpoints"
+                },
+                {
+                    "id": 5328,
+                    "name": "playstation tv support"
+                },
+                {
+                    "id": 9364,
+                    "name": "running towards the screen"
+                },
+                {
+                    "id": 9529,
+                    "name": "greatest hits"
+                },
+                {
+                    "id": 11756,
+                    "name": "game boy printer support"
+                },
+                {
+                    "id": 12708,
+                    "name": "backwards compatibility"
+                },
+                {
+                    "id": 13951,
+                    "name": "playstation underground"
+                },
+                {
+                    "id": 26906,
+                    "name": "retroachievements"
+                }
+            ],
+            "created_at": 1432644173,
+            "updated_at": 1797661381,
+            "url": "https://www.igdb.com/games/disneys-tarzan",
+            "total_rating": 69.68714167161642,
+            "total_rating_count": 139,
+            "first_release_date": 930700800,
+            "released_at": "1999-06-30",
+            "developers": [
+                {
+                    "id": 425,
+                    "name": "Eurocom Entertainment Software"
+                }
+            ],
+            "publishers": [
+                {
+                    "id": 66,
+                    "name": "Activision"
+                },
+                {
+                    "id": 812,
+                    "name": "Gradiente"
+                },
+                {
+                    "id": 13634,
+                    "name": "Sony Computer Entertainment"
+                },
+                {
+                    "id": 129,
+                    "name": "Konami"
+                },
+                {
+                    "id": 95,
+                    "name": "Disney Interactive"
+                },
+                {
+                    "id": 789,
+                    "name": "Buena Vista Games"
+                }
+            ]
+        },
+        "completion": {
+            "last_played_at": "2000-12-01",
+            "hours_played": 8.8,
+            "played_platforms": [
+                {
+                    "id": 7,
+                    "name": "PlayStation"
+                }
+            ],
+            "played_dlcs": [],
+            "is_favorite": false,
+            "is_complete": true,
+            "all_achievements_unlocked": false,
+            "review": null,
+            "rating": 7
         }
     },
     {
