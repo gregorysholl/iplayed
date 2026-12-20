@@ -2155,6 +2155,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>The Hobbit</title>
+        <published>2004-07-10T00:00:00+00:00</published>
+        <updated>2004-07-10T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/the-hobbit/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/the-hobbit/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/the-hobbit/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Star Wars: Episode I - Jedi Power Battles</title>
         <published>2004-06-22T00:00:00+00:00</published>
         <updated>2004-06-22T00:00:00+00:00</updated>
@@ -2228,6 +2247,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/grand-theft-auto-iii/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-iii/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>The Lord of the Rings: The Return of the King</title>
+        <published>2003-12-12T00:00:00+00:00</published>
+        <updated>2003-12-12T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/the-lord-of-the-rings-the-return-of-the-king/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/the-lord-of-the-rings-the-return-of-the-king/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/the-lord-of-the-rings-the-return-of-the-king/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -2323,6 +2361,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/grand-theft-auto-vice-city/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/grand-theft-auto-vice-city/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>The Lord of the Rings: The Two Towers</title>
+        <published>2003-04-08T00:00:00+00:00</published>
+        <updated>2003-04-08T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/the-lord-of-the-rings-the-two-towers/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/the-lord-of-the-rings-the-two-towers/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/the-lord-of-the-rings-the-two-towers/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -2627,6 +2684,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/batman-and-robin/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/batman-and-robin/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Disney&#x27;s Tarzan</title>
+        <published>2000-12-01T00:00:00+00:00</published>
+        <updated>2000-12-01T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/disneys-tarzan/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/disneys-tarzan/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/disneys-tarzan/"></content>
         
     </entry>
     <entry xml:lang="en">

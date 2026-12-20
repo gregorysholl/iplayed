@@ -464,6 +464,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>The Hobbit</title>
+        <published>2004-07-10T00:00:00+00:00</published>
+        <updated>2004-07-10T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/the-hobbit/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/the-hobbit/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/the-hobbit/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Star Wars: Episode I - Jedi Power Battles</title>
         <published>2004-06-22T00:00:00+00:00</published>
         <updated>2004-06-22T00:00:00+00:00</updated>
@@ -689,6 +708,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/crash-bandicoot-warped/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/crash-bandicoot-warped/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Disney&#x27;s Tarzan</title>
+        <published>2000-12-01T00:00:00+00:00</published>
+        <updated>2000-12-01T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/disneys-tarzan/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/disneys-tarzan/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/disneys-tarzan/"></content>
         
     </entry>
     <entry xml:lang="en">

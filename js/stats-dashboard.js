@@ -436,7 +436,7 @@
                 row.append(coverEl, createGameLink(entry));
                 if (showDate) {
                     const dateEl = document.createElement('time');
-                    dateEl.dateTime = entry.lastPlayedAt.toISOString();
+                    dateEl.dateTime = entry.lastPlayedAt;
                     dateEl.textContent = entry.displayDate;
                     row.appendChild(dateEl);
                 }
@@ -507,8 +507,8 @@
                 const topGamesByGenre = {};
                 const completedGames = [];
                 let totalHours = 0;
-                let earliestDate = null;
-                let latestDate = null;
+                let startYear = Infinity, endYear = -Infinity;
+                let firstMonth = Infinity, lastMonth = -Infinity, gamesWithMonth = 0;
 
                 completions.forEach((entry) => {
                     const completionInfo = entry?.completion;
@@ -516,17 +516,22 @@
                     if (!completionInfo || !gameInfo) {
                         return;
                     }
-                    // Parse as local time so UTC offsets cannot shift the calendar day.
-                    const date = new Date(`${completionInfo.last_played_at}T00:00:00`);
-                    if (Number.isNaN(date.getTime())) {
-                        return;
-                    }
+                    const date = completionInfo.last_played_at;
+                    if (typeof date !== 'string' || !/^\d{4}(-\d{2}){0,2}$/.test(date)) return;
+                    const [year, month, day] = date.split('-').map(Number);
+                    if (!year || month === 0 || month > 12) return;
+                    if (day !== undefined && (!day || day > new Date(year, month, 0).getDate())) return;
                     const hoursPlayed = Number(completionInfo.hours_played) || 0;
                     const gameName = gameInfo.name || 'Unknown game';
 
-                    // track earliest / latest play dates
-                    if (!earliestDate || date < earliestDate) earliestDate = date;
-                    if (!latestDate || date > latestDate) latestDate = date;
+                    startYear = Math.min(startYear, year);
+                    endYear = Math.max(endYear, year);
+                    if (month) {
+                        const index = year * 12 + month;
+                        firstMonth = Math.min(firstMonth, index);
+                        lastMonth = Math.max(lastMonth, index);
+                        gamesWithMonth++;
+                    }
 
                     const gamePermalink = gameInfo.slug ? `${gamesBaseUrl}${gameInfo.slug}/` : null;
                     const rawRating = completionInfo.rating;
@@ -551,8 +556,11 @@
                         name: gameName,
                         slug: gameInfo.slug,
                         lastPlayedAt: date,
+                        year, month,
                         cover: gameInfo.cover?.url || null,
-                        displayDate: date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }),
+                        displayDate: month ? new Date(year, month - 1, day ?? 1).toLocaleDateString('en-US', {
+                            year: 'numeric', month: 'short', day: day ? 'numeric' : undefined
+                        }) : date,
                         permalink: gamePermalink
                     });
 
@@ -567,10 +575,11 @@
                     });
                 });
 
-                completedGames.sort((a, b) => b.lastPlayedAt - a.lastPlayedAt);
+                completedGames.sort((a, b) => b.lastPlayedAt.localeCompare(a.lastPlayedAt));
                 for (const game of completedGames) {
-                    const year = game.lastPlayedAt.getFullYear();
-                    const month = game.lastPlayedAt.getMonth();
+                    if (!game.month) continue;
+                    const year = game.year;
+                    const month = game.month - 1;
                     gamesByYearMonth[year] ??= {};
                     gamesByYearMonth[year][month] ??= [];
                     gamesByYearMonth[year][month].push(game);
@@ -578,15 +587,12 @@
                 const latestFive = completedGames.slice(0, 5);
 
                 // Compute months covered (inclusive)
-                let monthsCovered = 0;
+                const monthsCovered = gamesWithMonth ? lastMonth - firstMonth + 1 : 0;
                 let periodLabel = null;
-                if (earliestDate && latestDate) {
-                    monthsCovered = (latestDate.getFullYear() - earliestDate.getFullYear()) * 12 + (latestDate.getMonth() - earliestDate.getMonth()) + 1;
-                    const startYear = earliestDate.getFullYear();
-                    const endYear = latestDate.getFullYear();
+                if (startYear <= endYear) {
                     periodLabel = startYear === endYear ? `${startYear}` : `${startYear}–${endYear}`;
                 }
-                const avgGamesPerMonth = monthsCovered > 0 ? (completions.length / monthsCovered) : 0;
+                const avgGamesPerMonth = monthsCovered > 0 ? (gamesWithMonth / monthsCovered) : 0;
 
                 renderCompletions(els.recentList, latestFive, 'No recent completions logged.', { showDate: true });
                 updateTotals(totalHours, completions.length, monthsCovered, avgGamesPerMonth, periodLabel);

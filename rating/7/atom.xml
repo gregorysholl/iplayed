@@ -787,6 +787,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Disney&#x27;s Tarzan</title>
+        <published>2000-12-01T00:00:00+00:00</published>
+        <updated>2000-12-01T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/disneys-tarzan/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/disneys-tarzan/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/disneys-tarzan/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Klonoa: Door to Phantomile</title>
         <published>2000-06-18T00:00:00+00:00</published>
         <updated>2000-06-18T00:00:00+00:00</updated>

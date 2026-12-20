@@ -5541,6 +5541,38 @@
   },
   {
     "game": {
+      "slug": "the-hobbit",
+      "name": "The Hobbit",
+      "cover": {
+        "image_id": "coa3li",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa3li.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2003-11-11"
+    },
+    "completion": {
+      "last_played_at": "2004-07-10",
+      "is_complete": false,
+      "hours_played": 6.0,
+      "rating": null,
+      "played_platforms": [
+        {
+          "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
       "slug": "star-wars-episode-i-jedi-power-battles",
       "name": "Star Wars: Episode I - Jedi Power Battles",
       "cover": {
@@ -5792,6 +5824,38 @@
       "is_complete": true,
       "hours_played": 26.0,
       "rating": 7,
+      "played_platforms": [
+        {
+          "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "the-lord-of-the-rings-the-return-of-the-king",
+      "name": "The Lord of the Rings: The Return of the King",
+      "cover": {
+        "image_id": "co20of",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20of.jpg"
+      },
+      "genres": [
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2003-10-31"
+    },
+    "completion": {
+      "last_played_at": "2003-12-12",
+      "is_complete": true,
+      "hours_played": 54.0,
+      "rating": 9,
       "played_platforms": [
         {
           "name": "PlayStation 2"
@@ -6056,6 +6120,38 @@
       "last_played_at": "2003-06-02",
       "is_complete": true,
       "hours_played": 30.0,
+      "rating": 8,
+      "played_platforms": [
+        {
+          "name": "PlayStation 2"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "the-lord-of-the-rings-the-two-towers",
+      "name": "The Lord of the Rings: The Two Towers",
+      "cover": {
+        "image_id": "cod74h",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod74h.jpg"
+      },
+      "genres": [
+        {
+          "name": "Hack and slash/Beat 'em up"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "2002-10-21"
+    },
+    "completion": {
+      "last_played_at": "2003-04-08",
+      "is_complete": true,
+      "hours_played": 45.0,
       "rating": 8,
       "played_platforms": [
         {
@@ -6971,6 +7067,38 @@
       "is_complete": false,
       "hours_played": 10.0,
       "rating": 5,
+      "played_platforms": [
+        {
+          "name": "PlayStation"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "review": null
+    }
+  },
+  {
+    "game": {
+      "slug": "disneys-tarzan",
+      "name": "Disney's Tarzan",
+      "cover": {
+        "image_id": "co55sp",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co55sp.jpg"
+      },
+      "genres": [
+        {
+          "name": "Platform"
+        },
+        {
+          "name": "Adventure"
+        }
+      ],
+      "released_at": "1999-06-30"
+    },
+    "completion": {
+      "last_played_at": "2000-12-01",
+      "is_complete": true,
+      "hours_played": 8.8,
+      "rating": 7,
       "played_platforms": [
         {
           "name": "PlayStation"

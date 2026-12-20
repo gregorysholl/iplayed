@@ -559,6 +559,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>The Hobbit</title>
+        <published>2004-07-10T00:00:00+00:00</published>
+        <updated>2004-07-10T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/the-hobbit/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/the-hobbit/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/the-hobbit/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Kingdom Hearts</title>
         <published>2004-05-16T00:00:00+00:00</published>
         <updated>2004-05-16T00:00:00+00:00</updated>
@@ -654,6 +673,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>The Lord of the Rings: The Return of the King</title>
+        <published>2003-12-12T00:00:00+00:00</published>
+        <updated>2003-12-12T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/the-lord-of-the-rings-the-return-of-the-king/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/the-lord-of-the-rings-the-return-of-the-king/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/the-lord-of-the-rings-the-return-of-the-king/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Tony Hawk&#x27;s Underground</title>
         <published>2003-11-30T00:00:00+00:00</published>
         <updated>2003-11-30T00:00:00+00:00</updated>
@@ -746,6 +784,25 @@
         <id>https://gregorysholl.github.io/iplayed/games/tony-hawk-s-pro-skater-3/</id>
         
         <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/tony-hawk-s-pro-skater-3/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>The Lord of the Rings: The Two Towers</title>
+        <published>2003-04-08T00:00:00+00:00</published>
+        <updated>2003-04-08T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://gregorysholl.github.io/iplayed/games/the-lord-of-the-rings-the-two-towers/"/>
+        <id>https://gregorysholl.github.io/iplayed/games/the-lord-of-the-rings-the-two-towers/</id>
+        
+        <content type="html" xml:base="https://gregorysholl.github.io/iplayed/games/the-lord-of-the-rings-the-two-towers/"></content>
         
     </entry>
     <entry xml:lang="en">
