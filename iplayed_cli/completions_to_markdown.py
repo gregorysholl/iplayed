@@ -54,7 +54,9 @@ def dict_to_frontmatter(data: dict, prefix: str = ""):
 
 
 def completion_to_frontmatter(data: DataEntry):
-    completion_date = data.completion.last_played_at.isoformat()
+    completion_date = str(data.completion.last_played_at)
+    # Zola needs a full date for inclusion in date-sorted sections.
+    page_date = completion_date + "-01" * (2 - completion_date.count("-"))
     if data.completion.hours_played:
         hours = math.floor(data.completion.hours_played)
         minutes = math.floor((data.completion.hours_played - hours) * 60)
@@ -72,8 +74,8 @@ def completion_to_frontmatter(data: DataEntry):
     frontmatter = {
         "title": data.game.name,
         "description": subtitle,
-        "date": completion_date,
-        "updated": completion_date,
+        "date": page_date,
+        "updated": page_date,
         "in_search_index": True,
         "taxonomies": {
             "platforms": [s.lower() for s in data.completion.played_platforms_names],

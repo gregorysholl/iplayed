@@ -89,7 +89,7 @@ def _game_entry(index: int) -> DataEntry:
         ],
     )
     completion = PersonalCompletion(
-        last_played_at=date(2024, 1, 1) + timedelta(days=index),
+        last_played_at={1: "2024", 2: "2024-01", 3: "2024-01-01"}.get(index, date(2024, 1, 1) + timedelta(days=index)),
         hours_played=float(index),
         played_platforms=[BaseIGDBReference(_id=1, name="PC (Microsoft Windows)")],
         rating=None if index % 4 == 0 else 9,
@@ -259,6 +259,13 @@ def built_small_site(tmp_path_factory) -> Path:
 
 class TestBuiltWindowedSite:
     """A freshly built site with 65 games must window the /games/ listing."""
+
+    def test_partial_dates_display_and_sort_after_more_precise_dates(self, built_windowed_site):
+        html, _ = parse_games_page(built_windowed_site)
+        day = html.index('<time datetime="2024-01-01">01 Jan 2024</time>')
+        month = html.index('<time datetime="2024-01">Jan 2024</time>')
+        year = html.index('<time datetime="2024">2024</time>')
+        assert day < month < year
 
     def test_live_dom_has_no_cards_and_no_images(self, built_windowed_site):
         _, parser = parse_games_page(built_windowed_site)

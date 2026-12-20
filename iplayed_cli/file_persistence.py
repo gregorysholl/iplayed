@@ -85,7 +85,7 @@ class CompletionsDatabase:
 
     def commit(self) -> None:
         by_completion_date = sorted(
-            self.completions, key=lambda c: c.completion.last_played_at, reverse=True
+            self.completions, key=lambda c: str(c.completion.last_played_at), reverse=True
         )
         completions_json = [entry.model_dump(mode="json") for entry in by_completion_date]
         with open(self.completions_filepath, "w") as f:

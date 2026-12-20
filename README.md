@@ -2,7 +2,28 @@
 
 Terminal UI for recording game completions, fetching game data from IGDB, and publishing the data through the Zola static site in `iplayed_ssg`.
 
-## Requirements
+## Windows executable
+
+In GitHub **Actions → Build Windows CLI**, open a successful run (or select **Run workflow**) and download the `iplayed-cli-windows-x64` artifact. Extract `iplayed_cli.exe` into a writable folder. You don't need to install Python or uv to run it.
+
+Create a file named `.env` beside the executable with your Twitch Developer Console credentials:
+
+```dotenv
+IGDB_CLIENT_ID=your_client_id
+IGDB_CLIENT_SECRET=your_client_secret
+```
+
+In Windows Terminal, open PowerShell in that folder and run `.\iplayed_cli.exe`. The first run creates an empty `iplayed_cli\data\completions.json` if needed. Keep this folder when updating the executable. Site output defaults to `iplayed_ssg` beside the executable; you can override the paths as shown below.
+
+To use an existing checkout, put the executable in the repository root beside `.env`. Deploying requires Git for Windows and a configured `origin` remote. For local-only use, choose **Delete marker** at the deploy prompt to keep your saved games and dismiss the reminder.
+
+To build `dist\iplayed_cli.exe` yourself, install [uv](https://docs.astral.sh/uv/) and run this from the repository root on Windows:
+
+```powershell
+uv run --locked --with pyinstaller==6.22.3 python build_cli.py
+```
+
+## Requirements for running from source
 
 - Nix with `nix-shell`, or Python 3.14, [uv](https://docs.astral.sh/uv/), Zola 0.20.0, and Git installed manually
 - IGDB API credentials from the Twitch Developer Console to use the CLI
@@ -61,6 +82,7 @@ Use **Tab** / **Shift+Tab** to move between controls and **Esc** to go back.
 - **Completions:** **F** opens the filter. Enter a name and press **Enter** to search locally, falling back to IGDB if there are no matches. **G** searches IGDB for the submitted name even when local matches exist. **Esc** clears the search.
 - **Tables:** **Enter** or **E** opens the selected game. **X** prompts before deleting a completion. Sort local games by name (**N**), hours (**W**), release date (**Y**), completion date (**Q**) or rating (**R**). Repeat to reverse the order.
 - **Editor:** Outside input fields, jump to hours (**H**), rating (**R**), DLC (**L**), details (**D**), platforms (**P**), completion date (**C**), release date (**Y**) or review (**V**). Use **Space** to toggle list items and **←** / **→** to adjust the rating. **Ctrl+S** saves; **Esc** cancels.
+- **Last played:** Leave the day or both day and month blank if unknown. `completion.last_played_at` stores `YYYY`, `YYYY-MM` or `YYYY-MM-DD`. Newest-first sorting puts `2024-06-01` before `2024-06`, and `2024` after all known months in 2024. Year-only entries count toward totals but not monthly statistics.
 - **Release date:** `game.released_at` defaults to the UTC date of IGDB's `game.first_release_date` timestamp when available. Edit it or clear all three fields to leave it unknown. Refreshing IGDB metadata preserves the saved date.
 - **Company credits:** IGDB searches and refreshes populate `game.developers` and `game.publishers` with company IDs and names. Each list contains one entry per company and defaults to `[]` when IGDB has no credits for that role.
 

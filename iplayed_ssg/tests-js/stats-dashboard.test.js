@@ -176,6 +176,19 @@ describe('stats-dashboard.js', () => {
     expect(monthDetail.querySelector('a')).toBeNull();
   });
 
+  it('preserves partial dates and only counts known months in monthly statistics', async () => {
+    const payload = ['2024', '2024-06', '2024-06-01'].map(last_played_at => ({
+      game: COMPLETIONS[0].game, completion: { last_played_at, is_complete: true },
+    }));
+    const { recentList, heatmap, avgPerMonthCell, gamesMonthsCell } = await setup({ payload });
+    const times = Array.from(recentList.querySelectorAll('time'));
+    expect(times.map(t => t.dateTime)).toEqual(['2024-06-01', '2024-06', '2024']);
+    expect(times.map(t => t.textContent)).toEqual(['Jun 1, 2024', 'Jun 2024', '2024']);
+    expect(gamesMonthsCell.textContent).toBe('3');
+    expect(avgPerMonthCell.textContent).toBe('2');
+    expect(heatmap.children[5].querySelector('.mako-badge').textContent).toBe('2');
+  });
+
   it('renders recent completions newest-first with permalinks from data-games-base-url', async () => {
     const { recentList } = await setup();
     const rows = Array.from(recentList.children);

@@ -1,5 +1,6 @@
 {% import "macros/assets.html" as assets %}
-{% set games_list = games | default(value=[]) %}
+{# Sort by the original precision, preserving Zola's permalink order for ties. #}
+{% set games_list = games | default(value=[]) | reverse | sort(attribute="extra.last_played_at") | reverse %}
 {% set show_search = enable_search | default(value=false) and games_list | length > 0 %}
 
 {% if show_search %}

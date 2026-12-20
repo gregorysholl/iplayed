@@ -2,7 +2,16 @@
 {% if value %}
 <div class="game-stat">
     <span class="mako-label--regular">{{ label }}</span>
-    <time datetime="{{ value }}">{{ value | date(format="%d %b %Y") }}</time>
+    <time datetime="{{ value }}">
+    {%- if value | length == 4 -%}
+        {{ value }}
+    {%- elif value | length == 7 -%}
+        {%- set month_start = value ~ "-01" -%}
+        {{ month_start | date(format="%b %Y") }}
+    {%- else -%}
+        {{ value | date(format="%d %b %Y") }}
+    {%- endif -%}
+    </time>
 </div>
 {% endif %}
 {%- endmacro -%}

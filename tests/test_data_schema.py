@@ -117,9 +117,15 @@ class TestPersonalCompletion:
         with pytest.raises(ValueError, match="rating"):
             PersonalCompletion(rating=rating)
 
-    def test_completion_date_rejects_null(self):
+    @pytest.mark.parametrize("value", [None, "", "0000", "2024-00", "2024-13", "2024--05", "2023-02-29", "2024-2"])
+    def test_invalid_completion_date(self, value):
         with pytest.raises(ValueError, match="last_played_at"):
-            PersonalCompletion(last_played_at=None)
+            PersonalCompletion(last_played_at=value)
+
+    @pytest.mark.parametrize("value", ["2024", "2024-02", "2024-02-29"])
+    def test_completion_date_preserves_precision(self, value):
+        completion = PersonalCompletion(last_played_at=value)
+        assert completion.model_dump(mode="json")["last_played_at"] == value
 
     def test_legacy_timestamp_keeps_local_day(self):
         completion = PersonalCompletion.model_validate({"last_played_at": "2024-01-01T00:15:00+09:00"})

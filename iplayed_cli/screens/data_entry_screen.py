@@ -64,7 +64,10 @@ class DataEntryScreen(Screen):
             platforms = sorted(game.platforms, key=platform_sort_key)
             selected_platforms = platforms if len(platforms) == 1 else completion.played_platforms
             yield FieldLink("Platforms", "p"), CheckboxInput("Platforms", platforms, selected_platforms)
-        yield FieldLink("Last played", "c"), DatePicker("Last played · DD / MM / YYYY", completion.last_played_at, id="completion_date")
+        yield FieldLink("Last played", "c"), DatePicker(
+            "Last played · DD / MM / YYYY (year required)", completion.last_played_at,
+            id="completion_date", allow_partial=True,
+        )
         yield FieldLink("Release date", "y"), DatePicker(
             "Release date · DD / MM / YYYY", game.released_at,
             id="release_date", required=False, prefix="release-",

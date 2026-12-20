@@ -209,6 +209,20 @@ class TestHoursPlayedInput:
 
 
 class TestDatePicker:
+    async def test_partial_last_played(self):
+        app = WidgetApp(DatePicker("Last played", "2024-02", allow_partial=True))
+        async with app.run_test():
+            widget = app.query_one(DatePicker)
+            assert widget.error() is None and widget.value == "2024-02"
+            widget.query_one("#month", Input).value = ""
+            assert widget.error() is None and widget.value == "2024"
+            widget.query_one("#day", Input).value = "29"
+            assert widget.error()[0].id == "month"
+            widget.query_one("#month", Input).value = "2"
+            assert widget.error() is None and widget.value == date(2024, 2, 29)
+            widget.query_one("#year", Input).value = ""
+            assert widget.error()[0].id == "year"
+
     async def test_optional_date_can_be_cleared_but_not_partial(self):
         app = WidgetApp(DatePicker("Release date", date(2024, 2, 29), required=False))
         async with app.run_test():

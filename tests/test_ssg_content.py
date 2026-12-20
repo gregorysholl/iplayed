@@ -98,10 +98,11 @@ def game_pages(directory: Path) -> list[Path]:
 
 
 def completion_date(entry: dict) -> str:
-    """The %Y-%m-%d completion date of a raw completions.json entry."""
+    """The full date required by Zola for a raw completions.json entry."""
     last_played_at = entry["completion"]["last_played_at"]
     assert last_played_at, f"completion.last_played_at missing for game {entry['game']['slug']!r}"
-    return date.fromisoformat(last_played_at).isoformat()
+    suffix = {4: "-01-01", 7: "-01", 10: ""}[len(last_played_at)]
+    return date.fromisoformat(last_played_at + suffix).isoformat()
 
 
 def _completion_slugs() -> list[str]:
@@ -235,7 +236,7 @@ class TestCompletionsCorrespondence:
         expected_date = completion_date(entry)
         assert frontmatter["date"] == expected_date, f"{slug}.md: date != completion date {expected_date}"
         assert frontmatter["updated"] == expected_date, f"{slug}.md: updated != completion date {expected_date}"
-        assert frontmatter["extra"]["last_played_at"] == expected_date
+        assert frontmatter["extra"]["last_played_at"] == completion["last_played_at"]
         assert frontmatter["extra"]["released_at"] == (game["released_at"] or "")
         assert frontmatter["extra"]["developers"] == [dev["name"] for dev in game["developers"]]
         assert "publishers" not in frontmatter["extra"]

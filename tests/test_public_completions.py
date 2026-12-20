@@ -286,7 +286,7 @@ class TestRealCompletionsProjection:
             assert projected["completion"]["all_achievements_unlocked"] == raw["completion"]["all_achievements_unlocked"]
             assert projected["completion"]["review"] == raw["completion"]["review"]
             # every field stats-dashboard.js reads is present and non-missing
-            date.fromisoformat(projected["completion"]["last_played_at"])
+            assert projected["completion"]["last_played_at"]
             assert isinstance(projected["game"]["genres"], list)
             assert isinstance(projected["completion"]["played_platforms"], list)
             assert "hours_played" in projected["completion"]

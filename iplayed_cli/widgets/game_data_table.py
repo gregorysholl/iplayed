@@ -24,7 +24,7 @@ SORT_KEYS = {
     SortType.NAME: lambda entry: entry.game.name.casefold(),
     SortType.RATING: lambda entry: entry.completion.rating or 0,
     SortType.HOURS_PLAYED: lambda entry: entry.completion.hours_played or 0,
-    SortType.COMPLETION_DATE: lambda entry: entry.completion.last_played_at,
+    SortType.COMPLETION_DATE: lambda entry: str(entry.completion.last_played_at),
     SortType.RELEASE_DATE: lambda entry: entry.game.released_at or date.min,
 }
 
@@ -154,7 +154,7 @@ class CompletionsTable(GameDataTableBase):
             Text(entry.game.name),
             f"{completion.hours_played:g}" if completion.hours_played is not None else "—",
             str(completion.rating) if completion.rating is not None else "—",
-            completion.last_played_at.isoformat(),
+            str(completion.last_played_at),
             entry.game.released_at.isoformat() if entry.game.released_at else "—",
             Text(", ".join(completion.played_platforms_names) or "—"),
         )

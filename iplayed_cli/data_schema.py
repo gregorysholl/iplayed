@@ -1,3 +1,4 @@
+import re
 from datetime import UTC, date, datetime
 from enum import Enum
 from typing import List
@@ -151,7 +152,7 @@ class BaseIGDBSearchResults(BaseModel):
 
 
 class PersonalCompletion(BaseModel):
-    last_played_at: date = Field(default_factory=date.today)
+    last_played_at: date | str = Field(default_factory=date.today)
     hours_played: float | None = None
     played_platforms: List[BaseIGDBReference] = Field(default_factory=list)
     played_dlcs: List[BaseIGDBReference] = Field(default_factory=list)
@@ -163,11 +164,19 @@ class PersonalCompletion(BaseModel):
 
     @field_validator("last_played_at", mode="before")
     @classmethod
-    def read_legacy_completion_date(cls, value):
+    def parse_last_played_at(cls, value):
+        if isinstance(value, datetime):
+            return value.date()
+        if isinstance(value, date):
+            return value
         # Preserve the local calendar day of legacy timestamps.
         if isinstance(value, str) and "T" in value:
             return datetime.fromisoformat(value).date()
-        return value
+        if not isinstance(value, str) or not re.fullmatch(r"[0-9]{4}(?:-[0-9]{2}){0,2}", value):
+            raise ValueError("Expected YYYY, YYYY-MM or YYYY-MM-DD")
+        # Validate even the partial dates, without storing invented components.
+        parsed = date.fromisoformat(value + "-01" * (2 - value.count("-")))
+        return parsed if len(value) == 10 else value
 
     @property
     def played_platforms_names(self) -> List[str]:

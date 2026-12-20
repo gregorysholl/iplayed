@@ -179,14 +179,15 @@ class TestCommit:
     def test_sorts_by_completion_date_descending(self, completions_db, data_entry_factory):
         completions_db.completions = [
             data_entry_factory(game_id=i, completion_kwargs={"last_played_at": day})
-            for i, day in [(3, date(1970, 1, 1)), (1, date(2024, 6, 1)), (2, date(2024, 3, 1))]
+            for i, day in enumerate(["2024", date(1970, 1, 1), "2024-06", date(2024, 6, 1), date(2024, 3, 1)])
         ]
 
         completions_db.commit()
 
         on_disk = json.loads(Path(completions_db.completions_filepath).read_text(encoding="utf-8"))
-        assert [e["game"]["id"] for e in on_disk] == [1, 2, 3]
-        assert on_disk[0]["completion"]["last_played_at"] == "2024-06-01"
+        assert [e["completion"]["last_played_at"] for e in on_disk] == [
+            "2024-06-01", "2024-06", "2024-03-01", "2024", "1970-01-01"
+        ]
 
     def test_writes_indent_4_ensure_ascii_json(self, completions_db, data_entry_factory):
         completions_db.completions = [data_entry_factory(game_id=1, slug="pokemon", name="Pokémon")]
