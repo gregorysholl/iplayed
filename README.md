@@ -139,13 +139,11 @@ Python contract tests run from the repository root: `.venv/bin/python -m pytest`
 
 ## Canonical host
 
-The site has exactly one canonical host: **`https://iplayed.nikolasmoya.com`** — the
-subdomain pinned by the `CNAME` file at the repository root and by
-`iplayed_ssg/static/CNAME` (which the deploy copies into the `gh-pages` branch, so
-GitHub Pages serves the site on that subdomain).
+The site uses a single canonical host. For a custom domain on GitHub Pages,
+set `iplayed_ssg/static/CNAME` to the hostname used by `base_url` in
+`iplayed_ssg/config.toml`. Deployment copies this file to the `gh-pages` branch.
 
-`base_url` in `iplayed_ssg/config.toml` is set to that host, and every absolute URL the
-build emits derives from it: the nav menu and game links (`get_url()` / `permalink`),
+Every absolute site URL derives from `base_url`: the nav menu and game links (`get_url()` / `permalink`),
 `<link rel="canonical">`, `og:url`, the `<loc>` values in `sitemap.xml`, the permalinks
 in the search index, and the `Sitemap:` line of the generated `robots.txt`. Static
 assets and the dashboard's data URLs are same-origin: the templates strip only the
@@ -155,18 +153,13 @@ whichever origin serves the page while still working on project-page subpaths.
 There is no mixed-host output: links, canonical, `og:url`, sitemap and robots all
 name the same host.
 
-The apex path `https://nikolasmoya.com/iplayed/` is **non-canonical**. GitHub Pages
-cannot issue a redirect for it from this repository (the apex site is served from a
-separate repository), so the redirect is configured where that host is served: the apex
-site (or the DNS/CDN in front of it) should answer `https://nikolasmoya.com/iplayed/…`
-with a permanent `301` redirect to `https://iplayed.nikolasmoya.com/…`. Because
-canonical, `og:url`, sitemap and robots point only at the subdomain, search engines
-consolidate all indexing and ranking signals on the canonical host.
+If the site was previously served at `https://example.com/iplayed/`, configure
+a permanent `301` redirect on the old host or its CDN to `https://iplayed.example.com/`,
+preserving the rest of each page's path.
 
-`tests/test_canonical_host.py` locks this contract: `base_url` must equal the host in
-the `CNAME` files, no template or content file may hardcode either host, and (after
-`zola build`) the generated `public/` output must contain no URL on any other
-`nikolasmoya.com` host.
+`tests/test_canonical_host.py` checks that `base_url` matches the configured
+domain, templates and content avoid hardcoded hosts, and generated site URLs
+use the canonical host.
 
 ## Canonical trailing-slash URLs
 
@@ -210,7 +203,7 @@ terms keep spaces in their page paths — the `flags` taxonomy uses
 `slugify = "safe"`, so the term "all achievements unlocked" is generated at
 `/flags/all achievements unlocked/` — and a raw space is not allowed in a sitemap
 `<loc>` URL (sitemaps.org protocol / RFC 3986). The sitemap therefore lists it as
-`https://iplayed.nikolasmoya.com/flags/all%20achievements%20unlocked/`, and the
+`https://iplayed.example.com/flags/all%20achievements%20unlocked/`, and the
 encoded URL serves the same generated page
 (`public/flags/all achievements unlocked/index.html`).
 
